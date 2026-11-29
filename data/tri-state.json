@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:47:55.544Z",
+  "generated_at": "2026-11-29T13:31:22.789Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -61,7 +61,7 @@
       "leg": 12,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 28
+      "daily_waivers_last_ran": 29
     },
     "scoring_settings": {
       "sack": 2,
@@ -780,16 +780,16 @@
           "team": "CAR"
         },
         {
-          "player_id": "7594",
-          "name": "Chuba Hubbard",
+          "player_id": "8150",
+          "name": "Kyren Williams",
           "position": "RB",
-          "team": "CAR"
+          "team": "LAR"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "13345",
+          "name": "Jonah Coleman",
           "position": "RB",
-          "team": "BAL"
+          "team": "DEN"
         },
         {
           "player_id": "10229",
@@ -816,14 +816,14 @@
           "team": "DET"
         },
         {
-          "player_id": "13345",
-          "name": "Jonah Coleman",
+          "player_id": "7594",
+          "name": "Chuba Hubbard",
           "position": "RB",
-          "team": "DEN"
+          "team": "CAR"
         },
         {
-          "player_id": "8183",
-          "name": "Brock Purdy",
+          "player_id": "7527",
+          "name": "Mac Jones",
           "position": "QB",
           "team": "SF"
         }
@@ -866,16 +866,16 @@
           "team": "MIA"
         },
         {
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL"
+        },
+        {
           "player_id": "421",
           "name": "Matthew Stafford",
           "position": "QB",
           "team": "LAR"
-        },
-        {
-          "player_id": "7527",
-          "name": "Mac Jones",
-          "position": "QB",
-          "team": "SF"
         },
         {
           "player_id": "7828",
@@ -902,10 +902,10 @@
           "team": "TEN"
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
-          "position": "RB",
-          "team": "LAR"
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF"
         },
         {
           "player_id": "9504",
