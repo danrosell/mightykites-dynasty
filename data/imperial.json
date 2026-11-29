@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:50:41.040Z",
+  "generated_at": "2026-11-29T03:47:54.162Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -610,10 +610,10 @@
           "team": "DAL"
         },
         {
-          "player_id": "7002",
-          "name": "Juwan Johnson",
+          "player_id": "12506",
+          "name": "Harold Fannin Jr.",
           "position": "TE",
-          "team": "NO"
+          "team": "CLE"
         },
         {
           "player_id": "8167",
@@ -622,10 +622,10 @@
           "team": "GB"
         },
         {
-          "player_id": "12506",
-          "name": "Harold Fannin Jr.",
-          "position": "TE",
-          "team": "CLE"
+          "player_id": "6427",
+          "name": "Ashton Dulin",
+          "position": "WR",
+          "team": "IND"
         },
         {
           "player_id": "7523",
@@ -635,6 +635,12 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE"
+        },
         {
           "player_id": "12530",
           "name": "Travis Hunter",
@@ -648,22 +654,16 @@
           "team": "MIN"
         },
         {
-          "player_id": "13264",
-          "name": "Dohnte Meyers",
-          "position": "WR",
-          "team": "CIN"
-        },
-        {
           "player_id": "13274",
           "name": "Germie Bernard",
           "position": "WR",
           "team": "PIT"
         },
         {
-          "player_id": "6427",
-          "name": "Ashton Dulin",
-          "position": "WR",
-          "team": "IND"
+          "player_id": "7002",
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "team": "NO"
         }
       ],
       "taxi": [
@@ -687,12 +687,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "12472",
-          "name": "Raheim Sanders",
-          "position": "RB",
-          "team": "CLE"
-        },
         {
           "player_id": "8800",
           "name": "Malik Davis",
@@ -1391,10 +1385,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "10218",
-          "name": "Xavier Hutchinson",
-          "position": "WR",
-          "team": "HOU"
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX"
         },
         {
           "player_id": "11566",
@@ -1405,10 +1399,10 @@
       ],
       "bench": [
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX"
+          "player_id": "10218",
+          "name": "Xavier Hutchinson",
+          "position": "WR",
+          "team": "HOU"
         },
         {
           "player_id": "2307",
@@ -2475,12 +2469,6 @@
           "name": "Khalil Shakir",
           "position": "WR",
           "team": "BUF"
-        },
-        {
-          "player_id": "8183",
-          "name": "Brock Purdy",
-          "position": "QB",
-          "team": "SF"
         }
       ],
       "taxi": [
@@ -2509,6 +2497,12 @@
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN"
+        },
+        {
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF"
         }
       ],
       "picks": [

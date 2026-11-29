@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:50:41.328Z",
+  "generated_at": "2026-11-29T03:47:54.629Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -1421,10 +1421,10 @@
           "team": "DET"
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
+          "player_id": "13414",
+          "name": "Kaelon Black",
           "position": "RB",
-          "team": "JAX"
+          "team": "SF"
         },
         {
           "player_id": "7567",
@@ -1433,10 +1433,10 @@
           "team": "TB"
         },
         {
-          "player_id": "13276",
-          "name": "Omar Cooper Jr.",
-          "position": "WR",
-          "team": "NYJ"
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB"
         }
       ],
       "bench": [
@@ -1459,10 +1459,22 @@
           "team": "BUF"
         },
         {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX"
+        },
+        {
           "player_id": "12500",
           "name": "Quinn Ewers",
           "position": "QB",
           "team": "JAX"
+        },
+        {
+          "player_id": "13276",
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "team": "NYJ"
         },
         {
           "player_id": "13338",
@@ -1475,12 +1487,6 @@
           "name": "Cyrus Allen",
           "position": "WR",
           "team": "KC"
-        },
-        {
-          "player_id": "13414",
-          "name": "Kaelon Black",
-          "position": "RB",
-          "team": "SF"
         },
         {
           "player_id": "13726",
@@ -1511,12 +1517,6 @@
           "name": "Jake Ferguson",
           "position": "TE",
           "team": "DAL"
-        },
-        {
-          "player_id": "8111",
-          "name": "Cade Otton",
-          "position": "TE",
-          "team": "TB"
         },
         {
           "player_id": "9511",
