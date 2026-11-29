@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:31:22.267Z",
+  "generated_at": "2026-11-29T21:49:54.099Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 28
+      "daily_waivers_last_ran": 29
     },
     "scoring_settings": {
       "sack": 1,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 82
+      "points": 129.22
     },
     "opponent": {
       "team": "Iron Claw 💚 ",
-      "points": 13.62,
+      "points": 48.36,
       "roster_id": 10
     }
   },
@@ -924,7 +924,7 @@
           "player_id": "6768",
           "name": "Tua Tagovailoa",
           "position": "QB",
-          "team": "ATL"
+          "team": "FA"
         },
         {
           "player_id": "6819",
@@ -3325,7 +3325,7 @@
           "player_id": "11439",
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": "FA"
         },
         {
           "player_id": "11575",
@@ -3816,10 +3816,10 @@
           "team": "HOU"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "5844",
@@ -3912,6 +3912,12 @@
           "name": "Dawson Knox",
           "position": "TE",
           "team": "BUF"
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
         },
         {
           "player_id": "7002",
@@ -4058,10 +4064,10 @@
       "rank": 13,
       "starters": [
         {
-          "player_id": "9999",
-          "name": "Will Levis",
+          "player_id": "5849",
+          "name": "Kyler Murray",
           "position": "QB",
-          "team": "NYJ"
+          "team": "MIN"
         },
         {
           "player_id": "8136",
@@ -4180,12 +4186,6 @@
           "team": "FA"
         },
         {
-          "player_id": "5849",
-          "name": "Kyler Murray",
-          "position": "QB",
-          "team": "MIN"
-        },
-        {
           "player_id": "6803",
           "name": "Brandon Aiyuk",
           "position": "WR",
@@ -4202,6 +4202,12 @@
           "name": "Tyjae Spears",
           "position": "RB",
           "team": "TEN"
+        },
+        {
+          "player_id": "9999",
+          "name": "Will Levis",
+          "position": "QB",
+          "team": "NYJ"
         }
       ],
       "taxi": [

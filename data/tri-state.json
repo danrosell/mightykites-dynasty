@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:31:22.789Z",
+  "generated_at": "2026-11-29T21:49:54.800Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -184,16 +184,16 @@
         "team": "BUF"
       },
       {
-        "player_id": "11604",
-        "name": "Brock Bowers",
-        "position": "TE",
-        "team": "LV"
-      },
-      {
         "player_id": "8210",
         "name": "Chig Okonkwo",
         "position": "TE",
         "team": "WAS"
+      },
+      {
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
+        "position": "RB",
+        "team": "MIA"
       },
       {
         "player_id": "12545",
@@ -216,6 +216,12 @@
         "team": "NE"
       },
       {
+        "player_id": "11604",
+        "name": "Brock Bowers",
+        "position": "TE",
+        "team": "LV"
+      },
+      {
         "player_id": "11630",
         "name": "Roman Wilson",
         "position": "WR",
@@ -232,12 +238,6 @@
         "name": "Oronde Gadsden",
         "position": "TE",
         "team": "LAC"
-      },
-      {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
-        "position": "RB",
-        "team": "MIA"
       },
       {
         "player_id": "12535",
@@ -279,7 +279,7 @@
         "player_id": "6768",
         "name": "Tua Tagovailoa",
         "position": "QB",
-        "team": "ATL"
+        "team": "FA"
       },
       {
         "player_id": "7543",
@@ -403,11 +403,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 36.24
+      "points": 83.26
     },
     "opponent": {
       "team": "White Trash with Cash",
-      "points": 70.96,
+      "points": 76.48,
       "roster_id": 7
     }
   },
@@ -1069,16 +1069,16 @@
           "team": "BUF"
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "position": "TE",
-          "team": "LV"
-        },
-        {
           "player_id": "8210",
           "name": "Chig Okonkwo",
           "position": "TE",
           "team": "WAS"
+        },
+        {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA"
         },
         {
           "player_id": "12545",
@@ -1101,6 +1101,12 @@
           "team": "NE"
         },
         {
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV"
+        },
+        {
           "player_id": "11630",
           "name": "Roman Wilson",
           "position": "WR",
@@ -1117,12 +1123,6 @@
           "name": "Oronde Gadsden",
           "position": "TE",
           "team": "LAC"
-        },
-        {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA"
         },
         {
           "player_id": "12535",
@@ -1164,7 +1164,7 @@
           "player_id": "6768",
           "name": "Tua Tagovailoa",
           "position": "QB",
-          "team": "ATL"
+          "team": "FA"
         },
         {
           "player_id": "7543",
@@ -1738,10 +1738,10 @@
           "team": "DET"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "11610",
+          "name": "Malik Washington",
           "position": "WR",
-          "team": "CIN"
+          "team": "MIA"
         },
         {
           "player_id": "2216",
@@ -1780,12 +1780,6 @@
           "name": "AJ Barner",
           "position": "TE",
           "team": "SEA"
-        },
-        {
-          "player_id": "11610",
-          "name": "Malik Washington",
-          "position": "WR",
-          "team": "MIA"
         },
         {
           "player_id": "12491",
@@ -1840,6 +1834,12 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE"
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
         },
         {
           "player_id": "8408",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:31:22.021Z",
+  "generated_at": "2026-11-29T21:49:53.721Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -61,7 +61,7 @@
       "leg": 12,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 28
+      "daily_waivers_last_ran": 29
     },
     "scoring_settings": {
       "sack": 1,
@@ -314,11 +314,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 73.46
+      "points": 91.36
     },
     "opponent": {
       "team": "Tuten & Bootin’",
-      "points": 44.64,
+      "points": 63.54,
       "roster_id": 10
     }
   },
@@ -816,10 +816,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
+          "player_id": "13394",
+          "name": "Josh Cameron",
           "position": "WR",
-          "team": "CLE"
+          "team": "JAX"
         },
         {
           "player_id": "13301",
@@ -854,10 +854,10 @@
           "team": "NO"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
+          "player_id": "13346",
+          "name": "Denzel Boston",
           "position": "WR",
-          "team": "JAX"
+          "team": "CLE"
         },
         {
           "player_id": "3257",
@@ -2439,13 +2439,19 @@
           "team": "CIN"
         },
         {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "team": "NE"
+        }
+      ],
+      "bench": [
+        {
           "player_id": "4993",
           "name": "Mike Gesicki",
           "position": "TE",
           "team": "CIN"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "5849",
           "name": "Kyler Murray",
@@ -2622,7 +2628,7 @@
           "player_id": "11439",
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": "FA"
         },
         {
           "player_id": "13288",
@@ -3480,10 +3486,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "4177",
+          "name": "Mack Hollins",
           "position": "WR",
-          "team": "CIN"
+          "team": "NE"
         },
         {
           "player_id": "8130",
@@ -3518,16 +3524,16 @@
           "team": "CHI"
         },
         {
-          "player_id": "4177",
-          "name": "Mack Hollins",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "NE"
+          "team": "CIN"
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG"
+          "player_id": "6819",
+          "name": "Michael Pittman Jr.",
+          "position": "WR",
+          "team": "PIT"
         },
         {
           "player_id": "7694",
@@ -3562,14 +3568,7 @@
           "team": "TB"
         }
       ],
-      "reserve": [
-        {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
-          "position": "WR",
-          "team": "PIT"
-        }
-      ],
+      "reserve": [],
       "picks": [
         {
           "season": "2026",

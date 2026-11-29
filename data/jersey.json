@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:31:22.588Z",
+  "generated_at": "2026-11-29T21:49:54.470Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -58,7 +58,7 @@
       "leg": 12,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 28
+      "daily_waivers_last_ran": 29
     },
     "scoring_settings": {
       "sack": 1,
@@ -416,11 +416,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 30.85
+      "points": 75.35
     },
     "opponent": {
       "team": "pvanexter",
-      "points": 16.7,
+      "points": 64.2,
       "roster_id": 4
     }
   },
@@ -652,7 +652,7 @@
           "player_id": "6768",
           "name": "Tua Tagovailoa",
           "position": "QB",
-          "team": "ATL"
+          "team": "FA"
         },
         {
           "player_id": "6803",
@@ -799,10 +799,10 @@
       "rank": 3,
       "starters": [
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
-          "team": "CAR"
+          "team": "LV"
         },
         {
           "player_id": "9221",
@@ -823,10 +823,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
           "position": "WR",
-          "team": "JAX"
+          "team": "NYJ"
         },
         {
           "player_id": "8137",
@@ -835,10 +835,10 @@
           "team": "DAL"
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
+          "player_id": "9480",
+          "name": "Brenton Strange",
           "position": "TE",
-          "team": "LV"
+          "team": "JAX"
         },
         {
           "player_id": "10219",
@@ -861,10 +861,10 @@
           "team": "NE"
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ"
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV"
         },
         {
           "player_id": "11630",
@@ -909,12 +909,6 @@
           "team": "BAL"
         },
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV"
-        },
-        {
           "player_id": "13302",
           "name": "Adam Randall",
           "position": "RB",
@@ -957,15 +951,21 @@
           "team": "LV"
         },
         {
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR"
+        },
+        {
           "player_id": "9229",
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND"
         },
         {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
           "team": "JAX"
         },
         {
@@ -2716,10 +2716,10 @@
           "team": "KC"
         },
         {
-          "player_id": "4034",
-          "name": "Christian McCaffrey",
+          "player_id": "5892",
+          "name": "David Montgomery",
           "position": "RB",
-          "team": "SF"
+          "team": "HOU"
         },
         {
           "player_id": "8150",
@@ -2740,10 +2740,10 @@
           "team": "DET"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
+          "player_id": "2449",
+          "name": "Stefon Diggs",
           "position": "WR",
-          "team": "SF"
+          "team": "WAS"
         },
         {
           "player_id": "8131",
@@ -2752,16 +2752,16 @@
           "team": "NYG"
         },
         {
-          "player_id": "2449",
-          "name": "Stefon Diggs",
+          "player_id": "2216",
+          "name": "Mike Evans",
           "position": "WR",
-          "team": "WAS"
+          "team": "SF"
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
           "position": "RB",
-          "team": "HOU"
+          "team": "SF"
         }
       ],
       "bench": [
@@ -3358,10 +3358,10 @@
           "team": "LAR"
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
+          "player_id": "11631",
+          "name": "Brian Thomas Jr.",
           "position": "WR",
-          "team": "CLE"
+          "team": "JAX"
         },
         {
           "player_id": "7569",
@@ -3414,12 +3414,6 @@
           "team": "NO"
         },
         {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX"
-        },
-        {
           "player_id": "12482",
           "name": "Savion Williams",
           "position": "WR",
@@ -3454,6 +3448,12 @@
           "name": "Sam Roush",
           "position": "TE",
           "team": "CHI"
+        },
+        {
+          "player_id": "13346",
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE"
         },
         {
           "player_id": "3257",
@@ -3700,10 +3700,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "13394",
+          "name": "Josh Cameron",
           "position": "WR",
-          "team": "CIN"
+          "team": "JAX"
         },
         {
           "player_id": "13301",
@@ -3786,16 +3786,16 @@
           "team": "NYJ"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX"
-        },
-        {
           "player_id": "5849",
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN"
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
         },
         {
           "player_id": "7002",
