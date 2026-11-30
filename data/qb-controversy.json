@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:49:54.099Z",
+  "generated_at": "2026-11-30T03:31:21.156Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 129.22
+      "points": 170.02
     },
     "opponent": {
       "team": "Iron Claw 💚 ",
-      "points": 48.36,
+      "points": 90.24,
       "roster_id": 10
     }
   },

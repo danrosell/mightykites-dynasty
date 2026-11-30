@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:49:53.721Z",
+  "generated_at": "2026-11-30T03:31:20.823Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 12,
@@ -314,11 +314,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 91.36
+      "points": 102.46
     },
     "opponent": {
       "team": "Tuten & Bootin’",
-      "points": 63.54,
+      "points": 64.14,
       "roster_id": 10
     }
   },
@@ -2611,9 +2611,9 @@
           "team": "LAC"
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "position": "TE",
+          "player_id": "8180",
+          "name": "Jalen Nailor",
+          "position": "WR",
           "team": "LV"
         },
         {
@@ -2629,6 +2629,12 @@
           "name": "Jaleel McLaughlin",
           "position": "RB",
           "team": "FA"
+        },
+        {
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV"
         },
         {
           "player_id": "13288",
@@ -2647,12 +2653,6 @@
           "name": "Wan'Dale Robinson",
           "position": "WR",
           "team": "TEN"
-        },
-        {
-          "player_id": "8180",
-          "name": "Jalen Nailor",
-          "position": "WR",
-          "team": "LV"
         }
       ],
       "taxi": [
