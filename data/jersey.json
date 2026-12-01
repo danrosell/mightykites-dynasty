@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T15:42:28.236Z",
+  "generated_at": "2026-12-01T07:00:31.213Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 12,
+  "nfl_week": 13,
   "nfl_season": "2026",
   "league": {
     "id": "1312464433087250432",
@@ -28,7 +28,7 @@
       "playoff_type": 1,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 11,
+      "last_scored_leg": 12,
       "daily_waivers_days": 5461,
       "playoff_week_start": 15,
       "waiver_clear_days": 1,
@@ -58,7 +58,7 @@
       "leg": 12,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 29
+      "daily_waivers_last_ran": 30
     },
     "scoring_settings": {
       "sack": 1,
@@ -142,11 +142,11 @@
     "owner_id": "866511772801196032",
     "team_name": "TheMightyKites",
     "is_me": true,
-    "record": "7-4",
+    "record": "7-5",
     "wins": 7,
-    "losses": 4,
-    "points_for": 1411.99,
-    "rank": 4,
+    "losses": 5,
+    "points_for": 1521.25,
+    "rank": 5,
     "starters": [
       {
         "player_id": "4984",
@@ -416,12 +416,12 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 81.05
+      "points": 0
     },
     "opponent": {
-      "team": "pvanexter",
-      "points": 87.2,
-      "roster_id": 4
+      "team": "Tenacious D",
+      "points": 0,
+      "roster_id": 2
     }
   },
   "my_picks": [
@@ -502,10 +502,10 @@
       "owner_id": "646587866931236864",
       "team_name": "PRIMETIME",
       "is_me": false,
-      "record": "9-2",
-      "wins": 9,
+      "record": "10-2",
+      "wins": 10,
       "losses": 2,
-      "points_for": 1652,
+      "points_for": 1860.35,
       "rank": 1,
       "starters": [
         {
@@ -792,10 +792,10 @@
       "owner_id": "405783718150565888",
       "team_name": "Tenacious D",
       "is_me": false,
-      "record": "8-3",
-      "wins": 8,
+      "record": "9-3",
+      "wins": 9,
       "losses": 3,
-      "points_for": 1710.25,
+      "points_for": 1871.35,
       "rank": 3,
       "starters": [
         {
@@ -1117,10 +1117,10 @@
       "owner_id": "651198204880187392",
       "team_name": "The Rusty Trombones",
       "is_me": false,
-      "record": "1-10",
+      "record": "1-11",
       "wins": 1,
-      "losses": 10,
-      "points_for": 1008.4,
+      "losses": 11,
+      "points_for": 1091.75,
       "rank": 12,
       "starters": [
         {
@@ -1477,10 +1477,10 @@
       "owner_id": "469353230271246336",
       "team_name": "pvanexter",
       "is_me": false,
-      "record": "2-9",
-      "wins": 2,
+      "record": "3-9",
+      "wins": 3,
       "losses": 9,
-      "points_for": 1061.35,
+      "points_for": 1177.25,
       "rank": 11,
       "starters": [
         {
@@ -1603,7 +1603,7 @@
           "player_id": "5870",
           "name": "Daniel Jones",
           "position": "QB",
-          "team": "FA"
+          "team": "ATL"
         },
         {
           "player_id": "6130",
@@ -1798,11 +1798,11 @@
       "owner_id": "866511772801196032",
       "team_name": "TheMightyKites",
       "is_me": true,
-      "record": "7-4",
+      "record": "7-5",
       "wins": 7,
-      "losses": 4,
-      "points_for": 1411.99,
-      "rank": 4,
+      "losses": 5,
+      "points_for": 1521.25,
+      "rank": 5,
       "starters": [
         {
           "player_id": "4984",
@@ -2074,10 +2074,10 @@
       "owner_id": "655144672024444928",
       "team_name": "Beast Mode",
       "is_me": false,
-      "record": "5-6",
+      "record": "5-7",
       "wins": 5,
-      "losses": 6,
-      "points_for": 1336.5,
+      "losses": 7,
+      "points_for": 1439.65,
       "rank": 7,
       "starters": [
         {
@@ -2385,10 +2385,10 @@
       "owner_id": "655180332705849344",
       "team_name": "LSU BOYZZZ",
       "is_me": false,
-      "record": "6-5",
+      "record": "6-6",
       "wins": 6,
-      "losses": 5,
-      "points_for": 1293.1,
+      "losses": 6,
+      "points_for": 1357.9,
       "rank": 6,
       "starters": [
         {
@@ -2553,7 +2553,7 @@
           "player_id": "8129",
           "name": "Dameon Pierce",
           "position": "RB",
-          "team": "FA"
+          "team": "CHI"
         },
         {
           "player_id": "8136",
@@ -2703,10 +2703,10 @@
       "owner_id": "920729976993824768",
       "team_name": "Prestige Worldwide ***",
       "is_me": false,
-      "record": "9-2",
-      "wins": 9,
+      "record": "10-2",
+      "wins": 10,
       "losses": 2,
-      "points_for": 1575.15,
+      "points_for": 1662.05,
       "rank": 2,
       "starters": [
         {
@@ -3021,10 +3021,10 @@
       "owner_id": "444967805956124672",
       "team_name": "Bijans World",
       "is_me": false,
-      "record": "5-6",
+      "record": "5-7",
       "wins": 5,
-      "losses": 6,
-      "points_for": 1217.85,
+      "losses": 7,
+      "points_for": 1388.05,
       "rank": 8,
       "starters": [
         {
@@ -3333,10 +3333,10 @@
       "owner_id": "653300850810236928",
       "team_name": "kherri04",
       "is_me": false,
-      "record": "4-7",
-      "wins": 4,
+      "record": "5-7",
+      "wins": 5,
       "losses": 7,
-      "points_for": 1128.9,
+      "points_for": 1286.1,
       "rank": 9,
       "starters": [
         {
@@ -3651,11 +3651,11 @@
       "owner_id": "76814635617370112",
       "team_name": "James Jones #1 WR",
       "is_me": false,
-      "record": "7-4",
-      "wins": 7,
+      "record": "8-4",
+      "wins": 8,
       "losses": 4,
-      "points_for": 1279.85,
-      "rank": 5,
+      "points_for": 1385.25,
+      "rank": 4,
       "starters": [
         {
           "player_id": "11566",
@@ -3976,10 +3976,10 @@
       "owner_id": "921190198774525952",
       "team_name": "Roll Tide ",
       "is_me": false,
-      "record": "3-8",
+      "record": "3-9",
       "wins": 3,
-      "losses": 8,
-      "points_for": 1117.15,
+      "losses": 9,
+      "points_for": 1230.3,
       "rank": 10,
       "starters": [
         {

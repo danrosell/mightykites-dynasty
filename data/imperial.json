@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T15:42:27.600Z",
+  "generated_at": "2026-12-01T07:00:30.414Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 12,
+  "nfl_week": 13,
   "nfl_season": "2026",
   "league": {
     "id": "1393340029132079104",
@@ -29,7 +29,7 @@
       "playoff_type": 1,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 11,
+      "last_scored_leg": 12,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -61,7 +61,7 @@
       "leg": 12,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 29
+      "daily_waivers_last_ran": 30
     },
     "scoring_settings": {
       "sack": 1,
@@ -130,11 +130,11 @@
     "owner_id": "866511772801196032",
     "team_name": "TheMightyKites",
     "is_me": true,
-    "record": "7-4",
-    "wins": 7,
+    "record": "8-4",
+    "wins": 8,
     "losses": 4,
-    "points_for": 1161.6,
-    "rank": 6,
+    "points_for": 1264.06,
+    "rank": 5,
     "starters": [
       {
         "player_id": "3198",
@@ -314,12 +314,12 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 102.46
+      "points": 0
     },
     "opponent": {
-      "team": "Tuten & Bootin’",
-      "points": 64.14,
-      "roster_id": 10
+      "team": "Shake & Bake",
+      "points": 0,
+      "roster_id": 15
     }
   },
   "my_picks": [
@@ -393,11 +393,11 @@
       "owner_id": "866511772801196032",
       "team_name": "TheMightyKites",
       "is_me": true,
-      "record": "7-4",
-      "wins": 7,
+      "record": "8-4",
+      "wins": 8,
       "losses": 4,
-      "points_for": 1161.6,
-      "rank": 6,
+      "points_for": 1264.06,
+      "rank": 5,
       "starters": [
         {
           "player_id": "3198",
@@ -579,10 +579,10 @@
       "owner_id": "646587866931236864",
       "team_name": "Chosen Sentinels ",
       "is_me": false,
-      "record": "8-3",
-      "wins": 8,
+      "record": "9-3",
+      "wins": 9,
       "losses": 3,
-      "points_for": 1227.5,
+      "points_for": 1320.82,
       "rank": 3,
       "starters": [
         {
@@ -779,10 +779,10 @@
       "owner_id": "240850597853523968",
       "team_name": "Diamond Dogs",
       "is_me": false,
-      "record": "5-6",
+      "record": "5-7",
       "wins": 5,
-      "losses": 6,
-      "points_for": 982.52,
+      "losses": 7,
+      "points_for": 1075.74,
       "rank": 12,
       "starters": [
         {
@@ -999,11 +999,11 @@
       "owner_id": "997275974532124672",
       "team_name": "Trade Federation",
       "is_me": false,
-      "record": "3-8",
+      "record": "3-9",
       "wins": 3,
-      "losses": 8,
-      "points_for": 975.52,
-      "rank": 14,
+      "losses": 9,
+      "points_for": 1023.82,
+      "rank": 15,
       "starters": [
         {
           "player_id": "4866",
@@ -1150,10 +1150,10 @@
       "owner_id": "405783718150565888",
       "team_name": "The Jersey Syndicate",
       "is_me": false,
-      "record": "5-6",
+      "record": "5-7",
       "wins": 5,
-      "losses": 6,
-      "points_for": 932.36,
+      "losses": 7,
+      "points_for": 1037.06,
       "rank": 13,
       "starters": [
         {
@@ -1342,10 +1342,10 @@
       "owner_id": "853771044882878464",
       "team_name": "COMMANDO Squad",
       "is_me": false,
-      "record": "1-10",
+      "record": "1-11",
       "wins": 1,
-      "losses": 10,
-      "points_for": 951.14,
+      "losses": 11,
+      "points_for": 1054.54,
       "rank": 17,
       "starters": [
         {
@@ -1420,7 +1420,7 @@
           "player_id": "5870",
           "name": "Daniel Jones",
           "position": "QB",
-          "team": "FA"
+          "team": "ATL"
         }
       ],
       "taxi": [
@@ -1516,11 +1516,11 @@
       "owner_id": "837558765766148096",
       "team_name": "DatTightDik",
       "is_me": false,
-      "record": "7-4",
-      "wins": 7,
+      "record": "8-4",
+      "wins": 8,
       "losses": 4,
-      "points_for": 1081.68,
-      "rank": 7,
+      "points_for": 1208.62,
+      "rank": 6,
       "starters": [
         {
           "player_id": "9509",
@@ -1687,11 +1687,11 @@
       "owner_id": "1113561927516647424",
       "team_name": "Welcome to the Gulag ",
       "is_me": false,
-      "record": "6-5",
-      "wins": 6,
+      "record": "7-5",
+      "wins": 7,
       "losses": 5,
-      "points_for": 1176.34,
-      "rank": 9,
+      "points_for": 1321.56,
+      "rank": 7,
       "starters": [
         {
           "player_id": "9221",
@@ -1866,10 +1866,10 @@
       "owner_id": "651198204880187392",
       "team_name": "The Rusty Trombones",
       "is_me": false,
-      "record": "2-9",
+      "record": "2-10",
       "wins": 2,
-      "losses": 9,
-      "points_for": 977.28,
+      "losses": 10,
+      "points_for": 1045.5,
       "rank": 16,
       "starters": [
         {
@@ -2053,11 +2053,11 @@
       "owner_id": "562785236463558656",
       "team_name": "Tuten & Bootin’",
       "is_me": false,
-      "record": "7-4",
+      "record": "7-5",
       "wins": 7,
-      "losses": 4,
-      "points_for": 1237,
-      "rank": 5,
+      "losses": 5,
+      "points_for": 1301.14,
+      "rank": 8,
       "starters": [
         {
           "player_id": "13414",
@@ -2205,10 +2205,10 @@
       "owner_id": "728386650316595200",
       "team_name": "Last Place",
       "is_me": false,
-      "record": "1-10",
+      "record": "1-11",
       "wins": 1,
-      "losses": 10,
-      "points_for": 731.2,
+      "losses": 11,
+      "points_for": 798.5,
       "rank": 18,
       "starters": [
         {
@@ -2390,10 +2390,10 @@
       "owner_id": "860239702840692736",
       "team_name": "Big Willie Style ",
       "is_me": false,
-      "record": "8-3",
-      "wins": 8,
+      "record": "9-3",
+      "wins": 9,
       "losses": 3,
-      "points_for": 1149.62,
+      "points_for": 1234.64,
       "rank": 4,
       "starters": [
         {
@@ -2568,11 +2568,11 @@
       "owner_id": "989223576035233792",
       "team_name": "The X Factors",
       "is_me": false,
-      "record": "9-2",
-      "wins": 9,
+      "record": "10-2",
+      "wins": 10,
       "losses": 2,
-      "points_for": 1158.26,
-      "rank": 1,
+      "points_for": 1272.3,
+      "rank": 2,
       "starters": [
         {
           "player_id": "12481",
@@ -2628,7 +2628,7 @@
           "player_id": "11439",
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "FA"
+          "team": "LAC"
         },
         {
           "player_id": "11604",
@@ -2738,11 +2738,11 @@
       "owner_id": "998355322244861952",
       "team_name": "nickdemarinis",
       "is_me": false,
-      "record": "9-2",
-      "wins": 9,
+      "record": "10-2",
+      "wins": 10,
       "losses": 2,
-      "points_for": 1152.48,
-      "rank": 2,
+      "points_for": 1277.04,
+      "rank": 1,
       "starters": [
         {
           "player_id": "6813",
@@ -2801,12 +2801,6 @@
           "team": "ARI"
         },
         {
-          "player_id": "3155",
-          "name": "Laquon Treadwell",
-          "position": "WR",
-          "team": "IND"
-        },
-        {
           "player_id": "3321",
           "name": "Tyreek Hill",
           "position": "WR",
@@ -2817,6 +2811,12 @@
           "name": "Alvin Kamara",
           "position": "RB",
           "team": "NO"
+        },
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA"
         },
         {
           "player_id": "9229",
@@ -2839,12 +2839,6 @@
           "name": "Jayden Reed",
           "position": "WR",
           "team": "GB"
-        },
-        {
-          "player_id": "4943",
-          "name": "Sam Darnold",
-          "position": "QB",
-          "team": "SEA"
         },
         {
           "player_id": "5927",
@@ -2931,10 +2925,10 @@
       "owner_id": "1393669384832036864",
       "team_name": "Shake & Bake",
       "is_me": false,
-      "record": "6-5",
+      "record": "6-6",
       "wins": 6,
-      "losses": 5,
-      "points_for": 1123.94,
+      "losses": 6,
+      "points_for": 1207.26,
       "rank": 11,
       "starters": [
         {
@@ -3103,11 +3097,11 @@
       "owner_id": "920729976993824768",
       "team_name": "The Superb Owls",
       "is_me": false,
-      "record": "6-5",
-      "wins": 6,
+      "record": "7-5",
+      "wins": 7,
       "losses": 5,
-      "points_for": 1152.04,
-      "rank": 10,
+      "points_for": 1281.96,
+      "rank": 9,
       "starters": [
         {
           "player_id": "12507",
@@ -3282,11 +3276,11 @@
       "owner_id": "853768203292241920",
       "team_name": "tater salad",
       "is_me": false,
-      "record": "3-8",
-      "wins": 3,
+      "record": "4-8",
+      "wins": 4,
       "losses": 8,
-      "points_for": 945.96,
-      "rank": 15,
+      "points_for": 1037.1,
+      "rank": 14,
       "starters": [
         {
           "player_id": "7543",
@@ -3461,11 +3455,11 @@
       "owner_id": "988442937585401856",
       "team_name": "Eyes On The Prize McBride",
       "is_me": false,
-      "record": "6-5",
+      "record": "6-6",
       "wins": 6,
-      "losses": 5,
-      "points_for": 1259.84,
-      "rank": 8,
+      "losses": 6,
+      "points_for": 1377.38,
+      "rank": 10,
       "starters": [
         {
           "player_id": "8138",

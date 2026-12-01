@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T15:42:28.516Z",
+  "generated_at": "2026-12-01T07:00:31.455Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 12,
+  "nfl_week": 13,
   "nfl_season": "2026",
   "league": {
     "id": "1312173783108300800",
@@ -29,7 +29,7 @@
       "playoff_type": 1,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 11,
+      "last_scored_leg": 12,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -141,10 +141,10 @@
     "owner_id": "866511772801196032",
     "team_name": "TheMightyKites",
     "is_me": true,
-    "record": "6-5",
+    "record": "6-6",
     "wins": 6,
-    "losses": 5,
-    "points_for": 1520.16,
+    "losses": 6,
+    "points_for": 1640.32,
     "rank": 5,
     "starters": [
       {
@@ -403,12 +403,12 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 90.46
+      "points": 0
     },
     "opponent": {
-      "team": "White Trash with Cash",
-      "points": 128.3,
-      "roster_id": 7
+      "team": "Tenacious D",
+      "points": 0,
+      "roster_id": 5
     }
   },
   "my_picks": [
@@ -482,11 +482,11 @@
       "owner_id": "85219789974683648",
       "team_name": "Average Joe's Gym 2qb",
       "is_me": false,
-      "record": "4-7",
-      "wins": 4,
+      "record": "5-7",
+      "wins": 5,
       "losses": 7,
-      "points_for": 1283.64,
-      "rank": 8,
+      "points_for": 1422.9,
+      "rank": 7,
       "starters": [
         {
           "player_id": "12522",
@@ -767,11 +767,11 @@
       "owner_id": "651198204880187392",
       "team_name": "The Rusty Trombones",
       "is_me": false,
-      "record": "4-7",
+      "record": "4-8",
       "wins": 4,
-      "losses": 7,
-      "points_for": 1472.08,
-      "rank": 7,
+      "losses": 8,
+      "points_for": 1632.34,
+      "rank": 8,
       "starters": [
         {
           "player_id": "9228",
@@ -1026,10 +1026,10 @@
       "owner_id": "866511772801196032",
       "team_name": "TheMightyKites",
       "is_me": true,
-      "record": "6-5",
+      "record": "6-6",
       "wins": 6,
-      "losses": 5,
-      "points_for": 1520.16,
+      "losses": 6,
+      "points_for": 1640.32,
       "rank": 5,
       "starters": [
         {
@@ -1290,10 +1290,10 @@
       "owner_id": "562785236463558656",
       "team_name": "kylec55",
       "is_me": false,
-      "record": "2-9",
+      "record": "2-10",
       "wins": 2,
-      "losses": 9,
-      "points_for": 1166.94,
+      "losses": 10,
+      "points_for": 1240.04,
       "rank": 10,
       "starters": [
         {
@@ -1707,11 +1707,11 @@
       "owner_id": "405783718150565888",
       "team_name": "Tenacious D",
       "is_me": false,
-      "record": "8-3",
+      "record": "8-4",
       "wins": 8,
-      "losses": 3,
-      "points_for": 1640.46,
-      "rank": 1,
+      "losses": 4,
+      "points_for": 1753.2,
+      "rank": 2,
       "starters": [
         {
           "player_id": "1166",
@@ -1923,10 +1923,10 @@
       "owner_id": "646587866931236864",
       "team_name": "The Big Tuna",
       "is_me": false,
-      "record": "7-4",
-      "wins": 7,
+      "record": "8-4",
+      "wins": 8,
       "losses": 4,
-      "points_for": 1618.4,
+      "points_for": 1747.74,
       "rank": 3,
       "starters": [
         {
@@ -2186,10 +2186,10 @@
       "owner_id": "997278783776296960",
       "team_name": "White Trash with Cash",
       "is_me": false,
-      "record": "7-4",
-      "wins": 7,
+      "record": "8-4",
+      "wins": 8,
       "losses": 4,
-      "points_for": 1555.34,
+      "points_for": 1683.64,
       "rank": 4,
       "starters": [
         {
@@ -2324,7 +2324,7 @@
           "player_id": "5870",
           "name": "Daniel Jones",
           "position": "QB",
-          "team": "FA"
+          "team": "ATL"
         },
         {
           "player_id": "6797",
@@ -2486,11 +2486,11 @@
       "owner_id": "920449095888674816",
       "team_name": "jayjay1823",
       "is_me": false,
-      "record": "8-3",
-      "wins": 8,
+      "record": "9-3",
+      "wins": 9,
       "losses": 3,
-      "points_for": 1600.24,
-      "rank": 2,
+      "points_for": 1793.82,
+      "rank": 1,
       "starters": [
         {
           "player_id": "6770",
@@ -2773,10 +2773,10 @@
       "owner_id": "920517589149769728",
       "team_name": "Ruhungry",
       "is_me": false,
-      "record": "3-8",
-      "wins": 3,
+      "record": "4-8",
+      "wins": 4,
       "losses": 8,
-      "points_for": 1337.94,
+      "points_for": 1449.82,
       "rank": 9,
       "starters": [
         {
@@ -3046,10 +3046,10 @@
       "owner_id": "443834601794695168",
       "team_name": "nrandazzo624",
       "is_me": false,
-      "record": "6-5",
+      "record": "6-6",
       "wins": 6,
-      "losses": 5,
-      "points_for": 1516.58,
+      "losses": 6,
+      "points_for": 1618.4,
       "rank": 6,
       "starters": [
         {
