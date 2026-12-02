@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:00:31.213Z",
+  "generated_at": "2026-12-02T04:39:22.379Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -11,7 +11,7 @@
     "status": "in_season",
     "settings": {
       "best_ball": 0,
-      "last_report": 11,
+      "last_report": 12,
       "waiver_budget": 200,
       "disable_adds": 0,
       "divisions": 0,
@@ -58,7 +58,7 @@
       "leg": 12,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 30
+      "daily_waivers_last_ran": 1
     },
     "scoring_settings": {
       "sack": 1,
@@ -1154,16 +1154,16 @@
           "team": "TB"
         },
         {
-          "player_id": "10213",
-          "name": "Tre Tucker",
+          "player_id": "13274",
+          "name": "Germie Bernard",
           "position": "WR",
-          "team": "LV"
+          "team": "PIT"
         },
         {
-          "player_id": "9479",
-          "name": "Darnell Washington",
+          "player_id": "9484",
+          "name": "Tucker Kraft",
           "position": "TE",
-          "team": "PIT"
+          "team": "GB"
         },
         {
           "player_id": "11637",
@@ -1172,13 +1172,25 @@
           "team": "BUF"
         },
         {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE"
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "team": "LV"
+        },
+        {
           "player_id": "10218",
           "name": "Xavier Hutchinson",
           "position": "WR",
           "team": "HOU"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "10222",
           "name": "Jayden Reed",
@@ -1204,12 +1216,6 @@
           "team": "LAC"
         },
         {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "position": "RB",
-          "team": "CLE"
-        },
-        {
           "player_id": "12471",
           "name": "DJ Giddens",
           "position": "RB",
@@ -1226,12 +1232,6 @@
           "name": "Cam Ward",
           "position": "QB",
           "team": "TEN"
-        },
-        {
-          "player_id": "13274",
-          "name": "Germie Bernard",
-          "position": "WR",
-          "team": "PIT"
         },
         {
           "player_id": "13288",
@@ -1276,14 +1276,14 @@
           "team": "MIA"
         },
         {
-          "player_id": "9481",
-          "name": "Luke Musgrave",
+          "player_id": "9479",
+          "name": "Darnell Washington",
           "position": "TE",
-          "team": "GB"
+          "team": "PIT"
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
+          "player_id": "9481",
+          "name": "Luke Musgrave",
           "position": "TE",
           "team": "GB"
         },
@@ -2716,10 +2716,10 @@
           "team": "KC"
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
           "position": "RB",
-          "team": "HOU"
+          "team": "WAS"
         },
         {
           "player_id": "8150",
@@ -2790,12 +2790,6 @@
           "team": "KC"
         },
         {
-          "player_id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "position": "RB",
-          "team": "WAS"
-        },
-        {
           "player_id": "13293",
           "name": "Ja'Kobi Lane",
           "position": "WR",
@@ -2850,6 +2844,12 @@
           "team": "TB"
         },
         {
+          "player_id": "5892",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU"
+        },
+        {
           "player_id": "6865",
           "name": "Colby Parkinson",
           "position": "TE",
@@ -2859,7 +2859,7 @@
           "player_id": "7049",
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": "FA"
         },
         {
           "player_id": "7527",
@@ -3682,10 +3682,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "NYJ"
+          "team": "CIN"
         },
         {
           "player_id": "12519",
@@ -3706,10 +3706,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "13301",
-          "name": "Antonio Williams",
-          "position": "WR",
-          "team": "WAS"
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI"
         }
       ],
       "bench": [
@@ -3780,6 +3780,12 @@
           "team": "NYG"
         },
         {
+          "player_id": "13301",
+          "name": "Antonio Williams",
+          "position": "WR",
+          "team": "WAS"
+        },
+        {
           "player_id": "13330",
           "name": "Kenyon Sadiq",
           "position": "TE",
@@ -3790,12 +3796,6 @@
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN"
-        },
-        {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN"
         },
         {
           "player_id": "7002",
@@ -3816,10 +3816,10 @@
           "team": "ARI"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI"
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "team": "NYJ"
         },
         {
           "player_id": "8147",
@@ -4126,7 +4126,7 @@
           "player_id": "6828",
           "name": "AJ Dillon",
           "position": "RB",
-          "team": "CAR"
+          "team": "FA"
         },
         {
           "player_id": "7562",

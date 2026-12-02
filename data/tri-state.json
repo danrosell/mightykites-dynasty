@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:00:31.455Z",
+  "generated_at": "2026-12-02T04:39:22.690Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -11,7 +11,7 @@
     "status": "in_season",
     "settings": {
       "best_ball": 0,
-      "last_report": 11,
+      "last_report": 12,
       "waiver_budget": 200,
       "disable_adds": 0,
       "divisions": 2,
@@ -61,7 +61,7 @@
       "leg": 12,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 30
+      "daily_waivers_last_ran": 1
     },
     "scoring_settings": {
       "sack": 2,
@@ -525,22 +525,22 @@
           "team": "PHI"
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE",
-          "team": "BAL"
-        },
-        {
           "player_id": "8130",
           "name": "Trey McBride",
           "position": "TE",
           "team": "ARI"
         },
         {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
-          "position": "QB",
-          "team": "BAL"
+          "player_id": "7021",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT"
+        },
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR"
         }
       ],
       "bench": [
@@ -575,10 +575,10 @@
           "team": "SF"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR"
+          "player_id": "3257",
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "team": "BAL"
         },
         {
           "player_id": "3271",
@@ -599,16 +599,16 @@
           "team": "SF"
         },
         {
+          "player_id": "5012",
+          "name": "Mark Andrews",
+          "position": "TE",
+          "team": "BAL"
+        },
+        {
           "player_id": "6783",
           "name": "Jerry Jeudy",
           "position": "WR",
           "team": "CLE"
-        },
-        {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT"
         },
         {
           "player_id": "8136",
@@ -822,8 +822,8 @@
           "team": "CAR"
         },
         {
-          "player_id": "7527",
-          "name": "Mac Jones",
+          "player_id": "8183",
+          "name": "Brock Purdy",
           "position": "QB",
           "team": "SF"
         }
@@ -878,6 +878,12 @@
           "team": "LAR"
         },
         {
+          "player_id": "7527",
+          "name": "Mac Jones",
+          "position": "QB",
+          "team": "SF"
+        },
+        {
           "player_id": "7828",
           "name": "Noah Gray",
           "position": "TE",
@@ -900,12 +906,6 @@
           "name": "Wan'Dale Robinson",
           "position": "WR",
           "team": "TEN"
-        },
-        {
-          "player_id": "8183",
-          "name": "Brock Purdy",
-          "position": "QB",
-          "team": "SF"
         },
         {
           "player_id": "9504",
@@ -1738,10 +1738,10 @@
           "team": "DET"
         },
         {
-          "player_id": "11610",
-          "name": "Malik Washington",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "MIA"
+          "team": "CIN"
         },
         {
           "player_id": "2216",
@@ -1762,24 +1762,24 @@
           "team": "SF"
         },
         {
-          "player_id": "4017",
-          "name": "Deshaun Watson",
-          "position": "QB",
-          "team": "CLE"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "11557",
           "name": "Joe Milton",
           "position": "QB",
           "team": "PHI"
-        },
+        }
+      ],
+      "bench": [
         {
           "player_id": "11603",
           "name": "AJ Barner",
           "position": "TE",
           "team": "SEA"
+        },
+        {
+          "player_id": "11610",
+          "name": "Malik Washington",
+          "position": "WR",
+          "team": "MIA"
         },
         {
           "player_id": "12491",
@@ -1812,6 +1812,12 @@
           "team": "LAR"
         },
         {
+          "player_id": "4017",
+          "name": "Deshaun Watson",
+          "position": "QB",
+          "team": "CLE"
+        },
+        {
           "player_id": "4035",
           "name": "Alvin Kamara",
           "position": "RB",
@@ -1834,12 +1840,6 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE"
-        },
-        {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN"
         },
         {
           "player_id": "8408",
@@ -2049,7 +2049,7 @@
           "player_id": "7049",
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": "FA"
         },
         {
           "player_id": "7600",
@@ -2193,16 +2193,16 @@
       "rank": 4,
       "starters": [
         {
-          "player_id": "11563",
-          "name": "Bo Nix",
+          "player_id": "4943",
+          "name": "Sam Darnold",
           "position": "QB",
-          "team": "DEN"
+          "team": "SEA"
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
+          "player_id": "12507",
+          "name": "Omarion Hampton",
           "position": "RB",
-          "team": "KC"
+          "team": "LAC"
         },
         {
           "player_id": "7588",
@@ -2223,10 +2223,10 @@
           "team": "DAL"
         },
         {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
+          "player_id": "11620",
+          "name": "Rome Odunze",
           "position": "WR",
-          "team": "JAX"
+          "team": "CHI"
         },
         {
           "player_id": "9484",
@@ -2235,24 +2235,24 @@
           "team": "GB"
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
+          "player_id": "13337",
+          "name": "Emmett Johnson",
           "position": "RB",
-          "team": "LV"
+          "team": "KC"
         },
         {
-          "player_id": "4943",
-          "name": "Sam Darnold",
+          "player_id": "11563",
+          "name": "Bo Nix",
           "position": "QB",
-          "team": "SEA"
+          "team": "DEN"
         }
       ],
       "bench": [
         {
-          "player_id": "11620",
-          "name": "Rome Odunze",
+          "player_id": "11631",
+          "name": "Brian Thomas Jr.",
           "position": "WR",
-          "team": "CHI"
+          "team": "JAX"
         },
         {
           "player_id": "12492",
@@ -2267,16 +2267,16 @@
           "team": "GB"
         },
         {
-          "player_id": "12507",
-          "name": "Omarion Hampton",
-          "position": "RB",
-          "team": "LAC"
-        },
-        {
           "player_id": "12511",
           "name": "Will Howard",
           "position": "QB",
           "team": "PIT"
+        },
+        {
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV"
         },
         {
           "player_id": "13150",
@@ -2313,12 +2313,6 @@
           "name": "Eli Stowers",
           "position": "TE",
           "team": "PHI"
-        },
-        {
-          "player_id": "5854",
-          "name": "Drew Lock",
-          "position": "QB",
-          "team": "SEA"
         },
         {
           "player_id": "5870",
@@ -2371,6 +2365,12 @@
           "name": "Jayden Higgins",
           "position": "WR",
           "team": "HOU"
+        },
+        {
+          "player_id": "5854",
+          "name": "Drew Lock",
+          "position": "QB",
+          "team": "SEA"
         }
       ],
       "picks": [
@@ -2505,10 +2505,10 @@
           "team": "DET"
         },
         {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
+          "player_id": "5967",
+          "name": "Tony Pollard",
           "position": "RB",
-          "team": "IND"
+          "team": "TEN"
         },
         {
           "player_id": "8144",
@@ -2535,10 +2535,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "5967",
-          "name": "Tony Pollard",
-          "position": "RB",
-          "team": "TEN"
+          "player_id": "13346",
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE"
         },
         {
           "player_id": "9758",
@@ -2597,12 +2597,6 @@
           "team": "PIT"
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
-          "position": "WR",
-          "team": "CLE"
-        },
-        {
           "player_id": "13405",
           "name": "Kaytron Allen",
           "position": "RB",
@@ -2613,6 +2607,12 @@
           "name": "Brandon Aiyuk",
           "position": "WR",
           "team": "WAS"
+        },
+        {
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
+          "position": "RB",
+          "team": "IND"
         },
         {
           "player_id": "7567",
@@ -3065,10 +3065,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "4866",
-          "name": "Saquon Barkley",
+          "player_id": "7611",
+          "name": "Rhamondre Stevenson",
           "position": "RB",
-          "team": "PHI"
+          "team": "NE"
         },
         {
           "player_id": "11632",
@@ -3169,6 +3169,12 @@
           "team": "MIN"
         },
         {
+          "player_id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI"
+        },
+        {
           "player_id": "4892",
           "name": "Baker Mayfield",
           "position": "QB",
@@ -3185,12 +3191,6 @@
           "name": "Michael Pittman Jr.",
           "position": "WR",
           "team": "PIT"
-        },
-        {
-          "player_id": "7611",
-          "name": "Rhamondre Stevenson",
-          "position": "RB",
-          "team": "NE"
         },
         {
           "player_id": "8154",
