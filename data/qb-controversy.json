@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:39:22.008Z",
+  "generated_at": "2026-12-03T05:13:16.625Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -57,11 +57,11 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 1,
-      "leg": 12,
+      "leg": 13,
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 1
+      "daily_waivers_last_ran": 2
     },
     "scoring_settings": {
       "sack": 1,
@@ -879,6 +879,12 @@
           "team": "DAL"
         },
         {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI"
+        },
+        {
           "player_id": "13273",
           "name": "Josh Cuevas",
           "position": "TE",
@@ -909,12 +915,6 @@
           "team": "DEN"
         },
         {
-          "player_id": "4179",
-          "name": "Joshua Dobbs",
-          "position": "QB",
-          "team": "DET"
-        },
-        {
           "player_id": "6130",
           "name": "Devin Singletary",
           "position": "RB",
@@ -936,7 +936,7 @@
           "player_id": "7561",
           "name": "Elijah Mitchell",
           "position": "RB",
-          "team": "PHI"
+          "team": "FA"
         },
         {
           "player_id": "7585",
@@ -1173,7 +1173,7 @@
           "player_id": "12457",
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": "PHI"
+          "team": "FA"
         },
         {
           "player_id": "13275",
@@ -1385,10 +1385,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
-          "team": "LV"
+          "team": "JAX"
         },
         {
           "player_id": "9224",
@@ -1459,16 +1459,16 @@
           "team": "BUF"
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX"
-        },
-        {
           "player_id": "12500",
           "name": "Quinn Ewers",
           "position": "QB",
           "team": "JAX"
+        },
+        {
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV"
         },
         {
           "player_id": "13276",
@@ -1933,10 +1933,10 @@
       "rank": 3,
       "starters": [
         {
-          "player_id": "4017",
-          "name": "Deshaun Watson",
+          "player_id": "421",
+          "name": "Matthew Stafford",
           "position": "QB",
-          "team": "CLE"
+          "team": "LAR"
         },
         {
           "player_id": "7588",
@@ -1975,10 +1975,10 @@
           "team": "KC"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
           "position": "RB",
-          "team": "BAL"
+          "team": "ARI"
         },
         {
           "player_id": "5967",
@@ -2037,16 +2037,22 @@
           "team": "NYJ"
         },
         {
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL"
+        },
+        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
           "team": "NE"
         },
         {
-          "player_id": "421",
-          "name": "Matthew Stafford",
+          "player_id": "4017",
+          "name": "Deshaun Watson",
           "position": "QB",
-          "team": "LAR"
+          "team": "CLE"
         },
         {
           "player_id": "4981",
@@ -2065,12 +2071,6 @@
           "name": "Rashod Bateman",
           "position": "WR",
           "team": "BAL"
-        },
-        {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI"
         },
         {
           "player_id": "9493",
@@ -2220,10 +2220,10 @@
           "team": "KC"
         },
         {
-          "player_id": "9479",
-          "name": "Darnell Washington",
+          "player_id": "12473",
+          "name": "Mitchell Evans",
           "position": "TE",
-          "team": "PIT"
+          "team": "CAR"
         },
         {
           "player_id": "8121",
@@ -2264,12 +2264,6 @@
           "team": "ATL"
         },
         {
-          "player_id": "11574",
-          "name": "Dylan Laube",
-          "position": "RB",
-          "team": "LV"
-        },
-        {
           "player_id": "11762",
           "name": "Anthony Gould",
           "position": "WR",
@@ -2286,12 +2280,6 @@
           "name": "Jeremiyah Love",
           "position": "RB",
           "team": "ARI"
-        },
-        {
-          "player_id": "4144",
-          "name": "Jonnu Smith",
-          "position": "TE",
-          "team": "GB"
         },
         {
           "player_id": "4454",
@@ -2318,10 +2306,22 @@
           "team": "DEN"
         },
         {
+          "player_id": "7812",
+          "name": "Simi Fehoko",
+          "position": "WR",
+          "team": "ARI"
+        },
+        {
           "player_id": "8127",
           "name": "Charlie Kolar",
           "position": "TE",
           "team": "LAC"
+        },
+        {
+          "player_id": "9479",
+          "name": "Darnell Washington",
+          "position": "TE",
+          "team": "PIT"
         },
         {
           "player_id": "9506",
@@ -3876,6 +3876,12 @@
           "name": "DJ Uiagalelei",
           "position": "QB",
           "team": "LAC"
+        },
+        {
+          "player_id": "1339",
+          "name": "Zach Ertz",
+          "position": "TE",
+          "team": "PHI"
         },
         {
           "player_id": "4983",

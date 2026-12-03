@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:39:21.558Z",
+  "generated_at": "2026-12-03T05:13:14.661Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -58,10 +58,10 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 0,
-      "leg": 12,
+      "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 1
+      "daily_waivers_last_ran": 2
     },
     "scoring_settings": {
       "sack": 1,
@@ -137,10 +137,10 @@
     "rank": 5,
     "starters": [
       {
-        "player_id": "3198",
-        "name": "Derrick Henry",
+        "player_id": "12491",
+        "name": "Corey Kiner",
         "position": "RB",
-        "team": "BAL"
+        "team": "NE"
       },
       {
         "player_id": "7588",
@@ -167,10 +167,10 @@
         "team": "ATL"
       },
       {
-        "player_id": "8122",
-        "name": "Zonovan Knight",
-        "position": "RB",
-        "team": "ARI"
+        "player_id": "13285",
+        "name": "Malachi Fields",
+        "position": "WR",
+        "team": "NYG"
       },
       {
         "player_id": "11603",
@@ -187,22 +187,16 @@
     ],
     "bench": [
       {
-        "player_id": "12491",
-        "name": "Corey Kiner",
-        "position": "RB",
-        "team": "NE"
-      },
-      {
-        "player_id": "13285",
-        "name": "Malachi Fields",
-        "position": "WR",
-        "team": "NYG"
-      },
-      {
         "player_id": "13305",
         "name": "Mike Washington Jr.",
         "position": "RB",
         "team": "LV"
+      },
+      {
+        "player_id": "3198",
+        "name": "Derrick Henry",
+        "position": "RB",
+        "team": "BAL"
       },
       {
         "player_id": "421",
@@ -215,6 +209,12 @@
         "name": "Cade Otton",
         "position": "TE",
         "team": "TB"
+      },
+      {
+        "player_id": "8122",
+        "name": "Zonovan Knight",
+        "position": "RB",
+        "team": "ARI"
       }
     ],
     "taxi": [
@@ -400,10 +400,10 @@
       "rank": 5,
       "starters": [
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "12491",
+          "name": "Corey Kiner",
           "position": "RB",
-          "team": "BAL"
+          "team": "NE"
         },
         {
           "player_id": "7588",
@@ -430,10 +430,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "8122",
-          "name": "Zonovan Knight",
-          "position": "RB",
-          "team": "ARI"
+          "player_id": "13285",
+          "name": "Malachi Fields",
+          "position": "WR",
+          "team": "NYG"
         },
         {
           "player_id": "11603",
@@ -450,22 +450,16 @@
       ],
       "bench": [
         {
-          "player_id": "12491",
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE"
-        },
-        {
-          "player_id": "13285",
-          "name": "Malachi Fields",
-          "position": "WR",
-          "team": "NYG"
-        },
-        {
           "player_id": "13305",
           "name": "Mike Washington Jr.",
           "position": "RB",
           "team": "LV"
+        },
+        {
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL"
         },
         {
           "player_id": "421",
@@ -478,6 +472,12 @@
           "name": "Cade Otton",
           "position": "TE",
           "team": "TB"
+        },
+        {
+          "player_id": "8122",
+          "name": "Zonovan Knight",
+          "position": "RB",
+          "team": "ARI"
         }
       ],
       "taxi": [
@@ -648,10 +648,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "12700",
-          "name": "Gavin Bartholomew",
+          "player_id": "13282",
+          "name": "Jack Endries",
           "position": "TE",
-          "team": "MIN"
+          "team": "CIN"
         },
         {
           "player_id": "6427",
@@ -816,10 +816,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
+          "player_id": "13394",
+          "name": "Josh Cameron",
           "position": "WR",
-          "team": "CLE"
+          "team": "JAX"
         },
         {
           "player_id": "13294",
@@ -835,6 +835,12 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO"
+        },
         {
           "player_id": "11625",
           "name": "Adonai Mitchell",
@@ -854,16 +860,10 @@
           "team": "NO"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
+          "player_id": "13346",
+          "name": "Denzel Boston",
           "position": "WR",
-          "team": "JAX"
-        },
-        {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
-          "position": "QB",
-          "team": "BAL"
+          "team": "CLE"
         }
       ],
       "taxi": [
@@ -1006,16 +1006,16 @@
       "rank": 15,
       "starters": [
         {
-          "player_id": "4866",
-          "name": "Saquon Barkley",
-          "position": "RB",
-          "team": "PHI"
-        },
-        {
           "player_id": "12512",
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE"
+        },
+        {
+          "player_id": "13286",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA"
         },
         {
           "player_id": "9488",
@@ -1036,10 +1036,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA"
+          "player_id": "9756",
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN"
         },
         {
           "player_id": "11628",
@@ -1056,21 +1056,27 @@
       ],
       "bench": [
         {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI"
+        },
+        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
           "team": "KC"
         },
         {
-          "player_id": "12502",
-          "name": "Gunnar Helm",
+          "player_id": "13322",
+          "name": "Sam Roush",
           "position": "TE",
-          "team": "TEN"
+          "team": "CHI"
         },
         {
-          "player_id": "4033",
-          "name": "David Njoku",
-          "position": "TE",
+          "player_id": "6797",
+          "name": "Justin Herbert",
+          "position": "QB",
           "team": "LAC"
         },
         {
@@ -1095,12 +1101,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC"
-        },
         {
           "player_id": "8205",
           "name": "Isiah Pacheco",
@@ -1135,6 +1135,13 @@
           "original_roster_id": 4,
           "original_team": "Trade Federation",
           "is_own": true
+        },
+        {
+          "season": "2028",
+          "round": 2,
+          "original_roster_id": 7,
+          "original_team": "DatTightDik",
+          "is_own": false
         },
         {
           "season": "2029",
@@ -1385,10 +1392,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "11566",
@@ -1403,6 +1410,12 @@
           "name": "Xavier Hutchinson",
           "position": "WR",
           "team": "HOU"
+        },
+        {
+          "player_id": "13414",
+          "name": "Kaelon Black",
+          "position": "RB",
+          "team": "SF"
         },
         {
           "player_id": "2307",
@@ -1585,6 +1598,12 @@
           "team": "GB"
         },
         {
+          "player_id": "12502",
+          "name": "Gunnar Helm",
+          "position": "TE",
+          "team": "TEN"
+        },
+        {
           "player_id": "12509",
           "name": "Tre' Harris",
           "position": "WR",
@@ -1595,6 +1614,12 @@
           "name": "Adam Randall",
           "position": "RB",
           "team": "BAL"
+        },
+        {
+          "player_id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI"
         },
         {
           "player_id": "9757",
@@ -1629,12 +1654,6 @@
           "name": "Alec Pierce",
           "position": "WR",
           "team": "IND"
-        },
-        {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN"
         }
       ],
       "picks": [
@@ -1655,13 +1674,6 @@
         {
           "season": "2028",
           "round": 1,
-          "original_roster_id": 7,
-          "original_team": "DatTightDik",
-          "is_own": true
-        },
-        {
-          "season": "2028",
-          "round": 2,
           "original_roster_id": 7,
           "original_team": "DatTightDik",
           "is_own": true
@@ -1718,10 +1730,10 @@
           "team": "DAL"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX"
         },
         {
           "player_id": "4037",
@@ -1800,12 +1812,6 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE"
-        },
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX"
         }
       ],
       "picks": [
@@ -2096,16 +2102,16 @@
           "team": "FA"
         },
         {
-          "player_id": "9501",
-          "name": "DeMario Douglas",
-          "position": "WR",
-          "team": "NE"
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX"
         },
         {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "team": "TEN"
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX"
         },
         {
           "player_id": "4984",
@@ -2116,10 +2122,10 @@
       ],
       "bench": [
         {
-          "player_id": "13414",
-          "name": "Kaelon Black",
-          "position": "RB",
-          "team": "SF"
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN"
         },
         {
           "player_id": "4892",
@@ -2132,6 +2138,18 @@
           "name": "Mark Andrews",
           "position": "TE",
           "team": "BAL"
+        },
+        {
+          "player_id": "8119",
+          "name": "Jahan Dotson",
+          "position": "WR",
+          "team": "ATL"
+        },
+        {
+          "player_id": "8135",
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS"
         },
         {
           "player_id": "8146",
@@ -2155,12 +2173,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX"
-        },
         {
           "player_id": "4017",
           "name": "Deshaun Watson",
@@ -2409,10 +2421,10 @@
       "rank": 4,
       "starters": [
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
           "position": "RB",
-          "team": "HOU"
+          "team": "GB"
         },
         {
           "player_id": "9753",
@@ -2451,13 +2463,19 @@
           "team": "CIN"
         },
         {
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF"
+        }
+      ],
+      "bench": [
+        {
           "player_id": "11292",
           "name": "Tommy DeVito",
           "position": "QB",
           "team": "NE"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "4993",
           "name": "Mike Gesicki",
@@ -2471,10 +2489,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
+          "player_id": "5892",
+          "name": "David Montgomery",
           "position": "RB",
-          "team": "GB"
+          "team": "HOU"
         },
         {
           "player_id": "6803",
@@ -2515,12 +2533,6 @@
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN"
-        },
-        {
-          "player_id": "8183",
-          "name": "Brock Purdy",
-          "position": "QB",
-          "team": "SF"
         }
       ],
       "picks": [
@@ -2623,10 +2635,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "8180",
-          "name": "Jalen Nailor",
-          "position": "WR",
-          "team": "LV"
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "team": "DEN"
         },
         {
           "player_id": "3294",
@@ -2655,16 +2667,16 @@
           "team": "TEN"
         },
         {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "team": "DEN"
-        },
-        {
           "player_id": "8126",
           "name": "Wan'Dale Robinson",
           "position": "WR",
           "team": "TEN"
+        },
+        {
+          "player_id": "8180",
+          "name": "Jalen Nailor",
+          "position": "WR",
+          "team": "LV"
         }
       ],
       "taxi": [
@@ -2757,16 +2769,16 @@
       "rank": 1,
       "starters": [
         {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
-          "position": "RB",
-          "team": "IND"
-        },
-        {
           "player_id": "11584",
           "name": "Bucky Irving",
           "position": "RB",
           "team": "TB"
+        },
+        {
+          "player_id": "4035",
+          "name": "Alvin Kamara",
+          "position": "RB",
+          "team": "NO"
         },
         {
           "player_id": "8112",
@@ -2787,6 +2799,26 @@
           "team": "PIT"
         },
         {
+          "player_id": "10231",
+          "name": "Elijah Higgins",
+          "position": "TE",
+          "team": "ARI"
+        },
+        {
+          "player_id": "6783",
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE"
+        },
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA"
+        }
+      ],
+      "bench": [
+        {
           "player_id": "11576",
           "name": "Braelon Allen",
           "position": "RB",
@@ -2803,14 +2835,6 @@
           "name": "Fernando Mendoza",
           "position": "QB",
           "team": "LV"
-        }
-      ],
-      "bench": [
-        {
-          "player_id": "10231",
-          "name": "Elijah Higgins",
-          "position": "TE",
-          "team": "ARI"
         },
         {
           "player_id": "3321",
@@ -2819,21 +2843,9 @@
           "team": "FA"
         },
         {
-          "player_id": "4035",
-          "name": "Alvin Kamara",
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
           "position": "RB",
-          "team": "NO"
-        },
-        {
-          "player_id": "4943",
-          "name": "Sam Darnold",
-          "position": "QB",
-          "team": "SEA"
-        },
-        {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
           "team": "IND"
         }
       ],
@@ -2950,10 +2962,10 @@
           "team": "SF"
         },
         {
-          "player_id": "7567",
-          "name": "Kenny Gainwell",
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
           "position": "RB",
-          "team": "TB"
+          "team": "NYG"
         },
         {
           "player_id": "13298",
@@ -3006,16 +3018,22 @@
           "team": "MIA"
         },
         {
-          "player_id": "3286",
-          "name": "Demarcus Robinson",
-          "position": "WR",
-          "team": "SF"
+          "player_id": "2359",
+          "name": "Ameer Abdullah",
+          "position": "RB",
+          "team": "JAX"
         },
         {
           "player_id": "6039",
           "name": "Ty Johnson",
           "position": "RB",
           "team": "BUF"
+        },
+        {
+          "player_id": "7567",
+          "name": "Kenny Gainwell",
+          "position": "RB",
+          "team": "TB"
         }
       ],
       "taxi": [

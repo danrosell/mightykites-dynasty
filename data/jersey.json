@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:39:22.379Z",
+  "generated_at": "2026-12-03T05:13:17.119Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -55,10 +55,10 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 12,
+      "leg": 13,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 1
+      "daily_waivers_last_ran": 2
     },
     "scoring_settings": {
       "sack": 1,
@@ -155,10 +155,10 @@
         "team": "BUF"
       },
       {
-        "player_id": "3198",
-        "name": "Derrick Henry",
+        "player_id": "7021",
+        "name": "Rico Dowdle",
         "position": "RB",
-        "team": "BAL"
+        "team": "PIT"
       },
       {
         "player_id": "12481",
@@ -197,10 +197,10 @@
         "team": "JAX"
       },
       {
-        "player_id": "5995",
-        "name": "Justice Hill",
-        "position": "RB",
-        "team": "BAL"
+        "player_id": "1479",
+        "name": "Keenan Allen",
+        "position": "WR",
+        "team": "SF"
       }
     ],
     "bench": [
@@ -209,12 +209,6 @@
         "name": "J.J. McCarthy",
         "position": "QB",
         "team": "NYG"
-      },
-      {
-        "player_id": "11571",
-        "name": "Isaiah Davis",
-        "position": "RB",
-        "team": "NYJ"
       },
       {
         "player_id": "12474",
@@ -241,6 +235,12 @@
         "team": "PHI"
       },
       {
+        "player_id": "13282",
+        "name": "Jack Endries",
+        "position": "TE",
+        "team": "CIN"
+      },
+      {
         "player_id": "13307",
         "name": "Marlin Klein",
         "position": "TE",
@@ -265,10 +265,10 @@
         "team": "TB"
       },
       {
-        "player_id": "1479",
-        "name": "Keenan Allen",
-        "position": "WR",
-        "team": "SF"
+        "player_id": "3198",
+        "name": "Derrick Henry",
+        "position": "RB",
+        "team": "BAL"
       },
       {
         "player_id": "3214",
@@ -295,28 +295,28 @@
         "team": "DEN"
       },
       {
+        "player_id": "4972",
+        "name": "Mason Rudolph",
+        "position": "QB",
+        "team": "PIT"
+      },
+      {
+        "player_id": "5995",
+        "name": "Justice Hill",
+        "position": "RB",
+        "team": "BAL"
+      },
+      {
         "player_id": "6783",
         "name": "Jerry Jeudy",
         "position": "WR",
         "team": "CLE"
       },
       {
-        "player_id": "7021",
-        "name": "Rico Dowdle",
-        "position": "RB",
-        "team": "PIT"
-      },
-      {
         "player_id": "8111",
         "name": "Cade Otton",
         "position": "TE",
         "team": "TB"
-      },
-      {
-        "player_id": "9230",
-        "name": "Tanner McKee",
-        "position": "QB",
-        "team": "PHI"
       },
       {
         "player_id": "9482",
@@ -1633,7 +1633,7 @@
           "player_id": "7561",
           "name": "Elijah Mitchell",
           "position": "RB",
-          "team": "PHI"
+          "team": "FA"
         },
         {
           "player_id": "7716",
@@ -1811,10 +1811,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "7021",
+          "name": "Rico Dowdle",
           "position": "RB",
-          "team": "BAL"
+          "team": "PIT"
         },
         {
           "player_id": "12481",
@@ -1853,10 +1853,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL"
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF"
         }
       ],
       "bench": [
@@ -1865,12 +1865,6 @@
           "name": "J.J. McCarthy",
           "position": "QB",
           "team": "NYG"
-        },
-        {
-          "player_id": "11571",
-          "name": "Isaiah Davis",
-          "position": "RB",
-          "team": "NYJ"
         },
         {
           "player_id": "12474",
@@ -1897,6 +1891,12 @@
           "team": "PHI"
         },
         {
+          "player_id": "13282",
+          "name": "Jack Endries",
+          "position": "TE",
+          "team": "CIN"
+        },
+        {
           "player_id": "13307",
           "name": "Marlin Klein",
           "position": "TE",
@@ -1921,10 +1921,10 @@
           "team": "TB"
         },
         {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF"
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL"
         },
         {
           "player_id": "3214",
@@ -1951,28 +1951,28 @@
           "team": "DEN"
         },
         {
+          "player_id": "4972",
+          "name": "Mason Rudolph",
+          "position": "QB",
+          "team": "PIT"
+        },
+        {
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "position": "RB",
+          "team": "BAL"
+        },
+        {
           "player_id": "6783",
           "name": "Jerry Jeudy",
           "position": "WR",
           "team": "CLE"
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT"
-        },
-        {
           "player_id": "8111",
           "name": "Cade Otton",
           "position": "TE",
           "team": "TB"
-        },
-        {
-          "player_id": "9230",
-          "name": "Tanner McKee",
-          "position": "QB",
-          "team": "PHI"
         },
         {
           "player_id": "9482",
@@ -2152,7 +2152,7 @@
           "player_id": "12457",
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": "PHI"
+          "team": "FA"
         },
         {
           "player_id": "12504",
@@ -2392,10 +2392,10 @@
       "rank": 6,
       "starters": [
         {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
+          "player_id": "8183",
+          "name": "Brock Purdy",
           "position": "QB",
-          "team": "NE"
+          "team": "SF"
         },
         {
           "player_id": "4147",
@@ -2404,10 +2404,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "6794",
@@ -2428,10 +2428,10 @@
           "team": "KC"
         },
         {
-          "player_id": "12517",
-          "name": "Colston Loveland",
+          "player_id": "13421",
+          "name": "Eli Raridon",
           "position": "TE",
-          "team": "CHI"
+          "team": "NE"
         },
         {
           "player_id": "8112",
@@ -2440,13 +2440,19 @@
           "team": "ATL"
         },
         {
-          "player_id": "2505",
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR"
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN"
         }
       ],
       "bench": [
+        {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "team": "NE"
+        },
         {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
@@ -2454,10 +2460,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "12540",
-          "name": "Chimere Dike",
-          "position": "WR",
-          "team": "TEN"
+          "player_id": "12517",
+          "name": "Colston Loveland",
+          "position": "TE",
+          "team": "CHI"
         },
         {
           "player_id": "12634",
@@ -2502,10 +2508,10 @@
           "team": "MIA"
         },
         {
-          "player_id": "13421",
-          "name": "Eli Raridon",
+          "player_id": "2505",
+          "name": "Darren Waller",
           "position": "TE",
-          "team": "NE"
+          "team": "CAR"
         },
         {
           "player_id": "4033",
@@ -2562,10 +2568,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "8183",
-          "name": "Brock Purdy",
-          "position": "QB",
-          "team": "SF"
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ"
         }
       ],
       "taxi": [],
@@ -3810,6 +3816,12 @@
           "team": "PIT"
         },
         {
+          "player_id": "7812",
+          "name": "Simi Fehoko",
+          "position": "WR",
+          "team": "ARI"
+        },
+        {
           "player_id": "8122",
           "name": "Zonovan Knight",
           "position": "RB",
@@ -3820,12 +3832,6 @@
           "name": "Garrett Wilson",
           "position": "WR",
           "team": "NYJ"
-        },
-        {
-          "player_id": "8147",
-          "name": "John Metchie III",
-          "position": "WR",
-          "team": "CAR"
         },
         {
           "player_id": "9757",
@@ -4126,7 +4132,7 @@
           "player_id": "6828",
           "name": "AJ Dillon",
           "position": "RB",
-          "team": "FA"
+          "team": "PHI"
         },
         {
           "player_id": "7562",
