@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:13:14.661Z",
+  "generated_at": "2026-12-04T06:04:52.312Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -61,7 +61,7 @@
       "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 2
+      "daily_waivers_last_ran": 3
     },
     "scoring_settings": {
       "sack": 1,
@@ -314,7 +314,7 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 15.2
     },
     "opponent": {
       "team": "Shake & Bake",
@@ -810,10 +810,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
-          "position": "TE",
-          "team": "MIN"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "13394",
@@ -828,24 +828,36 @@
           "team": "PHI"
         },
         {
-          "player_id": "12545",
-          "name": "Tyler Shough",
+          "player_id": "11562",
+          "name": "Spencer Rattler",
           "position": "QB",
           "team": "NO"
         }
       ],
       "bench": [
         {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
-          "position": "QB",
-          "team": "NO"
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ"
         },
         {
           "player_id": "11625",
           "name": "Adonai Mitchell",
           "position": "WR",
           "team": "NYJ"
+        },
+        {
+          "player_id": "12498",
+          "name": "Mason Taylor",
+          "position": "TE",
+          "team": "NYJ"
+        },
+        {
+          "player_id": "12545",
+          "name": "Tyler Shough",
+          "position": "QB",
+          "team": "NO"
         },
         {
           "player_id": "13301",
@@ -1048,24 +1060,24 @@
           "team": "HOU"
         },
         {
-          "player_id": "12522",
-          "name": "Cam Ward",
-          "position": "QB",
-          "team": "TEN"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "11557",
           "name": "Joe Milton",
           "position": "QB",
           "team": "PHI"
-        },
+        }
+      ],
+      "bench": [
         {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
           "team": "KC"
+        },
+        {
+          "player_id": "12522",
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN"
         },
         {
           "player_id": "13322",
@@ -1164,16 +1176,22 @@
       "rank": 13,
       "starters": [
         {
-          "player_id": "13405",
-          "name": "Kaytron Allen",
-          "position": "RB",
-          "team": "MIA"
-        },
-        {
           "player_id": "8132",
           "name": "Tyler Allgeier",
           "position": "RB",
           "team": "ARI"
+        },
+        {
+          "player_id": "11583",
+          "name": "Jonathon Brooks",
+          "position": "RB",
+          "team": "CAR"
+        },
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR"
         },
         {
           "player_id": "11632",
@@ -1182,16 +1200,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "11646",
-          "name": "Jalen Coker",
-          "position": "WR",
-          "team": "CAR"
-        },
-        {
-          "player_id": "12518",
-          "name": "Tyler Warren",
+          "player_id": "3214",
+          "name": "Hunter Henry",
           "position": "TE",
-          "team": "IND"
+          "team": "NE"
         },
         {
           "player_id": "13317",
@@ -1200,10 +1212,10 @@
           "team": "TB"
         },
         {
-          "player_id": "11571",
-          "name": "Isaiah Davis",
-          "position": "RB",
-          "team": "NYJ"
+          "player_id": "11646",
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR"
         },
         {
           "player_id": "11560",
@@ -1214,28 +1226,28 @@
       ],
       "bench": [
         {
+          "player_id": "11571",
+          "name": "Isaiah Davis",
+          "position": "RB",
+          "team": "NYJ"
+        },
+        {
           "player_id": "11579",
           "name": "Audric Estime",
           "position": "RB",
           "team": "NO"
         },
         {
-          "player_id": "12536",
-          "name": "Jaylin Noel",
-          "position": "WR",
-          "team": "HOU"
-        },
-        {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR"
-        },
-        {
-          "player_id": "3214",
-          "name": "Hunter Henry",
+          "player_id": "12518",
+          "name": "Tyler Warren",
           "position": "TE",
-          "team": "NE"
+          "team": "IND"
+        },
+        {
+          "player_id": "13405",
+          "name": "Kaytron Allen",
+          "position": "RB",
+          "team": "MIA"
         },
         {
           "player_id": "96",
@@ -1266,10 +1278,10 @@
       ],
       "reserve": [
         {
-          "player_id": "11583",
-          "name": "Jonathon Brooks",
-          "position": "RB",
-          "team": "CAR"
+          "player_id": "12536",
+          "name": "Jaylin Noel",
+          "position": "WR",
+          "team": "HOU"
         },
         {
           "player_id": "13417",
@@ -1718,10 +1730,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "9504",
-          "name": "Kayshon Boutte",
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
           "position": "WR",
-          "team": "HOU"
+          "team": "TB"
         },
         {
           "player_id": "11783",
@@ -1736,10 +1748,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
+          "player_id": "13150",
+          "name": "Darius Cooper",
           "position": "WR",
-          "team": "TB"
+          "team": "PHI"
         },
         {
           "player_id": "11631",
@@ -1762,16 +1774,16 @@
           "team": "ATL"
         },
         {
-          "player_id": "13150",
-          "name": "Darius Cooper",
-          "position": "WR",
-          "team": "PHI"
-        },
-        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI"
+        },
+        {
+          "player_id": "9504",
+          "name": "Kayshon Boutte",
+          "position": "WR",
+          "team": "HOU"
         },
         {
           "player_id": "9997",
@@ -1921,10 +1933,10 @@
           "team": "TB"
         },
         {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND"
+          "player_id": "13338",
+          "name": "Kevin Coleman Jr.",
+          "position": "WR",
+          "team": "MIA"
         },
         {
           "player_id": "12494",
@@ -1941,10 +1953,10 @@
           "team": "LV"
         },
         {
-          "player_id": "13338",
-          "name": "Kevin Coleman Jr.",
-          "position": "WR",
-          "team": "MIA"
+          "player_id": "13424",
+          "name": "Seth McGowan",
+          "position": "RB",
+          "team": "IND"
         },
         {
           "player_id": "7527",
@@ -2635,10 +2647,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
+          "player_id": "13288",
+          "name": "Nicholas Singleton",
           "position": "RB",
-          "team": "DEN"
+          "team": "TEN"
         },
         {
           "player_id": "3294",
@@ -2661,10 +2673,10 @@
           "team": "LV"
         },
         {
-          "player_id": "13288",
-          "name": "Nicholas Singleton",
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
           "position": "RB",
-          "team": "TEN"
+          "team": "FA"
         },
         {
           "player_id": "8126",
@@ -2793,16 +2805,16 @@
           "team": "CAR"
         },
         {
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN"
+        },
+        {
           "player_id": "7600",
           "name": "Pat Freiermuth",
           "position": "TE",
           "team": "PIT"
-        },
-        {
-          "player_id": "10231",
-          "name": "Elijah Higgins",
-          "position": "TE",
-          "team": "ARI"
         },
         {
           "player_id": "6783",
@@ -2819,16 +2831,10 @@
       ],
       "bench": [
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ"
-        },
-        {
-          "player_id": "12498",
-          "name": "Mason Taylor",
+          "player_id": "10231",
+          "name": "Elijah Higgins",
           "position": "TE",
-          "team": "NYJ"
+          "team": "ARI"
         },
         {
           "player_id": "13269",
@@ -3134,10 +3140,10 @@
       "rank": 9,
       "starters": [
         {
-          "player_id": "12507",
-          "name": "Omarion Hampton",
+          "player_id": "13337",
+          "name": "Emmett Johnson",
           "position": "RB",
-          "team": "LAC"
+          "team": "KC"
         },
         {
           "player_id": "8150",
@@ -3164,10 +3170,10 @@
           "team": "SF"
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
+          "player_id": "12507",
+          "name": "Omarion Hampton",
           "position": "RB",
-          "team": "KC"
+          "team": "LAC"
         },
         {
           "player_id": "7611",
@@ -3184,10 +3190,16 @@
       ],
       "bench": [
         {
-          "player_id": "11564",
-          "name": "Drake Maye",
-          "position": "QB",
-          "team": "NE"
+          "player_id": "11577",
+          "name": "Will Shipley",
+          "position": "RB",
+          "team": "PHI"
+        },
+        {
+          "player_id": "11618",
+          "name": "Jalen McMillan",
+          "position": "WR",
+          "team": "TB"
         },
         {
           "player_id": "11630",
@@ -3206,12 +3218,6 @@
           "name": "Austin Ekeler",
           "position": "RB",
           "team": "WAS"
-        },
-        {
-          "player_id": "7049",
-          "name": "Jauan Jennings",
-          "position": "WR",
-          "team": "FA"
         }
       ],
       "taxi": [
@@ -3224,10 +3230,10 @@
       ],
       "reserve": [
         {
-          "player_id": "11618",
-          "name": "Jalen McMillan",
-          "position": "WR",
-          "team": "TB"
+          "player_id": "11564",
+          "name": "Drake Maye",
+          "position": "QB",
+          "team": "NE"
         },
         {
           "player_id": "2133",
@@ -3375,12 +3381,6 @@
           "team": "PHI"
         },
         {
-          "player_id": "13419",
-          "name": "Jaydn Ott",
-          "position": "RB",
-          "team": "KC"
-        },
-        {
           "player_id": "1479",
           "name": "Keenan Allen",
           "position": "WR",
@@ -3510,10 +3510,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "4177",
-          "name": "Mack Hollins",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "NE"
+          "team": "CIN"
         },
         {
           "player_id": "8130",
@@ -3548,10 +3548,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "4177",
+          "name": "Mack Hollins",
           "position": "WR",
-          "team": "CIN"
+          "team": "NE"
         },
         {
           "player_id": "6819",
