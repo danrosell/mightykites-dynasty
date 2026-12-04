@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:04:53.875Z",
+  "generated_at": "2026-12-04T15:01:24.420Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -61,7 +61,7 @@
       "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 3
+      "daily_waivers_last_ran": 4
     },
     "scoring_settings": {
       "sack": 2,
