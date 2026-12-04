@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:01:24.158Z",
+  "generated_at": "2026-12-04T22:35:29.303Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -58,7 +58,7 @@
       "leg": 13,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 3
+      "daily_waivers_last_ran": 4
     },
     "scoring_settings": {
       "sack": 1,
@@ -2440,18 +2440,18 @@
           "team": "ATL"
         },
         {
-          "player_id": "12540",
-          "name": "Chimere Dike",
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
           "position": "WR",
-          "team": "TEN"
+          "team": "TB"
         }
       ],
       "bench": [
         {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "team": "NE"
+          "player_id": "11571",
+          "name": "Isaiah Davis",
+          "position": "RB",
+          "team": "NYJ"
         },
         {
           "player_id": "12490",
@@ -2464,6 +2464,12 @@
           "name": "Colston Loveland",
           "position": "TE",
           "team": "CHI"
+        },
+        {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN"
         },
         {
           "player_id": "12634",
@@ -2514,12 +2520,6 @@
           "team": "LAC"
         },
         {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
-          "position": "WR",
-          "team": "TB"
-        },
-        {
           "player_id": "5012",
           "name": "Mark Andrews",
           "position": "TE",
@@ -2536,12 +2536,6 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF"
-        },
-        {
-          "player_id": "7090",
-          "name": "Darnell Mooney",
-          "position": "WR",
-          "team": "NYG"
         },
         {
           "player_id": "8121",
@@ -2766,6 +2760,12 @@
       ],
       "bench": [
         {
+          "player_id": "10226",
+          "name": "Andrei Iosivas",
+          "position": "WR",
+          "team": "CIN"
+        },
+        {
           "player_id": "11576",
           "name": "Braelon Allen",
           "position": "RB",
@@ -2776,12 +2776,6 @@
           "name": "Devaughn Vele",
           "position": "WR",
           "team": "NO"
-        },
-        {
-          "player_id": "12505",
-          "name": "Jalen Royals",
-          "position": "WR",
-          "team": "KC"
         },
         {
           "player_id": "13293",

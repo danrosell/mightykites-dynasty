@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:01:22.994Z",
+  "generated_at": "2026-12-04T22:35:28.701Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -61,7 +61,7 @@
       "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 3
+      "daily_waivers_last_ran": 4
     },
     "scoring_settings": {
       "sack": 1,
@@ -1238,6 +1238,12 @@
           "team": "NO"
         },
         {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI"
+        },
+        {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
@@ -1248,12 +1254,6 @@
           "name": "Kaytron Allen",
           "position": "RB",
           "team": "MIA"
-        },
-        {
-          "player_id": "96",
-          "name": "Aaron Rodgers",
-          "position": "QB",
-          "team": "FA"
         }
       ],
       "taxi": [
@@ -1780,6 +1780,12 @@
           "team": "PHI"
         },
         {
+          "player_id": "9501",
+          "name": "DeMario Douglas",
+          "position": "WR",
+          "team": "NE"
+        },
+        {
           "player_id": "9504",
           "name": "Kayshon Boutte",
           "position": "WR",
@@ -2108,16 +2114,16 @@
           "team": "BUF"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "4066",
+          "name": "Evan Engram",
+          "position": "TE",
+          "team": "DEN"
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX"
+          "player_id": "8135",
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS"
         },
         {
           "player_id": "10219",
@@ -2133,6 +2139,12 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX"
+        },
         {
           "player_id": "12499",
           "name": "Elic Ayomanor",
@@ -2150,18 +2162,6 @@
           "name": "Mark Andrews",
           "position": "TE",
           "team": "BAL"
-        },
-        {
-          "player_id": "8119",
-          "name": "Jahan Dotson",
-          "position": "WR",
-          "team": "ATL"
-        },
-        {
-          "player_id": "8135",
-          "name": "Treylon Burks",
-          "position": "WR",
-          "team": "WAS"
         },
         {
           "player_id": "8146",
@@ -2611,10 +2611,10 @@
       "rank": 2,
       "starters": [
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "13288",
+          "name": "Nicholas Singleton",
           "position": "RB",
-          "team": "NYG"
+          "team": "TEN"
         },
         {
           "player_id": "9224",
@@ -2629,10 +2629,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "player_id": "8126",
+          "name": "Wan'Dale Robinson",
           "position": "WR",
-          "team": "SF"
+          "team": "TEN"
         },
         {
           "player_id": "1466",
@@ -2647,10 +2647,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "13288",
-          "name": "Nicholas Singleton",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
           "position": "RB",
-          "team": "TEN"
+          "team": "NYG"
         },
         {
           "player_id": "3294",
@@ -2673,16 +2673,16 @@
           "team": "LV"
         },
         {
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF"
+        },
+        {
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
           "team": "FA"
-        },
-        {
-          "player_id": "8126",
-          "name": "Wan'Dale Robinson",
-          "position": "WR",
-          "team": "TEN"
         },
         {
           "player_id": "8180",
@@ -2853,6 +2853,12 @@
           "name": "Jonathan Taylor",
           "position": "RB",
           "team": "IND"
+        },
+        {
+          "player_id": "7812",
+          "name": "Simi Fehoko",
+          "position": "WR",
+          "team": "ARI"
         }
       ],
       "taxi": [
@@ -2968,10 +2974,10 @@
           "team": "SF"
         },
         {
-          "player_id": "11655",
-          "name": "Tyrone Tracy Jr.",
+          "player_id": "2359",
+          "name": "Ameer Abdullah",
           "position": "RB",
-          "team": "NYG"
+          "team": "JAX"
         },
         {
           "player_id": "13298",
@@ -3018,16 +3024,16 @@
           "team": "DAL"
         },
         {
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG"
+        },
+        {
           "player_id": "13296",
           "name": "Caleb Douglas",
           "position": "WR",
           "team": "MIA"
-        },
-        {
-          "player_id": "2359",
-          "name": "Ameer Abdullah",
-          "position": "RB",
-          "team": "JAX"
         },
         {
           "player_id": "6039",

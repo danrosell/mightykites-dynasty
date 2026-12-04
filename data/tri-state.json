@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:01:24.420Z",
+  "generated_at": "2026-12-04T22:35:29.545Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -495,10 +495,10 @@
           "team": "TEN"
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "7021",
+          "name": "Rico Dowdle",
           "position": "RB",
-          "team": "NYG"
+          "team": "PIT"
         },
         {
           "player_id": "8228",
@@ -519,10 +519,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "7525",
-          "name": "DeVonta Smith",
+          "player_id": "6783",
+          "name": "Jerry Jeudy",
           "position": "WR",
-          "team": "PHI"
+          "team": "CLE"
         },
         {
           "player_id": "8130",
@@ -531,10 +531,10 @@
           "team": "ARI"
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT"
+          "player_id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI"
         },
         {
           "player_id": "7526",
@@ -567,6 +567,12 @@
           "name": "Woody Marks",
           "position": "RB",
           "team": "HOU"
+        },
+        {
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "12634",
@@ -603,12 +609,6 @@
           "name": "Mark Andrews",
           "position": "TE",
           "team": "BAL"
-        },
-        {
-          "player_id": "6783",
-          "name": "Jerry Jeudy",
-          "position": "WR",
-          "team": "CLE"
         },
         {
           "player_id": "8136",
@@ -2792,10 +2792,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
+          "player_id": "12534",
+          "name": "Kyle Monangai",
           "position": "RB",
-          "team": "JAX"
+          "team": "CHI"
         },
         {
           "player_id": "9500",
@@ -2822,10 +2822,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI"
+          "player_id": "4993",
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "team": "CIN"
         },
         {
           "player_id": "3163",
@@ -2860,6 +2860,12 @@
           "team": "IND"
         },
         {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX"
+        },
+        {
           "player_id": "13301",
           "name": "Antonio Williams",
           "position": "WR",
@@ -2876,12 +2882,6 @@
           "name": "Calvin Ridley",
           "position": "WR",
           "team": "TEN"
-        },
-        {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "team": "CIN"
         },
         {
           "player_id": "5001",
