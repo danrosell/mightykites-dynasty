@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:35:28.701Z",
+  "generated_at": "2026-12-05T04:27:45.364Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -1584,10 +1584,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "12474",
-          "name": "Woody Marks",
+          "player_id": "4866",
+          "name": "Saquon Barkley",
           "position": "RB",
-          "team": "HOU"
+          "team": "PHI"
         },
         {
           "player_id": "9758",
@@ -1610,6 +1610,12 @@
           "team": "GB"
         },
         {
+          "player_id": "12474",
+          "name": "Woody Marks",
+          "position": "RB",
+          "team": "HOU"
+        },
+        {
           "player_id": "12502",
           "name": "Gunnar Helm",
           "position": "TE",
@@ -1620,24 +1626,6 @@
           "name": "Tre' Harris",
           "position": "WR",
           "team": "LAC"
-        },
-        {
-          "player_id": "13302",
-          "name": "Adam Randall",
-          "position": "RB",
-          "team": "BAL"
-        },
-        {
-          "player_id": "4866",
-          "name": "Saquon Barkley",
-          "position": "RB",
-          "team": "PHI"
-        },
-        {
-          "player_id": "9757",
-          "name": "Kendre Miller",
-          "position": "RB",
-          "team": "DAL"
         }
       ],
       "taxi": [
@@ -1655,6 +1643,12 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "13302",
+          "name": "Adam Randall",
+          "position": "RB",
+          "team": "BAL"
+        },
         {
           "player_id": "4137",
           "name": "James Conner",
@@ -1774,12 +1768,6 @@
           "team": "ATL"
         },
         {
-          "player_id": "5022",
-          "name": "Dallas Goedert",
-          "position": "TE",
-          "team": "PHI"
-        },
-        {
           "player_id": "9501",
           "name": "DeMario Douglas",
           "position": "WR",
@@ -1824,6 +1812,12 @@
           "name": "Jaxson Dart",
           "position": "QB",
           "team": "NYG"
+        },
+        {
+          "player_id": "5022",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "team": "PHI"
         },
         {
           "player_id": "5859",

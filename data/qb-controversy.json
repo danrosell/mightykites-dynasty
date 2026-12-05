@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:35:28.991Z",
+  "generated_at": "2026-12-05T04:27:45.695Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -197,10 +197,10 @@
         "team": "NE"
       },
       {
-        "player_id": "9480",
-        "name": "Brenton Strange",
+        "player_id": "11603",
+        "name": "AJ Barner",
         "position": "TE",
-        "team": "JAX"
+        "team": "SEA"
       },
       {
         "player_id": "11565",
@@ -221,12 +221,6 @@
         "name": "Spencer Rattler",
         "position": "QB",
         "team": "NO"
-      },
-      {
-        "player_id": "11603",
-        "name": "AJ Barner",
-        "position": "TE",
-        "team": "SEA"
       },
       {
         "player_id": "11834",
@@ -287,6 +281,12 @@
         "name": "Anthony Richardson Sr.",
         "position": "QB",
         "team": "IND"
+      },
+      {
+        "player_id": "9480",
+        "name": "Brenton Strange",
+        "position": "TE",
+        "team": "JAX"
       },
       {
         "player_id": "9504",
@@ -817,10 +817,10 @@
           "team": "DET"
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
+          "player_id": "6130",
+          "name": "Devin Singletary",
           "position": "RB",
-          "team": "HOU"
+          "team": "NYG"
         },
         {
           "player_id": "7564",
@@ -835,10 +835,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "player_id": "6819",
+          "name": "Michael Pittman Jr.",
           "position": "WR",
-          "team": "SF"
+          "team": "PIT"
         },
         {
           "player_id": "9484",
@@ -915,22 +915,22 @@
           "team": "DEN"
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF"
+        },
+        {
+          "player_id": "5892",
+          "name": "David Montgomery",
           "position": "RB",
-          "team": "NYG"
+          "team": "HOU"
         },
         {
           "player_id": "6768",
           "name": "Tua Tagovailoa",
           "position": "QB",
           "team": "FA"
-        },
-        {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
-          "position": "WR",
-          "team": "PIT"
         },
         {
           "player_id": "7561",
@@ -1379,10 +1379,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
+          "player_id": "9511",
+          "name": "Keaton Mitchell",
           "position": "RB",
-          "team": "JAX"
+          "team": "LAC"
         },
         {
           "player_id": "9224",
@@ -1453,6 +1453,12 @@
           "team": "BUF"
         },
         {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX"
+        },
+        {
           "player_id": "12500",
           "name": "Quinn Ewers",
           "position": "QB",
@@ -1511,12 +1517,6 @@
           "name": "Justin Fields",
           "position": "QB",
           "team": "KC"
-        },
-        {
-          "player_id": "9511",
-          "name": "Keaton Mitchell",
-          "position": "RB",
-          "team": "LAC"
         }
       ],
       "taxi": [
@@ -2493,10 +2493,10 @@
           "team": "NE"
         },
         {
-          "player_id": "9480",
-          "name": "Brenton Strange",
+          "player_id": "11603",
+          "name": "AJ Barner",
           "position": "TE",
-          "team": "JAX"
+          "team": "SEA"
         },
         {
           "player_id": "11565",
@@ -2517,12 +2517,6 @@
           "name": "Spencer Rattler",
           "position": "QB",
           "team": "NO"
-        },
-        {
-          "player_id": "11603",
-          "name": "AJ Barner",
-          "position": "TE",
-          "team": "SEA"
         },
         {
           "player_id": "11834",
@@ -2583,6 +2577,12 @@
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND"
+        },
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX"
         },
         {
           "player_id": "9504",
@@ -2986,10 +2986,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "13297",
-          "name": "Reggie Virgil",
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
           "position": "WR",
-          "team": "ARI"
+          "team": "TEN"
         },
         {
           "player_id": "10236",
@@ -3036,12 +3036,6 @@
           "team": "NYG"
         },
         {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "team": "TEN"
-        },
-        {
           "player_id": "12502",
           "name": "Gunnar Helm",
           "position": "TE",
@@ -3076,6 +3070,12 @@
           "name": "Ja'Kobi Lane",
           "position": "WR",
           "team": "BAL"
+        },
+        {
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "team": "ARI"
         },
         {
           "player_id": "13302",
@@ -3272,10 +3272,10 @@
           "team": "PIT"
         },
         {
-          "player_id": "12540",
-          "name": "Chimere Dike",
+          "player_id": "12519",
+          "name": "Luther Burden III",
           "position": "WR",
-          "team": "TEN"
+          "team": "CHI"
         },
         {
           "player_id": "7694",
@@ -3290,10 +3290,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "12519",
-          "name": "Luther Burden III",
+          "player_id": "10226",
+          "name": "Andrei Iosivas",
           "position": "WR",
-          "team": "CHI"
+          "team": "CIN"
         },
         {
           "player_id": "11783",
@@ -3303,12 +3303,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "10226",
-          "name": "Andrei Iosivas",
-          "position": "WR",
-          "team": "CIN"
-        },
         {
           "player_id": "10231",
           "name": "Elijah Higgins",
@@ -3344,6 +3338,12 @@
           "name": "Jaylin Noel",
           "position": "WR",
           "team": "HOU"
+        },
+        {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN"
         },
         {
           "player_id": "13301",
@@ -4064,10 +4064,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "11577",
-          "name": "Will Shipley",
+          "player_id": "11729",
+          "name": "Sione Vaki",
           "position": "RB",
-          "team": "PHI"
+          "team": "DET"
         },
         {
           "player_id": "13394",
@@ -4076,10 +4076,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "11626",
-          "name": "Xavier Legette",
+          "player_id": "13770",
+          "name": "J. Michael Sturdivant",
           "position": "WR",
-          "team": "CAR"
+          "team": "GB"
         },
         {
           "player_id": "8135",
@@ -4094,10 +4094,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
+          "player_id": "11577",
+          "name": "Will Shipley",
           "position": "RB",
-          "team": "DET"
+          "team": "PHI"
         },
         {
           "player_id": "11628",
@@ -4144,6 +4144,12 @@
           "team": "MIA"
         },
         {
+          "player_id": "11626",
+          "name": "Xavier Legette",
+          "position": "WR",
+          "team": "CAR"
+        },
+        {
           "player_id": "11650",
           "name": "Luke McCaffrey",
           "position": "WR",
@@ -4160,12 +4166,6 @@
           "name": "Elijah Arroyo",
           "position": "TE",
           "team": "SEA"
-        },
-        {
-          "player_id": "13770",
-          "name": "J. Michael Sturdivant",
-          "position": "WR",
-          "team": "GB"
         },
         {
           "player_id": "3321",

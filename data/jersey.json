@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:35:29.303Z",
+  "generated_at": "2026-12-05T04:27:46.168Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -161,10 +161,10 @@
         "team": "PIT"
       },
       {
-        "player_id": "12481",
-        "name": "Cam Skattebo",
+        "player_id": "12474",
+        "name": "Woody Marks",
         "position": "RB",
-        "team": "NYG"
+        "team": "HOU"
       },
       {
         "player_id": "7547",
@@ -211,10 +211,10 @@
         "team": "NYG"
       },
       {
-        "player_id": "12474",
-        "name": "Woody Marks",
+        "player_id": "12481",
+        "name": "Cam Skattebo",
         "position": "RB",
-        "team": "HOU"
+        "team": "NYG"
       },
       {
         "player_id": "12487",
@@ -1817,10 +1817,10 @@
           "team": "PIT"
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "12474",
+          "name": "Woody Marks",
           "position": "RB",
-          "team": "NYG"
+          "team": "HOU"
         },
         {
           "player_id": "7547",
@@ -1867,10 +1867,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "12474",
-          "name": "Woody Marks",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
           "position": "RB",
-          "team": "HOU"
+          "team": "NYG"
         },
         {
           "player_id": "12487",
@@ -2404,10 +2404,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "8136",
+          "name": "Rachaad White",
+          "position": "RB",
+          "team": "WAS"
         },
         {
           "player_id": "6794",
@@ -2548,12 +2548,6 @@
           "name": "Dameon Pierce",
           "position": "RB",
           "team": "CHI"
-        },
-        {
-          "player_id": "8136",
-          "name": "Rachaad White",
-          "position": "RB",
-          "team": "WAS"
         },
         {
           "player_id": "8155",
