@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:29:09.843Z",
+  "generated_at": "2026-12-05T22:22:15.351Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -58,7 +58,7 @@
       "leg": 13,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 4
+      "daily_waivers_last_ran": 5
     },
     "scoring_settings": {
       "sack": 1,
@@ -2404,10 +2404,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "8136",
-          "name": "Rachaad White",
+          "player_id": "2359",
+          "name": "Ameer Abdullah",
           "position": "RB",
-          "team": "WAS"
+          "team": "JAX"
         },
         {
           "player_id": "6794",
@@ -2460,6 +2460,12 @@
           "team": "JAX"
         },
         {
+          "player_id": "12510",
+          "name": "Jalen Milroe",
+          "position": "QB",
+          "team": "SEA"
+        },
+        {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
@@ -2496,6 +2502,12 @@
           "team": "ARI"
         },
         {
+          "player_id": "13299",
+          "name": "Nate Boerkircher",
+          "position": "TE",
+          "team": "JAX"
+        },
+        {
           "player_id": "13320",
           "name": "Zachariah Branch",
           "position": "WR",
@@ -2526,12 +2538,6 @@
           "team": "BAL"
         },
         {
-          "player_id": "5854",
-          "name": "Drew Lock",
-          "position": "QB",
-          "team": "SEA"
-        },
-        {
           "player_id": "5872",
           "name": "Deebo Samuel Sr.",
           "position": "WR",
@@ -2548,6 +2554,12 @@
           "name": "Dameon Pierce",
           "position": "RB",
           "team": "CHI"
+        },
+        {
+          "player_id": "8136",
+          "name": "Rachaad White",
+          "position": "RB",
+          "team": "WAS"
         },
         {
           "player_id": "8155",

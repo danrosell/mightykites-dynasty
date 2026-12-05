@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:29:09.100Z",
+  "generated_at": "2026-12-05T22:22:14.735Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -61,7 +61,7 @@
       "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 4
+      "daily_waivers_last_ran": 5
     },
     "scoring_settings": {
       "sack": 1,
@@ -1024,10 +1024,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "9488",
@@ -1113,6 +1113,12 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "13286",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA"
+        },
         {
           "player_id": "8205",
           "name": "Isiah Pacheco",
@@ -3182,19 +3188,13 @@
           "team": "NE"
         },
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
+          "player_id": "4972",
+          "name": "Mason Rudolph",
           "position": "QB",
-          "team": "NYJ"
+          "team": "PIT"
         }
       ],
       "bench": [
-        {
-          "player_id": "11577",
-          "name": "Will Shipley",
-          "position": "RB",
-          "team": "PHI"
-        },
         {
           "player_id": "11618",
           "name": "Jalen McMillan",
@@ -3212,6 +3212,12 @@
           "name": "Eli Raridon",
           "position": "TE",
           "team": "NE"
+        },
+        {
+          "player_id": "1373",
+          "name": "Geno Smith",
+          "position": "QB",
+          "team": "NYJ"
         },
         {
           "player_id": "4663",
