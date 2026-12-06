@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:40:09.281Z",
+  "generated_at": "2026-12-06T21:56:38.019Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -61,7 +61,7 @@
       "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 5
+      "daily_waivers_last_ran": 6
     },
     "scoring_settings": {
       "sack": 1,
@@ -187,6 +187,12 @@
     ],
     "bench": [
       {
+        "player_id": "11435",
+        "name": "Emanuel Wilson",
+        "position": "RB",
+        "team": "SEA"
+      },
+      {
         "player_id": "13305",
         "name": "Mike Washington Jr.",
         "position": "RB",
@@ -209,12 +215,6 @@
         "name": "Cade Otton",
         "position": "TE",
         "team": "TB"
-      },
-      {
-        "player_id": "8122",
-        "name": "Zonovan Knight",
-        "position": "RB",
-        "team": "ARI"
       }
     ],
     "taxi": [
@@ -243,6 +243,12 @@
         "name": "Christian Kirk",
         "position": "WR",
         "team": "SF"
+      },
+      {
+        "player_id": "8122",
+        "name": "Zonovan Knight",
+        "position": "RB",
+        "team": "ARI"
       }
     ],
     "picks": [
@@ -314,11 +320,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 15.2
+      "points": 28.6
     },
     "opponent": {
       "team": "Shake & Bake",
-      "points": 0,
+      "points": 92.42,
       "roster_id": 15
     }
   },
@@ -450,6 +456,12 @@
       ],
       "bench": [
         {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA"
+        },
+        {
           "player_id": "13305",
           "name": "Mike Washington Jr.",
           "position": "RB",
@@ -472,12 +484,6 @@
           "name": "Cade Otton",
           "position": "TE",
           "team": "TB"
-        },
-        {
-          "player_id": "8122",
-          "name": "Zonovan Knight",
-          "position": "RB",
-          "team": "ARI"
         }
       ],
       "taxi": [
@@ -506,6 +512,12 @@
           "name": "Christian Kirk",
           "position": "WR",
           "team": "SF"
+        },
+        {
+          "player_id": "8122",
+          "name": "Zonovan Knight",
+          "position": "RB",
+          "team": "ARI"
         }
       ],
       "picks": [
@@ -1096,6 +1108,12 @@
           "name": "Darnell Washington",
           "position": "TE",
           "team": "PIT"
+        },
+        {
+          "player_id": "9511",
+          "name": "Keaton Mitchell",
+          "position": "RB",
+          "team": "LAC"
         }
       ],
       "taxi": [
@@ -2599,10 +2617,10 @@
       "rank": 2,
       "starters": [
         {
-          "player_id": "13288",
-          "name": "Nicholas Singleton",
+          "player_id": "6130",
+          "name": "Devin Singletary",
           "position": "RB",
-          "team": "TEN"
+          "team": "NYG"
         },
         {
           "player_id": "9224",
@@ -2617,10 +2635,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "8126",
-          "name": "Wan'Dale Robinson",
+          "player_id": "9754",
+          "name": "Quentin Johnston",
           "position": "WR",
-          "team": "TEN"
+          "team": "LAC"
         },
         {
           "player_id": "1466",
@@ -2629,16 +2647,16 @@
           "team": "KC"
         },
         {
-          "player_id": "9754",
-          "name": "Quentin Johnston",
-          "position": "WR",
-          "team": "LAC"
+          "player_id": "13288",
+          "name": "Nicholas Singleton",
+          "position": "RB",
+          "team": "TEN"
         },
         {
-          "player_id": "11439",
-          "name": "Jaleel McLaughlin",
+          "player_id": "11577",
+          "name": "Will Shipley",
           "position": "RB",
-          "team": "LAC"
+          "team": "PHI"
         },
         {
           "player_id": "3294",
@@ -2648,6 +2666,12 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11439",
+          "name": "Jaleel McLaughlin",
+          "position": "RB",
+          "team": "LAC"
+        },
         {
           "player_id": "11604",
           "name": "Brock Bowers",
@@ -2667,16 +2691,10 @@
           "team": "SF"
         },
         {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "team": "FA"
-        },
-        {
-          "player_id": "8180",
-          "name": "Jalen Nailor",
+          "player_id": "8126",
+          "name": "Wan'Dale Robinson",
           "position": "WR",
-          "team": "LV"
+          "team": "TEN"
         }
       ],
       "taxi": [
@@ -3152,10 +3170,10 @@
           "team": "KC"
         },
         {
-          "player_id": "11637",
-          "name": "Keon Coleman",
+          "player_id": "8121",
+          "name": "Romeo Doubs",
           "position": "WR",
-          "team": "BUF"
+          "team": "NE"
         },
         {
           "player_id": "4217",
@@ -3206,12 +3224,6 @@
           "name": "Geno Smith",
           "position": "QB",
           "team": "NYJ"
-        },
-        {
-          "player_id": "4663",
-          "name": "Austin Ekeler",
-          "position": "RB",
-          "team": "WAS"
         }
       ],
       "taxi": [
@@ -3230,16 +3242,16 @@
           "team": "NE"
         },
         {
+          "player_id": "11637",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "team": "BUF"
+        },
+        {
           "player_id": "2133",
           "name": "Davante Adams",
           "position": "WR",
           "team": "LAR"
-        },
-        {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
-          "position": "WR",
-          "team": "NE"
         }
       ],
       "picks": [
@@ -3504,10 +3516,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "3634",
+          "name": "Kalif Raymond",
           "position": "WR",
-          "team": "CIN"
+          "team": "CHI"
         },
         {
           "player_id": "8130",
@@ -3536,16 +3548,16 @@
       ],
       "bench": [
         {
-          "player_id": "3634",
-          "name": "Kalif Raymond",
-          "position": "WR",
-          "team": "CHI"
-        },
-        {
           "player_id": "4177",
           "name": "Mack Hollins",
           "position": "WR",
           "team": "NE"
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
         },
         {
           "player_id": "6819",

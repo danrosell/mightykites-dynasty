@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:40:10.351Z",
+  "generated_at": "2026-12-06T21:56:38.995Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -403,11 +403,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 110.02
     },
     "opponent": {
       "team": "Tenacious D",
-      "points": 7.9,
+      "points": 89.04,
       "roster_id": 5
     }
   },
@@ -1738,10 +1738,10 @@
           "team": "DET"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "9754",
+          "name": "Quentin Johnston",
           "position": "WR",
-          "team": "CIN"
+          "team": "LAC"
         },
         {
           "player_id": "2216",
@@ -1848,6 +1848,12 @@
           "team": "NE"
         },
         {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
+        },
+        {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
@@ -1858,12 +1864,6 @@
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND"
-        },
-        {
-          "player_id": "9754",
-          "name": "Quentin Johnston",
-          "position": "WR",
-          "team": "LAC"
         }
       ],
       "taxi": [],

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:40:09.665Z",
+  "generated_at": "2026-12-06T21:56:38.375Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 5
+      "daily_waivers_last_ran": 6
     },
     "scoring_settings": {
       "sack": 1,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 0
+      "points": 129.53
     },
     "opponent": {
       "team": "BC & the Old Guys",
-      "points": 19.49,
+      "points": 91.55,
       "roster_id": 6
     }
   },
@@ -518,10 +518,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
+          "player_id": "7021",
+          "name": "Rico Dowdle",
           "position": "RB",
-          "team": "TB"
+          "team": "PIT"
         },
         {
           "player_id": "8228",
@@ -616,6 +616,12 @@
           "team": "NYJ"
         },
         {
+          "player_id": "13330",
+          "name": "Kenyon Sadiq",
+          "position": "TE",
+          "team": "NYJ"
+        },
+        {
           "player_id": "260",
           "name": "Josh Johnson",
           "position": "QB",
@@ -632,12 +638,6 @@
           "name": "Daniel Jones",
           "position": "QB",
           "team": "ATL"
-        },
-        {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT"
         },
         {
           "player_id": "8116",
@@ -703,6 +703,13 @@
         {
           "season": "2027",
           "round": 1,
+          "original_roster_id": 2,
+          "original_team": "Chillin With Mahomes",
+          "is_own": false
+        },
+        {
+          "season": "2027",
+          "round": 1,
           "original_roster_id": 4,
           "original_team": "PRIMETIME",
           "is_own": false
@@ -740,6 +747,13 @@
           "round": 2,
           "original_roster_id": 4,
           "original_team": "PRIMETIME",
+          "is_own": false
+        },
+        {
+          "season": "2027",
+          "round": 3,
+          "original_roster_id": 2,
+          "original_team": "Chillin With Mahomes",
           "is_own": false
         },
         {
@@ -824,10 +838,10 @@
           "team": "DET"
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
+          "player_id": "11584",
+          "name": "Bucky Irving",
           "position": "RB",
-          "team": "NYG"
+          "team": "TB"
         },
         {
           "player_id": "7564",
@@ -898,12 +912,6 @@
           "team": "BAL"
         },
         {
-          "player_id": "13330",
-          "name": "Kenyon Sadiq",
-          "position": "TE",
-          "team": "NYJ"
-        },
-        {
           "player_id": "3257",
           "name": "Jacoby Brissett",
           "position": "QB",
@@ -926,6 +934,12 @@
           "name": "David Montgomery",
           "position": "RB",
           "team": "HOU"
+        },
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "6768",
@@ -1001,20 +1015,6 @@
           "original_roster_id": 9,
           "original_team": "KC & The Young Studs",
           "is_own": false
-        },
-        {
-          "season": "2027",
-          "round": 1,
-          "original_roster_id": 2,
-          "original_team": "Chillin With Mahomes",
-          "is_own": true
-        },
-        {
-          "season": "2027",
-          "round": 3,
-          "original_roster_id": 2,
-          "original_team": "Chillin With Mahomes",
-          "is_own": true
         },
         {
           "season": "2028",
@@ -1415,10 +1415,10 @@
           "team": "SF"
         },
         {
-          "player_id": "8110",
-          "name": "Jake Ferguson",
-          "position": "TE",
-          "team": "DAL"
+          "player_id": "13338",
+          "name": "Kevin Coleman Jr.",
+          "position": "WR",
+          "team": "MIA"
         },
         {
           "player_id": "8111",
@@ -1471,12 +1471,6 @@
           "team": "NYJ"
         },
         {
-          "player_id": "13338",
-          "name": "Kevin Coleman Jr.",
-          "position": "WR",
-          "team": "MIA"
-        },
-        {
           "player_id": "13413",
           "name": "Cyrus Allen",
           "position": "WR",
@@ -1511,6 +1505,12 @@
           "name": "Justin Fields",
           "position": "QB",
           "team": "KC"
+        },
+        {
+          "player_id": "8110",
+          "name": "Jake Ferguson",
+          "position": "TE",
+          "team": "DAL"
         }
       ],
       "taxi": [
@@ -1652,8 +1652,8 @@
           "team": "LAC"
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
           "team": "SEA"
         },
@@ -1670,10 +1670,10 @@
           "team": "NO"
         },
         {
-          "player_id": "9756",
-          "name": "Jordan Addison",
+          "player_id": "11631",
+          "name": "Brian Thomas Jr.",
           "position": "WR",
-          "team": "MIN"
+          "team": "JAX"
         },
         {
           "player_id": "4993",
@@ -1702,16 +1702,10 @@
       ],
       "bench": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
+          "player_id": "13286",
+          "name": "Jadarian Price",
           "position": "RB",
           "team": "SEA"
-        },
-        {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX"
         },
         {
           "player_id": "1837",
@@ -1784,6 +1778,12 @@
           "name": "Aaron Rodgers",
           "position": "QB",
           "team": "FA"
+        },
+        {
+          "player_id": "9756",
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN"
         }
       ],
       "taxi": [
@@ -2992,10 +2992,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "11581",
-          "name": "MarShawn Lloyd",
-          "position": "RB",
-          "team": "GB"
+          "player_id": "13264",
+          "name": "Dohnte Meyers",
+          "position": "WR",
+          "team": "CIN"
         },
         {
           "player_id": "12482",
@@ -3022,6 +3022,12 @@
           "name": "Braelon Allen",
           "position": "RB",
           "team": "NYJ"
+        },
+        {
+          "player_id": "11581",
+          "name": "MarShawn Lloyd",
+          "position": "RB",
+          "team": "GB"
         },
         {
           "player_id": "11655",
@@ -3052,12 +3058,6 @@
           "name": "Darius Cooper",
           "position": "WR",
           "team": "PHI"
-        },
-        {
-          "player_id": "13264",
-          "name": "Dohnte Meyers",
-          "position": "WR",
-          "team": "CIN"
         },
         {
           "player_id": "13293",
@@ -3798,10 +3798,10 @@
           "team": "HOU"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "4983",
+          "name": "DJ Moore",
           "position": "WR",
-          "team": "CIN"
+          "team": "BUF"
         },
         {
           "player_id": "5844",
@@ -3866,12 +3866,6 @@
           "team": "CIN"
         },
         {
-          "player_id": "4983",
-          "name": "DJ Moore",
-          "position": "WR",
-          "team": "BUF"
-        },
-        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
@@ -3888,6 +3882,12 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE"
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
         },
         {
           "player_id": "7002",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:40:10.026Z",
+  "generated_at": "2026-12-06T21:56:38.771Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -58,7 +58,7 @@
       "leg": 13,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 5
+      "daily_waivers_last_ran": 6
     },
     "scoring_settings": {
       "sack": 1,
@@ -416,11 +416,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 88.55
     },
     "opponent": {
       "team": "Tenacious D",
-      "points": 19,
+      "points": 58.6,
       "roster_id": 2
     }
   },
@@ -835,10 +835,10 @@
           "team": "NE"
         },
         {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "9224",
@@ -967,6 +967,12 @@
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND"
+        },
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX"
         },
         {
           "player_id": "9487",
@@ -1490,10 +1496,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
+          "player_id": "12489",
+          "name": "RJ Harvey",
           "position": "RB",
-          "team": "SEA"
+          "team": "DEN"
         },
         {
           "player_id": "11584",
@@ -1526,10 +1532,10 @@
           "team": "DET"
         },
         {
-          "player_id": "13311",
-          "name": "Chris Bell",
-          "position": "WR",
-          "team": "MIA"
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "13298",
@@ -1576,6 +1582,18 @@
           "team": "NO"
         },
         {
+          "player_id": "13286",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA"
+        },
+        {
+          "player_id": "13311",
+          "name": "Chris Bell",
+          "position": "WR",
+          "team": "MIA"
+        },
+        {
           "player_id": "13317",
           "name": "Ted Hurst III",
           "position": "WR",
@@ -1604,12 +1622,6 @@
           "name": "Daniel Jones",
           "position": "QB",
           "team": "ATL"
-        },
-        {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG"
         },
         {
           "player_id": "6149",
@@ -1644,12 +1656,6 @@
       ],
       "taxi": [],
       "reserve": [
-        {
-          "player_id": "12489",
-          "name": "RJ Harvey",
-          "position": "RB",
-          "team": "DEN"
-        },
         {
           "player_id": "8126",
           "name": "Wan'Dale Robinson",
@@ -2117,10 +2123,10 @@
           "team": "GB"
         },
         {
-          "player_id": "5022",
-          "name": "Dallas Goedert",
+          "player_id": "5857",
+          "name": "Noah Fant",
           "position": "TE",
-          "team": "PHI"
+          "team": "NO"
         },
         {
           "player_id": "9753",
@@ -2233,16 +2239,16 @@
           "team": "SF"
         },
         {
+          "player_id": "5022",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "team": "PHI"
+        },
+        {
           "player_id": "5848",
           "name": "Marquise Brown",
           "position": "WR",
           "team": "FA"
-        },
-        {
-          "player_id": "5857",
-          "name": "Noah Fant",
-          "position": "TE",
-          "team": "NO"
         },
         {
           "player_id": "6011",
@@ -2716,10 +2722,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "12533",
-          "name": "Jacory Croskey-Merritt",
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
           "position": "RB",
-          "team": "WAS"
+          "team": "SF"
         },
         {
           "player_id": "8150",
@@ -2752,16 +2758,16 @@
           "team": "NYG"
         },
         {
-          "player_id": "4663",
-          "name": "Austin Ekeler",
+          "player_id": "5892",
+          "name": "David Montgomery",
           "position": "RB",
-          "team": "WAS"
+          "team": "HOU"
         },
         {
-          "player_id": "4034",
-          "name": "Christian McCaffrey",
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
           "position": "RB",
-          "team": "SF"
+          "team": "WAS"
         }
       ],
       "bench": [
@@ -2838,16 +2844,16 @@
           "team": "NE"
         },
         {
+          "player_id": "4663",
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WAS"
+        },
+        {
           "player_id": "4892",
           "name": "Baker Mayfield",
           "position": "QB",
           "team": "TB"
-        },
-        {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU"
         },
         {
           "player_id": "6865",
@@ -3388,10 +3394,10 @@
           "team": "NE"
         },
         {
-          "player_id": "12492",
-          "name": "Pat Bryant",
-          "position": "WR",
-          "team": "DEN"
+          "player_id": "8408",
+          "name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN"
         }
       ],
       "bench": [
@@ -3430,6 +3436,12 @@
           "name": "Savion Williams",
           "position": "WR",
           "team": "GB"
+        },
+        {
+          "player_id": "12492",
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN"
         },
         {
           "player_id": "12497",
@@ -3490,12 +3502,6 @@
           "name": "Greg Dulcich",
           "position": "TE",
           "team": "MIA"
-        },
-        {
-          "player_id": "8408",
-          "name": "Jordan Mason",
-          "position": "RB",
-          "team": "MIN"
         },
         {
           "player_id": "9504",
@@ -3682,10 +3688,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "13285",
+          "name": "Malachi Fields",
           "position": "WR",
-          "team": "CIN"
+          "team": "NYG"
         },
         {
           "player_id": "12519",
@@ -3774,12 +3780,6 @@
           "team": "ARI"
         },
         {
-          "player_id": "13285",
-          "name": "Malachi Fields",
-          "position": "WR",
-          "team": "NYG"
-        },
-        {
           "player_id": "13301",
           "name": "Antonio Williams",
           "position": "WR",
@@ -3796,6 +3796,12 @@
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN"
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
         },
         {
           "player_id": "7002",
