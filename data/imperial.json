@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:01:03.371Z",
+  "generated_at": "2026-12-06T13:40:09.281Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -1410,10 +1410,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "team": "SEA"
         },
         {
           "player_id": "11566",
@@ -1440,12 +1440,6 @@
           "name": "Marcus Mariota",
           "position": "QB",
           "team": "WAS"
-        },
-        {
-          "player_id": "4039",
-          "name": "Cooper Kupp",
-          "position": "WR",
-          "team": "SEA"
         },
         {
           "player_id": "5870",
@@ -2483,10 +2477,10 @@
       ],
       "bench": [
         {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "team": "NE"
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN"
         },
         {
           "player_id": "4993",
@@ -2539,12 +2533,6 @@
           "name": "Malik Washington",
           "position": "WR",
           "team": "MIA"
-        },
-        {
-          "player_id": "12489",
-          "name": "RJ Harvey",
-          "position": "RB",
-          "team": "DEN"
         }
       ],
       "picks": [
@@ -2647,10 +2635,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "11439",
+          "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "NYG"
+          "team": "LAC"
         },
         {
           "player_id": "3294",
@@ -2661,16 +2649,16 @@
       ],
       "bench": [
         {
-          "player_id": "11439",
-          "name": "Jaleel McLaughlin",
-          "position": "RB",
-          "team": "LAC"
-        },
-        {
           "player_id": "11604",
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV"
+        },
+        {
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "5872",
@@ -3349,22 +3337,22 @@
           "team": "TEN"
         },
         {
-          "player_id": "13330",
-          "name": "Kenyon Sadiq",
-          "position": "TE",
-          "team": "NYJ"
-        },
-        {
           "player_id": "5001",
           "name": "Dalton Schultz",
           "position": "TE",
           "team": "HOU"
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL"
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF"
+        },
+        {
+          "player_id": "13349",
+          "name": "Eli Stowers",
+          "position": "TE",
+          "team": "PHI"
         },
         {
           "player_id": "1166",
@@ -3381,22 +3369,28 @@
           "team": "BAL"
         },
         {
-          "player_id": "13349",
-          "name": "Eli Stowers",
+          "player_id": "13330",
+          "name": "Kenyon Sadiq",
           "position": "TE",
-          "team": "PHI"
+          "team": "NYJ"
         },
         {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF"
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "position": "RB",
+          "team": "BAL"
         },
         {
           "player_id": "6804",
           "name": "Jordan Love",
           "position": "QB",
           "team": "GB"
+        },
+        {
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
+          "position": "RB",
+          "team": "KC"
         }
       ],
       "taxi": [
@@ -3419,12 +3413,6 @@
           "name": "Jake Ferguson",
           "position": "TE",
           "team": "DAL"
-        },
-        {
-          "player_id": "8151",
-          "name": "Kenneth Walker III",
-          "position": "RB",
-          "team": "KC"
         }
       ],
       "picks": [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:01:03.872Z",
+  "generated_at": "2026-12-06T13:40:09.665Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -512,16 +512,16 @@
       "rank": 10,
       "starters": [
         {
-          "player_id": "260",
-          "name": "Josh Johnson",
+          "player_id": "2306",
+          "name": "Jameis Winston",
           "position": "QB",
-          "team": "ARI"
+          "team": "NYG"
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "11584",
+          "name": "Bucky Irving",
           "position": "RB",
-          "team": "PIT"
+          "team": "TB"
         },
         {
           "player_id": "8228",
@@ -536,22 +536,16 @@
           "team": "MIN"
         },
         {
+          "player_id": "12547",
+          "name": "Kyle Williams",
+          "position": "WR",
+          "team": "NE"
+        },
+        {
           "player_id": "12514",
           "name": "Emeka Egbuka",
           "position": "WR",
           "team": "TB"
-        },
-        {
-          "player_id": "8167",
-          "name": "Christian Watson",
-          "position": "WR",
-          "team": "GB"
-        },
-        {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT"
         },
         {
           "player_id": "8131",
@@ -566,10 +560,16 @@
           "team": "WAS"
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
-          "position": "RB",
-          "team": "TB"
+          "player_id": "7600",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT"
+        },
+        {
+          "player_id": "8676",
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "team": "SEA"
         }
       ],
       "bench": [
@@ -598,12 +598,6 @@
           "team": "NYG"
         },
         {
-          "player_id": "12547",
-          "name": "Kyle Williams",
-          "position": "WR",
-          "team": "NE"
-        },
-        {
           "player_id": "12634",
           "name": "Jordan Watkins",
           "position": "WR",
@@ -616,10 +610,16 @@
           "team": "MIN"
         },
         {
-          "player_id": "2306",
-          "name": "Jameis Winston",
+          "player_id": "13303",
+          "name": "Cade Klubnik",
           "position": "QB",
-          "team": "NYG"
+          "team": "NYJ"
+        },
+        {
+          "player_id": "260",
+          "name": "Josh Johnson",
+          "position": "QB",
+          "team": "ARI"
         },
         {
           "player_id": "4033",
@@ -634,16 +634,16 @@
           "team": "ATL"
         },
         {
+          "player_id": "7021",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT"
+        },
+        {
           "player_id": "8116",
           "name": "Pierre Strong Jr.",
           "position": "RB",
           "team": "GB"
-        },
-        {
-          "player_id": "8676",
-          "name": "Rashid Shaheed",
-          "position": "WR",
-          "team": "SEA"
         },
         {
           "player_id": "9494",
@@ -698,6 +698,13 @@
           "round": 2,
           "original_roster_id": 9,
           "original_team": "KC & The Young Studs",
+          "is_own": false
+        },
+        {
+          "season": "2027",
+          "round": 1,
+          "original_roster_id": 4,
+          "original_team": "PRIMETIME",
           "is_own": false
         },
         {
@@ -835,10 +842,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
+          "player_id": "8167",
+          "name": "Christian Watson",
           "position": "WR",
-          "team": "PIT"
+          "team": "GB"
         },
         {
           "player_id": "9484",
@@ -927,10 +934,10 @@
           "team": "FA"
         },
         {
-          "player_id": "7561",
-          "name": "Elijah Mitchell",
-          "position": "RB",
-          "team": "FA"
+          "player_id": "6819",
+          "name": "Michael Pittman Jr.",
+          "position": "WR",
+          "team": "PIT"
         },
         {
           "player_id": "7585",
@@ -957,12 +964,6 @@
           "name": "Carson Beck",
           "position": "QB",
           "team": "ARI"
-        },
-        {
-          "player_id": "13303",
-          "name": "Cade Klubnik",
-          "position": "QB",
-          "team": "NYJ"
         },
         {
           "player_id": "13322",
@@ -1007,13 +1008,6 @@
           "original_roster_id": 2,
           "original_team": "Chillin With Mahomes",
           "is_own": true
-        },
-        {
-          "season": "2027",
-          "round": 1,
-          "original_roster_id": 4,
-          "original_team": "PRIMETIME",
-          "is_own": false
         },
         {
           "season": "2027",
