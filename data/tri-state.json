@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:22:15.590Z",
+  "generated_at": "2026-12-06T04:01:04.631Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -1327,10 +1327,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "12540",
-          "name": "Chimere Dike",
+          "player_id": "13298",
+          "name": "KC Concepcion Jr.",
           "position": "WR",
-          "team": "TEN"
+          "team": "CLE"
         },
         {
           "player_id": "8172",
@@ -1339,10 +1339,10 @@
           "team": "MIA"
         },
         {
-          "player_id": "13298",
-          "name": "KC Concepcion Jr.",
-          "position": "WR",
-          "team": "CLE"
+          "player_id": "7002",
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "team": "NO"
         },
         {
           "player_id": "13274",
@@ -1381,6 +1381,12 @@
           "name": "Tre' Harris",
           "position": "WR",
           "team": "LAC"
+        },
+        {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN"
         },
         {
           "player_id": "12547",
@@ -1423,12 +1429,6 @@
           "name": "Justice Hill",
           "position": "RB",
           "team": "BAL"
-        },
-        {
-          "player_id": "7002",
-          "name": "Juwan Johnson",
-          "position": "TE",
-          "team": "NO"
         },
         {
           "player_id": "8119",

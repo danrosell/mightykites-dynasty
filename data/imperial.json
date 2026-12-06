@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:22:14.735Z",
+  "generated_at": "2026-12-06T04:01:03.371Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -2090,10 +2090,10 @@
       "rank": 8,
       "starters": [
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
           "position": "RB",
-          "team": "PIT"
+          "team": "JAX"
         },
         {
           "player_id": "6790",
@@ -2126,10 +2126,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
+          "player_id": "7021",
+          "name": "Rico Dowdle",
           "position": "RB",
-          "team": "JAX"
+          "team": "PIT"
         },
         {
           "player_id": "4984",
@@ -2139,12 +2139,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX"
-        },
         {
           "player_id": "12499",
           "name": "Elic Ayomanor",
@@ -2185,6 +2179,12 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX"
+        },
         {
           "player_id": "4017",
           "name": "Deshaun Watson",
