@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:35:50.282Z",
+  "generated_at": "2026-12-07T15:40:30.765Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -61,7 +61,7 @@
       "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 6
+      "daily_waivers_last_ran": 7
     },
     "scoring_settings": {
       "sack": 2,
@@ -1359,12 +1359,6 @@
           "team": "CHI"
         },
         {
-          "player_id": "11588",
-          "name": "Jawhar Jordan",
-          "position": "RB",
-          "team": "HOU"
-        },
-        {
           "player_id": "12483",
           "name": "Jack Bech",
           "position": "WR",
@@ -1992,12 +1986,6 @@
           "team": "HOU"
         },
         {
-          "player_id": "11199",
-          "name": "Emari Demercado",
-          "position": "RB",
-          "team": "HOU"
-        },
-        {
           "player_id": "11627",
           "name": "Troy Franklin",
           "position": "WR",
@@ -2070,6 +2058,12 @@
           "team": "PIT"
         },
         {
+          "player_id": "8121",
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "team": "NE"
+        },
+        {
           "player_id": "8122",
           "name": "Zonovan Knight",
           "position": "RB",
@@ -2113,12 +2107,6 @@
           "player_id": "12529",
           "name": "TreVeyon Henderson",
           "position": "RB",
-          "team": "NE"
-        },
-        {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
-          "position": "WR",
           "team": "NE"
         }
       ],

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:35:49.915Z",
+  "generated_at": "2026-12-07T15:40:30.517Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -416,7 +416,7 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 115.05
+      "points": 115.15
     },
     "opponent": {
       "team": "Tenacious D",
