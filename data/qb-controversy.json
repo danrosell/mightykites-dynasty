@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:56:38.375Z",
+  "generated_at": "2026-12-07T03:35:49.490Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 13,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 129.53
+      "points": 160.53
     },
     "opponent": {
       "team": "BC & the Old Guys",
-      "points": 91.55,
+      "points": 113.29,
       "roster_id": 6
     }
   },
