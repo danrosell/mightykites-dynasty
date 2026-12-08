@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:09:11.509Z",
+  "generated_at": "2026-12-08T16:51:59.159Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -29,7 +29,7 @@
       "playoff_type": 1,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 12,
+      "last_scored_leg": 13,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -130,29 +130,23 @@
     "owner_id": "866511772801196032",
     "team_name": "TheMightyKites",
     "is_me": true,
-    "record": "8-4",
+    "record": "8-5",
     "wins": 8,
-    "losses": 4,
-    "points_for": 1264.06,
-    "rank": 5,
+    "losses": 5,
+    "points_for": 1349.66,
+    "rank": 6,
     "starters": [
       {
-        "player_id": "12491",
-        "name": "Corey Kiner",
+        "player_id": "11435",
+        "name": "Emanuel Wilson",
         "position": "RB",
-        "team": "NE"
+        "team": "SEA"
       },
       {
-        "player_id": "7588",
-        "name": "Javonte Williams",
+        "player_id": "3198",
+        "name": "Derrick Henry",
         "position": "RB",
-        "team": "DAL"
-      },
-      {
-        "player_id": "6786",
-        "name": "CeeDee Lamb",
-        "position": "WR",
-        "team": "DAL"
+        "team": "BAL"
       },
       {
         "player_id": "5846",
@@ -161,16 +155,22 @@
         "team": "PIT"
       },
       {
+        "player_id": "13285",
+        "name": "Malachi Fields",
+        "position": "WR",
+        "team": "NYG"
+      },
+      {
         "player_id": "7553",
         "name": "Kyle Pitts Sr.",
         "position": "TE",
         "team": "ATL"
       },
       {
-        "player_id": "13285",
-        "name": "Malachi Fields",
-        "position": "WR",
-        "team": "NYG"
+        "player_id": "8111",
+        "name": "Cade Otton",
+        "position": "TE",
+        "team": "TB"
       },
       {
         "player_id": "11603",
@@ -187,10 +187,10 @@
     ],
     "bench": [
       {
-        "player_id": "11435",
-        "name": "Emanuel Wilson",
+        "player_id": "12491",
+        "name": "Corey Kiner",
         "position": "RB",
-        "team": "SEA"
+        "team": "NE"
       },
       {
         "player_id": "13305",
@@ -199,22 +199,22 @@
         "team": "LV"
       },
       {
-        "player_id": "3198",
-        "name": "Derrick Henry",
-        "position": "RB",
-        "team": "BAL"
-      },
-      {
         "player_id": "421",
         "name": "Matthew Stafford",
         "position": "QB",
         "team": "LAR"
       },
       {
-        "player_id": "8111",
-        "name": "Cade Otton",
-        "position": "TE",
-        "team": "TB"
+        "player_id": "6786",
+        "name": "CeeDee Lamb",
+        "position": "WR",
+        "team": "DAL"
+      },
+      {
+        "player_id": "7588",
+        "name": "Javonte Williams",
+        "position": "RB",
+        "team": "DAL"
       }
     ],
     "taxi": [
@@ -399,29 +399,23 @@
       "owner_id": "866511772801196032",
       "team_name": "TheMightyKites",
       "is_me": true,
-      "record": "8-4",
+      "record": "8-5",
       "wins": 8,
-      "losses": 4,
-      "points_for": 1264.06,
-      "rank": 5,
+      "losses": 5,
+      "points_for": 1349.66,
+      "rank": 6,
       "starters": [
         {
-          "player_id": "12491",
-          "name": "Corey Kiner",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
-          "team": "NE"
+          "team": "SEA"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "DAL"
-        },
-        {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
-          "position": "WR",
-          "team": "DAL"
+          "team": "BAL"
         },
         {
           "player_id": "5846",
@@ -430,16 +424,22 @@
           "team": "PIT"
         },
         {
+          "player_id": "13285",
+          "name": "Malachi Fields",
+          "position": "WR",
+          "team": "NYG"
+        },
+        {
           "player_id": "7553",
           "name": "Kyle Pitts Sr.",
           "position": "TE",
           "team": "ATL"
         },
         {
-          "player_id": "13285",
-          "name": "Malachi Fields",
-          "position": "WR",
-          "team": "NYG"
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB"
         },
         {
           "player_id": "11603",
@@ -456,10 +456,10 @@
       ],
       "bench": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
+          "player_id": "12491",
+          "name": "Corey Kiner",
           "position": "RB",
-          "team": "SEA"
+          "team": "NE"
         },
         {
           "player_id": "13305",
@@ -468,22 +468,22 @@
           "team": "LV"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
-          "position": "RB",
-          "team": "BAL"
-        },
-        {
           "player_id": "421",
           "name": "Matthew Stafford",
           "position": "QB",
           "team": "LAR"
         },
         {
-          "player_id": "8111",
-          "name": "Cade Otton",
-          "position": "TE",
-          "team": "TB"
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "team": "DAL"
+        },
+        {
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL"
         }
       ],
       "taxi": [
@@ -591,11 +591,11 @@
       "owner_id": "646587866931236864",
       "team_name": "Chosen Sentinels ",
       "is_me": false,
-      "record": "9-3",
-      "wins": 9,
+      "record": "10-3",
+      "wins": 10,
       "losses": 3,
-      "points_for": 1320.82,
-      "rank": 3,
+      "points_for": 1406.28,
+      "rank": 2,
       "starters": [
         {
           "player_id": "13345",
@@ -791,10 +791,10 @@
       "owner_id": "240850597853523968",
       "team_name": "Diamond Dogs",
       "is_me": false,
-      "record": "5-7",
-      "wins": 5,
+      "record": "6-7",
+      "wins": 6,
       "losses": 7,
-      "points_for": 1075.74,
+      "points_for": 1157,
       "rank": 12,
       "starters": [
         {
@@ -1023,10 +1023,10 @@
       "owner_id": "997275974532124672",
       "team_name": "Trade Federation",
       "is_me": false,
-      "record": "3-9",
-      "wins": 3,
+      "record": "4-9",
+      "wins": 4,
       "losses": 9,
-      "points_for": 1023.82,
+      "points_for": 1105.32,
       "rank": 15,
       "starters": [
         {
@@ -1193,10 +1193,10 @@
       "owner_id": "405783718150565888",
       "team_name": "The Jersey Syndicate",
       "is_me": false,
-      "record": "5-7",
-      "wins": 5,
+      "record": "6-7",
+      "wins": 6,
       "losses": 7,
-      "points_for": 1037.06,
+      "points_for": 1113.82,
       "rank": 13,
       "starters": [
         {
@@ -1392,11 +1392,11 @@
       "owner_id": "853771044882878464",
       "team_name": "COMMANDO Squad",
       "is_me": false,
-      "record": "1-11",
-      "wins": 1,
+      "record": "2-11",
+      "wins": 2,
       "losses": 11,
-      "points_for": 1054.54,
-      "rank": 17,
+      "points_for": 1174.44,
+      "rank": 16,
       "starters": [
         {
           "player_id": "8408",
@@ -1566,11 +1566,11 @@
       "owner_id": "837558765766148096",
       "team_name": "DatTightDik",
       "is_me": false,
-      "record": "8-4",
-      "wins": 8,
+      "record": "9-4",
+      "wins": 9,
       "losses": 4,
-      "points_for": 1208.62,
-      "rank": 6,
+      "points_for": 1312.84,
+      "rank": 5,
       "starters": [
         {
           "player_id": "9509",
@@ -1730,10 +1730,10 @@
       "owner_id": "1113561927516647424",
       "team_name": "Welcome to the Gulag ",
       "is_me": false,
-      "record": "7-5",
+      "record": "7-6",
       "wins": 7,
-      "losses": 5,
-      "points_for": 1321.56,
+      "losses": 6,
+      "points_for": 1397.98,
       "rank": 7,
       "starters": [
         {
@@ -1915,11 +1915,11 @@
       "owner_id": "651198204880187392",
       "team_name": "The Rusty Trombones",
       "is_me": false,
-      "record": "2-10",
+      "record": "2-11",
       "wins": 2,
-      "losses": 10,
-      "points_for": 1045.5,
-      "rank": 16,
+      "losses": 11,
+      "points_for": 1107.08,
+      "rank": 17,
       "starters": [
         {
           "player_id": "12469",
@@ -2102,15 +2102,15 @@
       "owner_id": "562785236463558656",
       "team_name": "Tuten & Bootin’",
       "is_me": false,
-      "record": "7-5",
+      "record": "7-6",
       "wins": 7,
-      "losses": 5,
-      "points_for": 1301.14,
+      "losses": 6,
+      "points_for": 1383.22,
       "rank": 8,
       "starters": [
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX"
         },
@@ -2133,44 +2133,6 @@
           "team": "BUF"
         },
         {
-          "player_id": "4066",
-          "name": "Evan Engram",
-          "position": "TE",
-          "team": "DEN"
-        },
-        {
-          "player_id": "8135",
-          "name": "Treylon Burks",
-          "position": "WR",
-          "team": "WAS"
-        },
-        {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT"
-        },
-        {
-          "player_id": "4984",
-          "name": "Josh Allen",
-          "position": "QB",
-          "team": "BUF"
-        }
-      ],
-      "bench": [
-        {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "team": "TEN"
-        },
-        {
-          "player_id": "4892",
-          "name": "Baker Mayfield",
-          "position": "QB",
-          "team": "TB"
-        },
-        {
           "player_id": "5012",
           "name": "Mark Andrews",
           "position": "TE",
@@ -2181,6 +2143,44 @@
           "name": "Garrett Wilson",
           "position": "WR",
           "team": "NYJ"
+        },
+        {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN"
+        },
+        {
+          "player_id": "4984",
+          "name": "Josh Allen",
+          "position": "QB",
+          "team": "BUF"
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX"
+        },
+        {
+          "player_id": "4066",
+          "name": "Evan Engram",
+          "position": "TE",
+          "team": "DEN"
+        },
+        {
+          "player_id": "4892",
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "team": "TB"
+        },
+        {
+          "player_id": "8135",
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS"
         }
       ],
       "taxi": [
@@ -2199,16 +2199,16 @@
       ],
       "reserve": [
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX"
-        },
-        {
           "player_id": "4017",
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE"
+        },
+        {
+          "player_id": "7021",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT"
         },
         {
           "player_id": "8154",
@@ -2260,10 +2260,10 @@
       "owner_id": "728386650316595200",
       "team_name": "Last Place",
       "is_me": false,
-      "record": "1-11",
+      "record": "1-12",
       "wins": 1,
-      "losses": 11,
-      "points_for": 798.5,
+      "losses": 12,
+      "points_for": 834.7,
       "rank": 18,
       "starters": [
         {
@@ -2445,11 +2445,11 @@
       "owner_id": "860239702840692736",
       "team_name": "Big Willie Style ",
       "is_me": false,
-      "record": "9-3",
-      "wins": 9,
+      "record": "10-3",
+      "wins": 10,
       "losses": 3,
-      "points_for": 1234.64,
-      "rank": 4,
+      "points_for": 1348.16,
+      "rank": 3,
       "starters": [
         {
           "player_id": "5850",
@@ -2617,11 +2617,11 @@
       "owner_id": "989223576035233792",
       "team_name": "The X Factors",
       "is_me": false,
-      "record": "10-2",
+      "record": "10-3",
       "wins": 10,
-      "losses": 2,
-      "points_for": 1272.3,
-      "rank": 2,
+      "losses": 3,
+      "points_for": 1334.92,
+      "rank": 4,
       "starters": [
         {
           "player_id": "6130",
@@ -2787,10 +2787,10 @@
       "owner_id": "998355322244861952",
       "team_name": "nickdemarinis",
       "is_me": false,
-      "record": "10-2",
-      "wins": 10,
+      "record": "11-2",
+      "wins": 11,
       "losses": 2,
-      "points_for": 1277.04,
+      "points_for": 1387.62,
       "rank": 1,
       "starters": [
         {
@@ -2973,11 +2973,11 @@
       "owner_id": "1393669384832036864",
       "team_name": "Shake & Bake",
       "is_me": false,
-      "record": "6-6",
-      "wins": 6,
+      "record": "7-6",
+      "wins": 7,
       "losses": 6,
-      "points_for": 1207.26,
-      "rank": 11,
+      "points_for": 1304.68,
+      "rank": 10,
       "starters": [
         {
           "player_id": "4034",
@@ -2986,10 +2986,10 @@
           "team": "SF"
         },
         {
-          "player_id": "2359",
-          "name": "Ameer Abdullah",
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
           "position": "RB",
-          "team": "JAX"
+          "team": "NYG"
         },
         {
           "player_id": "13298",
@@ -3036,16 +3036,16 @@
           "team": "DAL"
         },
         {
-          "player_id": "11655",
-          "name": "Tyrone Tracy Jr.",
-          "position": "RB",
-          "team": "NYG"
-        },
-        {
           "player_id": "13296",
           "name": "Caleb Douglas",
           "position": "WR",
           "team": "MIA"
+        },
+        {
+          "player_id": "2359",
+          "name": "Ameer Abdullah",
+          "position": "RB",
+          "team": "JAX"
         },
         {
           "player_id": "6039",
@@ -3151,10 +3151,10 @@
       "owner_id": "920729976993824768",
       "team_name": "The Superb Owls",
       "is_me": false,
-      "record": "7-5",
+      "record": "7-6",
       "wins": 7,
-      "losses": 5,
-      "points_for": 1281.96,
+      "losses": 6,
+      "points_for": 1355,
       "rank": 9,
       "starters": [
         {
@@ -3324,10 +3324,10 @@
       "owner_id": "853768203292241920",
       "team_name": "tater salad",
       "is_me": false,
-      "record": "4-8",
+      "record": "4-9",
       "wins": 4,
-      "losses": 8,
-      "points_for": 1037.1,
+      "losses": 9,
+      "points_for": 1151.78,
       "rank": 14,
       "starters": [
         {
@@ -3367,10 +3367,10 @@
           "team": "SF"
         },
         {
-          "player_id": "13349",
-          "name": "Eli Stowers",
-          "position": "TE",
-          "team": "PHI"
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
+          "position": "RB",
+          "team": "KC"
         },
         {
           "player_id": "1166",
@@ -3393,6 +3393,12 @@
           "team": "NYJ"
         },
         {
+          "player_id": "13349",
+          "name": "Eli Stowers",
+          "position": "TE",
+          "team": "PHI"
+        },
+        {
           "player_id": "5995",
           "name": "Justice Hill",
           "position": "RB",
@@ -3403,12 +3409,6 @@
           "name": "Jordan Love",
           "position": "QB",
           "team": "GB"
-        },
-        {
-          "player_id": "8151",
-          "name": "Kenneth Walker III",
-          "position": "RB",
-          "team": "KC"
         }
       ],
       "taxi": [
@@ -3497,11 +3497,11 @@
       "owner_id": "988442937585401856",
       "team_name": "Eyes On The Prize McBride",
       "is_me": false,
-      "record": "6-6",
+      "record": "6-7",
       "wins": 6,
-      "losses": 6,
-      "points_for": 1377.38,
-      "rank": 10,
+      "losses": 7,
+      "points_for": 1463.72,
+      "rank": 11,
       "starters": [
         {
           "player_id": "8138",
@@ -3522,16 +3522,16 @@
           "team": "JAX"
         },
         {
-          "player_id": "3634",
-          "name": "Kalif Raymond",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "CHI"
+          "team": "CIN"
         },
         {
-          "player_id": "8130",
-          "name": "Trey McBride",
+          "player_id": "3271",
+          "name": "Tyler Higbee",
           "position": "TE",
-          "team": "ARI"
+          "team": "LAR"
         },
         {
           "player_id": "12534",
@@ -3540,10 +3540,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "3271",
-          "name": "Tyler Higbee",
-          "position": "TE",
-          "team": "LAR"
+          "player_id": "4177",
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE"
         },
         {
           "player_id": "6770",
@@ -3554,16 +3554,10 @@
       ],
       "bench": [
         {
-          "player_id": "4177",
-          "name": "Mack Hollins",
+          "player_id": "3634",
+          "name": "Kalif Raymond",
           "position": "WR",
-          "team": "NE"
-        },
-        {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN"
+          "team": "CHI"
         },
         {
           "player_id": "6819",
@@ -3576,6 +3570,12 @@
           "name": "Tommy Tremble",
           "position": "TE",
           "team": "CAR"
+        },
+        {
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI"
         },
         {
           "player_id": "9228",

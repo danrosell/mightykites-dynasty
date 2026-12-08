@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:09:12.069Z",
+  "generated_at": "2026-12-08T16:51:59.863Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -28,7 +28,7 @@
       "playoff_type": 1,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 12,
+      "last_scored_leg": 13,
       "daily_waivers_days": 5461,
       "playoff_week_start": 15,
       "waiver_clear_days": 1,
@@ -142,11 +142,11 @@
     "owner_id": "866511772801196032",
     "team_name": "TheMightyKites",
     "is_me": true,
-    "record": "7-5",
-    "wins": 7,
+    "record": "8-5",
+    "wins": 8,
     "losses": 5,
-    "points_for": 1521.25,
-    "rank": 5,
+    "points_for": 1636.4,
+    "rank": 4,
     "starters": [
       {
         "player_id": "4984",
@@ -502,10 +502,10 @@
       "owner_id": "646587866931236864",
       "team_name": "PRIMETIME",
       "is_me": false,
-      "record": "10-2",
-      "wins": 10,
+      "record": "11-2",
+      "wins": 11,
       "losses": 2,
-      "points_for": 1860.35,
+      "points_for": 1967.8,
       "rank": 1,
       "starters": [
         {
@@ -792,10 +792,10 @@
       "owner_id": "405783718150565888",
       "team_name": "Tenacious D",
       "is_me": false,
-      "record": "9-3",
+      "record": "9-4",
       "wins": 9,
-      "losses": 3,
-      "points_for": 1871.35,
+      "losses": 4,
+      "points_for": 1973.2,
       "rank": 3,
       "starters": [
         {
@@ -1123,10 +1123,10 @@
       "owner_id": "651198204880187392",
       "team_name": "The Rusty Trombones",
       "is_me": false,
-      "record": "1-11",
-      "wins": 1,
+      "record": "2-11",
+      "wins": 2,
       "losses": 11,
-      "points_for": 1091.75,
+      "points_for": 1170.15,
       "rank": 12,
       "starters": [
         {
@@ -1483,11 +1483,11 @@
       "owner_id": "469353230271246336",
       "team_name": "pvanexter",
       "is_me": false,
-      "record": "3-9",
-      "wins": 3,
+      "record": "4-9",
+      "wins": 4,
       "losses": 9,
-      "points_for": 1177.25,
-      "rank": 11,
+      "points_for": 1306.05,
+      "rank": 10,
       "starters": [
         {
           "player_id": "2306",
@@ -1804,11 +1804,11 @@
       "owner_id": "866511772801196032",
       "team_name": "TheMightyKites",
       "is_me": true,
-      "record": "7-5",
-      "wins": 7,
+      "record": "8-5",
+      "wins": 8,
       "losses": 5,
-      "points_for": 1521.25,
-      "rank": 5,
+      "points_for": 1636.4,
+      "rank": 4,
       "starters": [
         {
           "player_id": "4984",
@@ -2080,10 +2080,10 @@
       "owner_id": "655144672024444928",
       "team_name": "Beast Mode",
       "is_me": false,
-      "record": "5-7",
-      "wins": 5,
+      "record": "6-7",
+      "wins": 6,
       "losses": 7,
-      "points_for": 1439.65,
+      "points_for": 1581.95,
       "rank": 7,
       "starters": [
         {
@@ -2391,10 +2391,10 @@
       "owner_id": "655180332705849344",
       "team_name": "LSU BOYZZZ",
       "is_me": false,
-      "record": "6-6",
-      "wins": 6,
+      "record": "7-6",
+      "wins": 7,
       "losses": 6,
-      "points_for": 1357.9,
+      "points_for": 1525.5,
       "rank": 6,
       "starters": [
         {
@@ -2709,10 +2709,10 @@
       "owner_id": "920729976993824768",
       "team_name": "Prestige Worldwide ***",
       "is_me": false,
-      "record": "10-2",
+      "record": "10-3",
       "wins": 10,
-      "losses": 2,
-      "points_for": 1662.05,
+      "losses": 3,
+      "points_for": 1770.15,
       "rank": 2,
       "starters": [
         {
@@ -3027,10 +3027,10 @@
       "owner_id": "444967805956124672",
       "team_name": "Bijans World",
       "is_me": false,
-      "record": "5-7",
+      "record": "5-8",
       "wins": 5,
-      "losses": 7,
-      "points_for": 1388.05,
+      "losses": 8,
+      "points_for": 1505.25,
       "rank": 8,
       "starters": [
         {
@@ -3339,10 +3339,10 @@
       "owner_id": "653300850810236928",
       "team_name": "kherri04",
       "is_me": false,
-      "record": "5-7",
+      "record": "5-8",
       "wins": 5,
-      "losses": 7,
-      "points_for": 1286.1,
+      "losses": 8,
+      "points_for": 1364.45,
       "rank": 9,
       "starters": [
         {
@@ -3657,11 +3657,11 @@
       "owner_id": "76814635617370112",
       "team_name": "James Jones #1 WR",
       "is_me": false,
-      "record": "8-4",
+      "record": "8-5",
       "wins": 8,
-      "losses": 4,
-      "points_for": 1385.25,
-      "rank": 4,
+      "losses": 5,
+      "points_for": 1448.15,
+      "rank": 5,
       "starters": [
         {
           "player_id": "11566",
@@ -3682,16 +3682,16 @@
           "team": "LAC"
         },
         {
-          "player_id": "11632",
-          "name": "Malik Nabers",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
           "position": "WR",
-          "team": "NYG"
+          "team": "NYJ"
         },
         {
-          "player_id": "13285",
-          "name": "Malachi Fields",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "NYG"
+          "team": "CIN"
         },
         {
           "player_id": "12519",
@@ -3706,16 +3706,16 @@
           "team": "CLE"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
+          "player_id": "11624",
+          "name": "Xavier Worthy",
           "position": "WR",
-          "team": "JAX"
+          "team": "KC"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI"
+          "player_id": "11632",
+          "name": "Malik Nabers",
+          "position": "WR",
+          "team": "NYG"
         }
       ],
       "bench": [
@@ -3736,12 +3736,6 @@
           "name": "Malik Washington",
           "position": "WR",
           "team": "MIA"
-        },
-        {
-          "player_id": "11624",
-          "name": "Xavier Worthy",
-          "position": "WR",
-          "team": "KC"
         },
         {
           "player_id": "11729",
@@ -3780,6 +3774,12 @@
           "team": "ARI"
         },
         {
+          "player_id": "13285",
+          "name": "Malachi Fields",
+          "position": "WR",
+          "team": "NYG"
+        },
+        {
           "player_id": "13301",
           "name": "Antonio Williams",
           "position": "WR",
@@ -3792,16 +3792,16 @@
           "team": "NYJ"
         },
         {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX"
+        },
+        {
           "player_id": "5849",
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN"
-        },
-        {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN"
         },
         {
           "player_id": "7002",
@@ -3828,10 +3828,10 @@
           "team": "ARI"
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
-          "position": "WR",
-          "team": "NYJ"
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI"
         },
         {
           "player_id": "9757",
@@ -3982,11 +3982,11 @@
       "owner_id": "921190198774525952",
       "team_name": "Roll Tide ",
       "is_me": false,
-      "record": "3-9",
+      "record": "3-10",
       "wins": 3,
-      "losses": 9,
-      "points_for": 1230.3,
-      "rank": 10,
+      "losses": 10,
+      "points_for": 1332.4,
+      "rank": 11,
       "starters": [
         {
           "player_id": "3163",

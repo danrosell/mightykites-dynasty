@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:09:11.798Z",
+  "generated_at": "2026-12-08T16:51:59.532Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -28,7 +28,7 @@
       "playoff_type": 0,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 12,
+      "last_scored_leg": 13,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -142,10 +142,10 @@
     "owner_id": "866511772801196032",
     "team_name": "The Ham Cannons",
     "is_me": true,
-    "record": "11-13",
-    "wins": 11,
+    "record": "13-13",
+    "wins": 13,
     "losses": 13,
-    "points_for": 1497.31,
+    "points_for": 1675.79,
     "rank": 7,
     "starters": [
       {
@@ -505,11 +505,11 @@
       "owner_id": "405783718150565888",
       "team_name": "Tenacious D",
       "is_me": false,
-      "record": "8-16",
-      "wins": 8,
+      "record": "10-16",
+      "wins": 10,
       "losses": 16,
-      "points_for": 1628.02,
-      "rank": 10,
+      "points_for": 1748.97,
+      "rank": 8,
       "starters": [
         {
           "player_id": "2306",
@@ -819,11 +819,11 @@
       "owner_id": "653300850810236928",
       "team_name": "Chillin With Mahomes",
       "is_me": false,
-      "record": "17-7",
-      "wins": 17,
+      "record": "19-7",
+      "wins": 19,
       "losses": 7,
-      "points_for": 1855.18,
-      "rank": 6,
+      "points_for": 2025.35,
+      "rank": 5,
       "starters": [
         {
           "player_id": "4046",
@@ -850,10 +850,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "5045",
-          "name": "Courtland Sutton",
+          "player_id": "6819",
+          "name": "Michael Pittman Jr.",
           "position": "WR",
-          "team": "DEN"
+          "team": "PIT"
         },
         {
           "player_id": "8167",
@@ -862,16 +862,16 @@
           "team": "GB"
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB"
-        },
-        {
           "player_id": "4217",
           "name": "George Kittle",
           "position": "TE",
           "team": "SF"
+        },
+        {
+          "player_id": "9484",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB"
         },
         {
           "player_id": "4199",
@@ -924,6 +924,12 @@
           "team": "DEN"
         },
         {
+          "player_id": "5045",
+          "name": "Courtland Sutton",
+          "position": "WR",
+          "team": "DEN"
+        },
+        {
           "player_id": "5872",
           "name": "Deebo Samuel Sr.",
           "position": "WR",
@@ -946,12 +952,6 @@
           "name": "Tua Tagovailoa",
           "position": "QB",
           "team": "FA"
-        },
-        {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
-          "position": "WR",
-          "team": "PIT"
         },
         {
           "player_id": "7585",
@@ -1065,10 +1065,10 @@
       "owner_id": "651198204880187392",
       "team_name": "Horny for Herbert ",
       "is_me": false,
-      "record": "4-20",
-      "wins": 4,
-      "losses": 20,
-      "points_for": 1264.14,
+      "record": "5-21",
+      "wins": 5,
+      "losses": 21,
+      "points_for": 1409.8,
       "rank": 11,
       "starters": [
         {
@@ -1360,11 +1360,11 @@
       "owner_id": "646587866931236864",
       "team_name": "PRIMETIME",
       "is_me": false,
-      "record": "10-14",
+      "record": "10-16",
       "wins": 10,
-      "losses": 14,
-      "points_for": 1435.2,
-      "rank": 8,
+      "losses": 16,
+      "points_for": 1512.07,
+      "rank": 9,
       "starters": [
         {
           "player_id": "11563",
@@ -1633,11 +1633,11 @@
       "owner_id": "469353230271246336",
       "team_name": "Golden Kupp",
       "is_me": false,
-      "record": "9-15",
+      "record": "9-17",
       "wins": 9,
-      "losses": 15,
-      "points_for": 1397.49,
-      "rank": 9,
+      "losses": 17,
+      "points_for": 1482.91,
+      "rank": 10,
       "starters": [
         {
           "player_id": "8183",
@@ -1914,10 +1914,10 @@
       "owner_id": "605782765325049856",
       "team_name": "BC & the Old Guys",
       "is_me": false,
-      "record": "21-3",
-      "wins": 21,
-      "losses": 3,
-      "points_for": 1988.84,
+      "record": "22-4",
+      "wins": 22,
+      "losses": 4,
+      "points_for": 2111.03,
       "rank": 3,
       "starters": [
         {
@@ -2165,10 +2165,10 @@
       "owner_id": "998355322244861952",
       "team_name": "Denim Chickens",
       "is_me": false,
-      "record": "19-5",
-      "wins": 19,
+      "record": "21-5",
+      "wins": 21,
       "losses": 5,
-      "points_for": 1610.01,
+      "points_for": 1731.93,
       "rank": 4,
       "starters": [
         {
@@ -2432,10 +2432,10 @@
       "owner_id": "866511772801196032",
       "team_name": "The Ham Cannons",
       "is_me": true,
-      "record": "11-13",
-      "wins": 11,
+      "record": "13-13",
+      "wins": 13,
       "losses": 13,
-      "points_for": 1497.31,
+      "points_for": 1675.79,
       "rank": 7,
       "starters": [
         {
@@ -2704,10 +2704,10 @@
       "owner_id": "562785236463558656",
       "team_name": "KC & The Young Studs",
       "is_me": false,
-      "record": "21-3",
-      "wins": 21,
+      "record": "23-3",
+      "wins": 23,
       "losses": 3,
-      "points_for": 2150.72,
+      "points_for": 2290.93,
       "rank": 1,
       "starters": [
         {
@@ -2943,10 +2943,10 @@
       "owner_id": "240850597853523968",
       "team_name": "Iron Claw 💚 ",
       "is_me": false,
-      "record": "2-22",
+      "record": "2-24",
       "wins": 2,
-      "losses": 22,
-      "points_for": 1104.61,
+      "losses": 24,
+      "points_for": 1211.47,
       "rank": 14,
       "starters": [
         {
@@ -3229,10 +3229,10 @@
       "owner_id": "1161138210169479168",
       "team_name": "Vrabels Secret Family",
       "is_me": false,
-      "record": "4-20",
+      "record": "4-22",
       "wins": 4,
-      "losses": 20,
-      "points_for": 1199.37,
+      "losses": 22,
+      "points_for": 1272.07,
       "rank": 12,
       "starters": [
         {
@@ -3516,11 +3516,11 @@
       "owner_id": "655144672024444928",
       "team_name": "Hot Sauce 🌶️",
       "is_me": false,
-      "record": "18-6",
-      "wins": 18,
-      "losses": 6,
-      "points_for": 1777.47,
-      "rank": 5,
+      "record": "19-7",
+      "wins": 19,
+      "losses": 7,
+      "points_for": 1883.58,
+      "rank": 6,
       "starters": [
         {
           "player_id": "7523",
@@ -3761,17 +3761,17 @@
       "owner_id": "655180332705849344",
       "team_name": "Ertz Boyz",
       "is_me": false,
-      "record": "21-3",
-      "wins": 21,
-      "losses": 3,
-      "points_for": 2062.32,
+      "record": "22-4",
+      "wins": 22,
+      "losses": 4,
+      "points_for": 2180.88,
       "rank": 2,
       "starters": [
         {
-          "player_id": "4984",
-          "name": "Josh Allen",
+          "player_id": "1166",
+          "name": "Kirk Cousins",
           "position": "QB",
-          "team": "BUF"
+          "team": "MIN"
         },
         {
           "player_id": "4034",
@@ -3780,10 +3780,10 @@
           "team": "SF"
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
+          "player_id": "7594",
+          "name": "Chuba Hubbard",
           "position": "RB",
-          "team": "LAR"
+          "team": "CAR"
         },
         {
           "player_id": "9488",
@@ -3792,16 +3792,16 @@
           "team": "SEA"
         },
         {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
+        },
+        {
           "player_id": "7569",
           "name": "Nico Collins",
           "position": "WR",
           "team": "HOU"
-        },
-        {
-          "player_id": "4983",
-          "name": "DJ Moore",
-          "position": "WR",
-          "team": "BUF"
         },
         {
           "player_id": "5844",
@@ -3810,10 +3810,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "7594",
-          "name": "Chuba Hubbard",
-          "position": "RB",
-          "team": "CAR"
+          "player_id": "5846",
+          "name": "DK Metcalf",
+          "position": "WR",
+          "team": "PIT"
         },
         {
           "player_id": "7543",
@@ -3822,19 +3822,13 @@
           "team": "NO"
         },
         {
-          "player_id": "4943",
-          "name": "Sam Darnold",
+          "player_id": "4984",
+          "name": "Josh Allen",
           "position": "QB",
-          "team": "SEA"
+          "team": "BUF"
         }
       ],
       "bench": [
-        {
-          "player_id": "1166",
-          "name": "Kirk Cousins",
-          "position": "QB",
-          "team": "MIN"
-        },
         {
           "player_id": "12493",
           "name": "Oronde Gadsden",
@@ -3866,16 +3860,22 @@
           "team": "CIN"
         },
         {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA"
+        },
+        {
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF"
+        },
+        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI"
-        },
-        {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "position": "WR",
-          "team": "PIT"
         },
         {
           "player_id": "5859",
@@ -3884,16 +3884,16 @@
           "team": "NE"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN"
-        },
-        {
           "player_id": "7002",
           "name": "Juwan Johnson",
           "position": "TE",
           "team": "NO"
+        },
+        {
+          "player_id": "8150",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR"
         },
         {
           "player_id": "8155",
@@ -4033,10 +4033,10 @@
       "owner_id": "76814635617370112",
       "team_name": "James Jones #1 WR",
       "is_me": false,
-      "record": "3-21",
+      "record": "3-23",
       "wins": 3,
-      "losses": 21,
-      "points_for": 932.84,
+      "losses": 23,
+      "points_for": 986.09,
       "rank": 13,
       "starters": [
         {
