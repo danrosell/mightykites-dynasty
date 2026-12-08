@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T15:40:30.765Z",
+  "generated_at": "2026-12-08T05:09:12.320Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 13,
+  "nfl_week": 14,
   "nfl_season": "2026",
   "league": {
     "id": "1312173783108300800",
@@ -403,12 +403,12 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 130.64
+      "points": 0
     },
     "opponent": {
-      "team": "Tenacious D",
-      "points": 105.88,
-      "roster_id": 5
+      "team": "Ruhungry",
+      "points": 0,
+      "roster_id": 9
     }
   },
   "my_picks": [
@@ -2043,7 +2043,7 @@
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": "FA"
+          "team": "JAX"
         },
         {
           "player_id": "7049",

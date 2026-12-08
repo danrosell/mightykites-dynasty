@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T15:40:30.219Z",
+  "generated_at": "2026-12-08T05:09:11.798Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 13,
+  "nfl_week": 14,
   "nfl_season": "2026",
   "league": {
     "id": "1312927511985807360",
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 6
+      "daily_waivers_last_ran": 7
     },
     "scoring_settings": {
       "sack": 1,
@@ -412,12 +412,12 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 160.53
+      "points": 0
     },
     "opponent": {
-      "team": "BC & the Old Guys",
-      "points": 113.29,
-      "roster_id": 6
+      "team": "Ertz Boyz",
+      "points": 0,
+      "roster_id": 13
     }
   },
   "my_picks": [
@@ -2291,7 +2291,7 @@
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": "FA"
+          "team": "JAX"
         },
         {
           "player_id": "7812",

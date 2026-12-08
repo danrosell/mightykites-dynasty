@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T15:40:29.946Z",
+  "generated_at": "2026-12-08T05:09:11.509Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 13,
+  "nfl_week": 14,
   "nfl_season": "2026",
   "league": {
     "id": "1393340029132079104",
@@ -61,7 +61,7 @@
       "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 6
+      "daily_waivers_last_ran": 7
     },
     "scoring_settings": {
       "sack": 1,
@@ -320,12 +320,12 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 40
+      "points": 0
     },
     "opponent": {
-      "team": "Shake & Bake",
-      "points": 97.42,
-      "roster_id": 15
+      "team": "Eyes On The Prize McBride",
+      "points": 0,
+      "roster_id": 18
     }
   },
   "my_picks": [
@@ -1200,10 +1200,10 @@
       "rank": 13,
       "starters": [
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "11583",
@@ -1349,6 +1349,13 @@
           "original_roster_id": 5,
           "original_team": "The Jersey Syndicate",
           "is_own": true
+        },
+        {
+          "season": "2027",
+          "round": 2,
+          "original_roster_id": 15,
+          "original_team": "Shake & Bake",
+          "is_own": false
         },
         {
           "season": "2028",
@@ -2865,6 +2872,12 @@
           "name": "Simi Fehoko",
           "position": "WR",
           "team": "ARI"
+        },
+        {
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI"
         }
       ],
       "taxi": [
@@ -2924,13 +2937,6 @@
           "original_roster_id": 14,
           "original_team": "nickdemarinis",
           "is_own": true
-        },
-        {
-          "season": "2027",
-          "round": 2,
-          "original_roster_id": 15,
-          "original_team": "Shake & Bake",
-          "is_own": false
         },
         {
           "season": "2028",
