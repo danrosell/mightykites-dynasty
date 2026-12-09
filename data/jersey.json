@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:51:59.863Z",
+  "generated_at": "2026-12-09T02:44:14.059Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -11,7 +11,7 @@
     "status": "in_season",
     "settings": {
       "best_ball": 0,
-      "last_report": 12,
+      "last_report": 13,
       "waiver_budget": 200,
       "disable_adds": 0,
       "divisions": 0,
@@ -58,7 +58,7 @@
       "leg": 13,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 7
+      "daily_waivers_last_ran": 8
     },
     "scoring_settings": {
       "sack": 1,
@@ -2164,7 +2164,7 @@
           "player_id": "12457",
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": "PHI"
+          "team": "FA"
         },
         {
           "player_id": "12504",
@@ -2404,16 +2404,16 @@
           "team": "SF"
         },
         {
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
+        },
+        {
           "player_id": "4147",
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN"
-        },
-        {
-          "player_id": "2359",
-          "name": "Ameer Abdullah",
-          "position": "RB",
-          "team": "JAX"
         },
         {
           "player_id": "6794",
@@ -2428,28 +2428,28 @@
           "team": "CIN"
         },
         {
-          "player_id": "10229",
-          "name": "Rashee Rice",
-          "position": "WR",
-          "team": "KC"
-        },
-        {
-          "player_id": "13421",
-          "name": "Eli Raridon",
-          "position": "TE",
-          "team": "NE"
-        },
-        {
           "player_id": "8112",
           "name": "Drake London",
           "position": "WR",
           "team": "ATL"
         },
         {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
+        },
+        {
+          "player_id": "10229",
+          "name": "Rashee Rice",
           "position": "WR",
-          "team": "TB"
+          "team": "KC"
+        },
+        {
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         }
       ],
       "bench": [
@@ -2526,6 +2526,18 @@
           "team": "MIA"
         },
         {
+          "player_id": "13421",
+          "name": "Eli Raridon",
+          "position": "TE",
+          "team": "NE"
+        },
+        {
+          "player_id": "2359",
+          "name": "Ameer Abdullah",
+          "position": "RB",
+          "team": "JAX"
+        },
+        {
           "player_id": "2505",
           "name": "Darren Waller",
           "position": "TE",
@@ -2536,6 +2548,12 @@
           "name": "David Njoku",
           "position": "TE",
           "team": "LAC"
+        },
+        {
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB"
         },
         {
           "player_id": "5012",

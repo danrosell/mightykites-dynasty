@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:52:00.208Z",
+  "generated_at": "2026-12-09T02:44:14.428Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -507,10 +507,10 @@
           "team": "PIT"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
           "position": "WR",
-          "team": "LAR"
+          "team": "DEN"
         },
         {
           "player_id": "12519",
@@ -519,28 +519,28 @@
           "team": "CHI"
         },
         {
-          "player_id": "6783",
-          "name": "Jerry Jeudy",
-          "position": "WR",
-          "team": "CLE"
-        },
-        {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "position": "TE",
-          "team": "ARI"
-        },
-        {
           "player_id": "7525",
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI"
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
+          "player_id": "3271",
+          "name": "Tyler Higbee",
+          "position": "TE",
+          "team": "LAR"
+        },
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
           "position": "WR",
-          "team": "DEN"
+          "team": "LAR"
+        },
+        {
+          "player_id": "3257",
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "team": "BAL"
         }
       ],
       "bench": [
@@ -575,18 +575,6 @@
           "team": "SF"
         },
         {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
-          "position": "QB",
-          "team": "BAL"
-        },
-        {
-          "player_id": "3271",
-          "name": "Tyler Higbee",
-          "position": "TE",
-          "team": "LAR"
-        },
-        {
           "player_id": "4037",
           "name": "Chris Godwin Jr.",
           "position": "WR",
@@ -605,10 +593,22 @@
           "team": "BAL"
         },
         {
+          "player_id": "6783",
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE"
+        },
+        {
           "player_id": "7021",
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT"
+        },
+        {
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI"
         },
         {
           "player_id": "8136",
@@ -2193,10 +2193,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
           "position": "RB",
-          "team": "DAL"
+          "team": "LV"
         },
         {
           "player_id": "9488",
@@ -2205,10 +2205,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
+          "player_id": "12492",
+          "name": "Pat Bryant",
           "position": "WR",
-          "team": "DAL"
+          "team": "DEN"
         },
         {
           "player_id": "11620",
@@ -2243,12 +2243,6 @@
           "team": "JAX"
         },
         {
-          "player_id": "12492",
-          "name": "Pat Bryant",
-          "position": "WR",
-          "team": "DEN"
-        },
-        {
           "player_id": "12504",
           "name": "Kaleb Johnson",
           "position": "RB",
@@ -2259,12 +2253,6 @@
           "name": "Will Howard",
           "position": "QB",
           "team": "PIT"
-        },
-        {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
-          "position": "RB",
-          "team": "LV"
         },
         {
           "player_id": "13150",
@@ -2313,6 +2301,18 @@
           "name": "Justin Herbert",
           "position": "QB",
           "team": "LAC"
+        },
+        {
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL"
+        },
+        {
+          "player_id": "8137",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL"
         },
         {
           "player_id": "9480",

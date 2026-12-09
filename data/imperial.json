@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:51:59.159Z",
+  "generated_at": "2026-12-09T02:44:13.021Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -11,7 +11,7 @@
     "status": "in_season",
     "settings": {
       "best_ball": 0,
-      "last_report": 12,
+      "last_report": 13,
       "waiver_budget": 200,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -61,7 +61,7 @@
       "leg": 13,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 7
+      "daily_waivers_last_ran": 8
     },
     "scoring_settings": {
       "sack": 1,
@@ -822,16 +822,16 @@
           "team": "MIN"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "12498",
+          "name": "Mason Taylor",
+          "position": "TE",
+          "team": "NYJ"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
+          "player_id": "13346",
+          "name": "Denzel Boston",
           "position": "WR",
-          "team": "JAX"
+          "team": "CLE"
         },
         {
           "player_id": "13294",
@@ -860,12 +860,6 @@
           "team": "NYJ"
         },
         {
-          "player_id": "12498",
-          "name": "Mason Taylor",
-          "position": "TE",
-          "team": "NYJ"
-        },
-        {
           "player_id": "12545",
           "name": "Tyler Shough",
           "position": "QB",
@@ -878,16 +872,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "13319",
-          "name": "Oscar Delp",
-          "position": "TE",
-          "team": "NO"
-        },
-        {
-          "player_id": "13346",
-          "name": "Denzel Boston",
+          "player_id": "13394",
+          "name": "Josh Cameron",
           "position": "WR",
-          "team": "CLE"
+          "team": "JAX"
         }
       ],
       "taxi": [
@@ -1036,10 +1024,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "9511",
+          "name": "Keaton Mitchell",
+          "position": "RB",
+          "team": "LAC"
         },
         {
           "player_id": "9488",
@@ -1054,10 +1042,10 @@
           "team": "GB"
         },
         {
-          "player_id": "2505",
-          "name": "Darren Waller",
+          "player_id": "13322",
+          "name": "Sam Roush",
           "position": "TE",
-          "team": "CAR"
+          "team": "CHI"
         },
         {
           "player_id": "9756",
@@ -1072,13 +1060,19 @@
           "team": "HOU"
         },
         {
+          "player_id": "12522",
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN"
+        }
+      ],
+      "bench": [
+        {
           "player_id": "11557",
           "name": "Joe Milton",
           "position": "QB",
           "team": "PHI"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "11624",
           "name": "Xavier Worthy",
@@ -1086,16 +1080,10 @@
           "team": "KC"
         },
         {
-          "player_id": "12522",
-          "name": "Cam Ward",
-          "position": "QB",
-          "team": "TEN"
-        },
-        {
-          "player_id": "13322",
-          "name": "Sam Roush",
+          "player_id": "2505",
+          "name": "Darren Waller",
           "position": "TE",
-          "team": "CHI"
+          "team": "CAR"
         },
         {
           "player_id": "6797",
@@ -1108,12 +1096,6 @@
           "name": "Darnell Washington",
           "position": "TE",
           "team": "PIT"
-        },
-        {
-          "player_id": "9511",
-          "name": "Keaton Mitchell",
-          "position": "RB",
-          "team": "LAC"
         }
       ],
       "taxi": [
@@ -2624,8 +2606,8 @@
       "rank": 4,
       "starters": [
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
           "position": "RB",
           "team": "NYG"
         },
@@ -2648,28 +2630,28 @@
           "team": "LAC"
         },
         {
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV"
+        },
+        {
           "player_id": "1466",
           "name": "Travis Kelce",
           "position": "TE",
           "team": "KC"
         },
         {
-          "player_id": "13288",
-          "name": "Nicholas Singleton",
-          "position": "RB",
-          "team": "TEN"
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF"
         },
         {
           "player_id": "11577",
           "name": "Will Shipley",
           "position": "RB",
           "team": "PHI"
-        },
-        {
-          "player_id": "3294",
-          "name": "Dak Prescott",
-          "position": "QB",
-          "team": "DAL"
         }
       ],
       "bench": [
@@ -2680,22 +2662,22 @@
           "team": "LAC"
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "position": "TE",
-          "team": "LV"
+          "player_id": "13288",
+          "name": "Nicholas Singleton",
+          "position": "RB",
+          "team": "TEN"
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "3294",
+          "name": "Dak Prescott",
+          "position": "QB",
+          "team": "DAL"
+        },
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
           "position": "RB",
           "team": "NYG"
-        },
-        {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "team": "SF"
         },
         {
           "player_id": "8126",
@@ -2843,12 +2825,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "10231",
-          "name": "Elijah Higgins",
-          "position": "TE",
-          "team": "ARI"
-        },
         {
           "player_id": "13269",
           "name": "Fernando Mendoza",
