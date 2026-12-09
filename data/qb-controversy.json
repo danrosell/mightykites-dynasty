@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:44:13.710Z",
+  "generated_at": "2026-12-09T16:59:20.073Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -57,7 +57,7 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 1,
-      "leg": 13,
+      "leg": 14,
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
@@ -2837,12 +2837,6 @@
           "name": "Jahan Dotson",
           "position": "WR",
           "team": "ATL"
-        },
-        {
-          "player_id": "8122",
-          "name": "Zonovan Knight",
-          "position": "RB",
-          "team": "ARI"
         },
         {
           "player_id": "8172",

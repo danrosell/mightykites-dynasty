@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:44:13.021Z",
+  "generated_at": "2026-12-09T16:59:19.585Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -58,7 +58,7 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 0,
-      "leg": 13,
+      "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 8
@@ -1042,10 +1042,10 @@
           "team": "GB"
         },
         {
-          "player_id": "13322",
-          "name": "Sam Roush",
+          "player_id": "2505",
+          "name": "Darren Waller",
           "position": "TE",
-          "team": "CHI"
+          "team": "CAR"
         },
         {
           "player_id": "9756",
@@ -1080,10 +1080,10 @@
           "team": "KC"
         },
         {
-          "player_id": "2505",
-          "name": "Darren Waller",
+          "player_id": "13322",
+          "name": "Sam Roush",
           "position": "TE",
-          "team": "CAR"
+          "team": "CHI"
         },
         {
           "player_id": "6797",
@@ -1182,10 +1182,10 @@
       "rank": 13,
       "starters": [
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO"
         },
         {
           "player_id": "11583",
@@ -1194,10 +1194,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
+          "player_id": "11646",
+          "name": "Jalen Coker",
           "position": "WR",
-          "team": "LAR"
+          "team": "CAR"
         },
         {
           "player_id": "11632",
@@ -1212,16 +1212,16 @@
           "team": "NE"
         },
         {
-          "player_id": "13317",
-          "name": "Ted Hurst III",
-          "position": "WR",
-          "team": "TB"
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND"
         },
         {
-          "player_id": "11646",
-          "name": "Jalen Coker",
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
           "position": "WR",
-          "team": "CAR"
+          "team": "LAR"
         },
         {
           "player_id": "11560",
@@ -1238,22 +1238,16 @@
           "team": "NYJ"
         },
         {
-          "player_id": "11579",
-          "name": "Audric Estime",
-          "position": "RB",
-          "team": "NO"
-        },
-        {
           "player_id": "11648",
           "name": "Kedon Slovis",
           "position": "QB",
           "team": "ARI"
         },
         {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "position": "TE",
-          "team": "IND"
+          "player_id": "13317",
+          "name": "Ted Hurst III",
+          "position": "WR",
+          "team": "TB"
         },
         {
           "player_id": "13405",
@@ -3140,10 +3134,10 @@
           "team": "KC"
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
+          "player_id": "12507",
+          "name": "Omarion Hampton",
           "position": "RB",
-          "team": "LAR"
+          "team": "LAC"
         },
         {
           "player_id": "10229",
@@ -3164,10 +3158,10 @@
           "team": "SF"
         },
         {
-          "player_id": "12507",
-          "name": "Omarion Hampton",
-          "position": "RB",
-          "team": "LAC"
+          "player_id": "13421",
+          "name": "Eli Raridon",
+          "position": "TE",
+          "team": "NE"
         },
         {
           "player_id": "7611",
@@ -3176,10 +3170,10 @@
           "team": "NE"
         },
         {
-          "player_id": "4972",
-          "name": "Mason Rudolph",
+          "player_id": "1373",
+          "name": "Geno Smith",
           "position": "QB",
-          "team": "PIT"
+          "team": "NYJ"
         }
       ],
       "bench": [
@@ -3196,16 +3190,22 @@
           "team": "PIT"
         },
         {
-          "player_id": "13421",
-          "name": "Eli Raridon",
-          "position": "TE",
-          "team": "NE"
+          "player_id": "11637",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "team": "BUF"
         },
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
+          "player_id": "4972",
+          "name": "Mason Rudolph",
           "position": "QB",
-          "team": "NYJ"
+          "team": "PIT"
+        },
+        {
+          "player_id": "8150",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR"
         }
       ],
       "taxi": [
@@ -3222,12 +3222,6 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
-        },
-        {
-          "player_id": "11637",
-          "name": "Keon Coleman",
-          "position": "WR",
-          "team": "BUF"
         },
         {
           "player_id": "2133",
