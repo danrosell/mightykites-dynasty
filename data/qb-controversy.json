@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:59:20.073Z",
+  "generated_at": "2026-12-10T06:56:56.273Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 8
+      "daily_waivers_last_ran": 9
     },
     "scoring_settings": {
       "sack": 1,
@@ -173,10 +173,10 @@
         "team": "GB"
       },
       {
-        "player_id": "7526",
-        "name": "Jaylen Waddle",
+        "player_id": "11834",
+        "name": "Devaughn Vele",
         "position": "WR",
-        "team": "DEN"
+        "team": "NO"
       },
       {
         "player_id": "11620",
@@ -203,10 +203,10 @@
         "team": "SEA"
       },
       {
-        "player_id": "11565",
-        "name": "J.J. McCarthy",
+        "player_id": "9229",
+        "name": "Anthony Richardson Sr.",
         "position": "QB",
-        "team": "NYG"
+        "team": "IND"
       }
     ],
     "bench": [
@@ -223,10 +223,10 @@
         "team": "NO"
       },
       {
-        "player_id": "11834",
-        "name": "Devaughn Vele",
-        "position": "WR",
-        "team": "NO"
+        "player_id": "11565",
+        "name": "J.J. McCarthy",
+        "position": "QB",
+        "team": "NYG"
       },
       {
         "player_id": "12491",
@@ -277,10 +277,10 @@
         "team": "WAS"
       },
       {
-        "player_id": "9229",
-        "name": "Anthony Richardson Sr.",
-        "position": "QB",
-        "team": "IND"
+        "player_id": "7526",
+        "name": "Jaylen Waddle",
+        "position": "WR",
+        "team": "DEN"
       },
       {
         "player_id": "9480",
@@ -936,12 +936,6 @@
           "team": "SF"
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU"
-        },
-        {
           "player_id": "6130",
           "name": "Devin Singletary",
           "position": "RB",
@@ -987,6 +981,12 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "5892",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU"
+        },
         {
           "player_id": "5927",
           "name": "Terry McLaurin",
@@ -1459,10 +1459,22 @@
           "team": "JAX"
         },
         {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "team": "TEN"
+        },
+        {
           "player_id": "12527",
           "name": "Ashton Jeanty",
           "position": "RB",
           "team": "LV"
+        },
+        {
+          "player_id": "13200",
+          "name": "Max Hurleman",
+          "position": "WR",
+          "team": "PIT"
         },
         {
           "player_id": "13276",
@@ -1481,18 +1493,6 @@
           "name": "Camden Brown",
           "position": "WR",
           "team": "DAL"
-        },
-        {
-          "player_id": "3286",
-          "name": "Demarcus Robinson",
-          "position": "WR",
-          "team": "SF"
-        },
-        {
-          "player_id": "7090",
-          "name": "Darnell Mooney",
-          "position": "WR",
-          "team": "NYG"
         },
         {
           "player_id": "7567",
@@ -1658,10 +1658,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "4039",
-          "name": "Cooper Kupp",
+          "player_id": "9756",
+          "name": "Jordan Addison",
           "position": "WR",
-          "team": "SEA"
+          "team": "MIN"
         },
         {
           "player_id": "8144",
@@ -1726,6 +1726,12 @@
           "team": "NO"
         },
         {
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "team": "SEA"
+        },
+        {
           "player_id": "4381",
           "name": "Taysom Hill",
           "position": "TE",
@@ -1778,12 +1784,6 @@
           "name": "Aaron Rodgers",
           "position": "QB",
           "team": "FA"
-        },
-        {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN"
         }
       ],
       "taxi": [
@@ -1927,10 +1927,10 @@
           "team": "LAR"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
+          "player_id": "5967",
+          "name": "Tony Pollard",
           "position": "RB",
-          "team": "DAL"
+          "team": "TEN"
         },
         {
           "player_id": "6790",
@@ -1963,22 +1963,22 @@
           "team": "KC"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "ARI"
+          "team": "BAL"
         },
         {
-          "player_id": "5967",
-          "name": "Tony Pollard",
-          "position": "RB",
-          "team": "TEN"
+          "player_id": "3214",
+          "name": "Hunter Henry",
+          "position": "TE",
+          "team": "NE"
         },
         {
-          "player_id": "11557",
-          "name": "Joe Milton",
+          "player_id": "1373",
+          "name": "Geno Smith",
           "position": "QB",
-          "team": "PHI"
+          "team": "NYJ"
         }
       ],
       "bench": [
@@ -1987,6 +1987,12 @@
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "team": "JAX"
+        },
+        {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI"
         },
         {
           "player_id": "12531",
@@ -2019,34 +2025,16 @@
           "team": "NO"
         },
         {
-          "player_id": "1373",
-          "name": "Geno Smith",
-          "position": "QB",
-          "team": "NYJ"
-        },
-        {
-          "player_id": "3198",
-          "name": "Derrick Henry",
-          "position": "RB",
-          "team": "BAL"
-        },
-        {
-          "player_id": "3214",
-          "name": "Hunter Henry",
-          "position": "TE",
-          "team": "NE"
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI"
         },
         {
           "player_id": "4017",
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE"
-        },
-        {
-          "player_id": "4981",
-          "name": "Calvin Ridley",
-          "position": "WR",
-          "team": "TEN"
         },
         {
           "player_id": "7527",
@@ -2059,6 +2047,18 @@
           "name": "Rashod Bateman",
           "position": "WR",
           "team": "BAL"
+        },
+        {
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL"
+        },
+        {
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI"
         },
         {
           "player_id": "9493",
@@ -2270,6 +2270,12 @@
           "team": "ARI"
         },
         {
+          "player_id": "4018",
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "SEA"
+        },
+        {
           "player_id": "4454",
           "name": "Kendrick Bourne",
           "position": "WR",
@@ -2298,12 +2304,6 @@
           "name": "Simi Fehoko",
           "position": "WR",
           "team": "ARI"
-        },
-        {
-          "player_id": "8127",
-          "name": "Charlie Kolar",
-          "position": "TE",
-          "team": "LAC"
         },
         {
           "player_id": "9479",
@@ -2463,10 +2463,10 @@
           "team": "GB"
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
+          "player_id": "11834",
+          "name": "Devaughn Vele",
           "position": "WR",
-          "team": "DEN"
+          "team": "NO"
         },
         {
           "player_id": "11620",
@@ -2493,10 +2493,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "11565",
-          "name": "J.J. McCarthy",
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
           "position": "QB",
-          "team": "NYG"
+          "team": "IND"
         }
       ],
       "bench": [
@@ -2513,10 +2513,10 @@
           "team": "NO"
         },
         {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO"
+          "player_id": "11565",
+          "name": "J.J. McCarthy",
+          "position": "QB",
+          "team": "NYG"
         },
         {
           "player_id": "12491",
@@ -2567,10 +2567,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND"
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "team": "DEN"
         },
         {
           "player_id": "9480",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:59:20.523Z",
+  "generated_at": "2026-12-10T06:56:56.657Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -58,7 +58,7 @@
       "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 8
+      "daily_waivers_last_ran": 9
     },
     "scoring_settings": {
       "sack": 1,
@@ -155,16 +155,16 @@
         "team": "BUF"
       },
       {
-        "player_id": "7021",
-        "name": "Rico Dowdle",
+        "player_id": "3198",
+        "name": "Derrick Henry",
         "position": "RB",
-        "team": "PIT"
+        "team": "BAL"
       },
       {
-        "player_id": "12474",
-        "name": "Woody Marks",
+        "player_id": "12481",
+        "name": "Cam Skattebo",
         "position": "RB",
-        "team": "HOU"
+        "team": "NYG"
       },
       {
         "player_id": "7547",
@@ -211,10 +211,10 @@
         "team": "NYG"
       },
       {
-        "player_id": "12481",
-        "name": "Cam Skattebo",
+        "player_id": "12474",
+        "name": "Woody Marks",
         "position": "RB",
-        "team": "NYG"
+        "team": "HOU"
       },
       {
         "player_id": "12487",
@@ -265,12 +265,6 @@
         "team": "TB"
       },
       {
-        "player_id": "3198",
-        "name": "Derrick Henry",
-        "position": "RB",
-        "team": "BAL"
-      },
-      {
         "player_id": "3214",
         "name": "Hunter Henry",
         "position": "TE",
@@ -311,6 +305,12 @@
         "name": "Jerry Jeudy",
         "position": "WR",
         "team": "CLE"
+      },
+      {
+        "player_id": "7021",
+        "name": "Rico Dowdle",
+        "position": "RB",
+        "team": "PIT"
       },
       {
         "player_id": "8111",
@@ -1532,10 +1532,10 @@
           "team": "DET"
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
+          "player_id": "11577",
+          "name": "Will Shipley",
           "position": "RB",
-          "team": "NYG"
+          "team": "PHI"
         },
         {
           "player_id": "13298",
@@ -1550,12 +1550,6 @@
           "name": "Emanuel Wilson",
           "position": "RB",
           "team": "SEA"
-        },
-        {
-          "player_id": "11577",
-          "name": "Will Shipley",
-          "position": "RB",
-          "team": "PHI"
         },
         {
           "player_id": "11581",
@@ -1622,6 +1616,12 @@
           "name": "Daniel Jones",
           "position": "QB",
           "team": "ATL"
+        },
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "6149",
@@ -1817,16 +1817,16 @@
           "team": "BUF"
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "PIT"
+          "team": "BAL"
         },
         {
-          "player_id": "12474",
-          "name": "Woody Marks",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
           "position": "RB",
-          "team": "HOU"
+          "team": "NYG"
         },
         {
           "player_id": "7547",
@@ -1873,10 +1873,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "12474",
+          "name": "Woody Marks",
           "position": "RB",
-          "team": "NYG"
+          "team": "HOU"
         },
         {
           "player_id": "12487",
@@ -1927,12 +1927,6 @@
           "team": "TB"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
-          "position": "RB",
-          "team": "BAL"
-        },
-        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
@@ -1973,6 +1967,12 @@
           "name": "Jerry Jeudy",
           "position": "WR",
           "team": "CLE"
+        },
+        {
+          "player_id": "7021",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT"
         },
         {
           "player_id": "8111",
@@ -2404,10 +2404,10 @@
           "team": "SF"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ"
         },
         {
           "player_id": "4147",
@@ -2584,12 +2584,6 @@
           "name": "Rachaad White",
           "position": "RB",
           "team": "WAS"
-        },
-        {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ"
         }
       ],
       "taxi": [],
@@ -3370,10 +3364,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
+          "player_id": "7611",
+          "name": "Rhamondre Stevenson",
           "position": "RB",
-          "team": "DAL"
+          "team": "NE"
         },
         {
           "player_id": "11586",
@@ -3406,10 +3400,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "7611",
-          "name": "Rhamondre Stevenson",
-          "position": "RB",
-          "team": "NE"
+          "player_id": "12492",
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN"
         },
         {
           "player_id": "8408",
@@ -3424,12 +3418,6 @@
           "name": "Roschon Johnson",
           "position": "RB",
           "team": "CHI"
-        },
-        {
-          "player_id": "11199",
-          "name": "Emari Demercado",
-          "position": "RB",
-          "team": "HOU"
         },
         {
           "player_id": "11579",
@@ -3454,12 +3442,6 @@
           "name": "Savion Williams",
           "position": "WR",
           "team": "GB"
-        },
-        {
-          "player_id": "12492",
-          "name": "Pat Bryant",
-          "position": "WR",
-          "team": "DEN"
         },
         {
           "player_id": "12497",
@@ -3492,6 +3474,12 @@
           "team": "CHI"
         },
         {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI"
+        },
+        {
           "player_id": "3257",
           "name": "Jacoby Brissett",
           "position": "QB",
@@ -3502,6 +3490,12 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE"
+        },
+        {
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL"
         },
         {
           "player_id": "8134",
@@ -3774,6 +3768,12 @@
           "team": "TEN"
         },
         {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "team": "TEN"
+        },
+        {
           "player_id": "12530",
           "name": "Travis Hunter",
           "position": "DB",
@@ -3832,12 +3832,6 @@
           "name": "Pat Freiermuth",
           "position": "TE",
           "team": "PIT"
-        },
-        {
-          "player_id": "7812",
-          "name": "Simi Fehoko",
-          "position": "WR",
-          "team": "ARI"
         },
         {
           "player_id": "8122",

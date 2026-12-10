@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:59:20.906Z",
+  "generated_at": "2026-12-10T06:56:56.907Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -166,10 +166,10 @@
         "team": "TB"
       },
       {
-        "player_id": "5947",
-        "name": "Jakobi Meyers",
+        "player_id": "8146",
+        "name": "Garrett Wilson",
         "position": "WR",
-        "team": "JAX"
+        "team": "NYJ"
       },
       {
         "player_id": "7564",
@@ -184,16 +184,16 @@
         "team": "BUF"
       },
       {
+        "player_id": "11604",
+        "name": "Brock Bowers",
+        "position": "TE",
+        "team": "LV"
+      },
+      {
         "player_id": "8210",
         "name": "Chig Okonkwo",
         "position": "TE",
         "team": "WAS"
-      },
-      {
-        "player_id": "7543",
-        "name": "Travis Etienne Jr.",
-        "position": "RB",
-        "team": "NO"
       },
       {
         "player_id": "11562",
@@ -214,12 +214,6 @@
         "name": "Drake Maye",
         "position": "QB",
         "team": "NE"
-      },
-      {
-        "player_id": "11604",
-        "name": "Brock Bowers",
-        "position": "TE",
-        "team": "LV"
       },
       {
         "player_id": "11630",
@@ -282,16 +276,22 @@
         "team": "PHI"
       },
       {
+        "player_id": "5947",
+        "name": "Jakobi Meyers",
+        "position": "WR",
+        "team": "JAX"
+      },
+      {
+        "player_id": "7543",
+        "name": "Travis Etienne Jr.",
+        "position": "RB",
+        "team": "NO"
+      },
+      {
         "player_id": "7561",
         "name": "Elijah Mitchell",
         "position": "RB",
         "team": "FA"
-      },
-      {
-        "player_id": "8146",
-        "name": "Garrett Wilson",
-        "position": "WR",
-        "team": "NYJ"
       },
       {
         "player_id": "9501",
@@ -804,10 +804,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "2449",
-          "name": "Stefon Diggs",
+          "player_id": "11635",
+          "name": "Ladd McConkey",
           "position": "WR",
-          "team": "WAS"
+          "team": "LAC"
         },
         {
           "player_id": "10859",
@@ -836,12 +836,6 @@
           "team": "JAX"
         },
         {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
-          "position": "WR",
-          "team": "LAC"
-        },
-        {
           "player_id": "11647",
           "name": "Kimani Vidal",
           "position": "RB",
@@ -858,6 +852,12 @@
           "name": "Caleb Douglas",
           "position": "WR",
           "team": "MIA"
+        },
+        {
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS"
         },
         {
           "player_id": "3198",
@@ -1051,10 +1051,10 @@
           "team": "TB"
         },
         {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
           "position": "WR",
-          "team": "JAX"
+          "team": "NYJ"
         },
         {
           "player_id": "7564",
@@ -1069,16 +1069,16 @@
           "team": "BUF"
         },
         {
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV"
+        },
+        {
           "player_id": "8210",
           "name": "Chig Okonkwo",
           "position": "TE",
           "team": "WAS"
-        },
-        {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO"
         },
         {
           "player_id": "11562",
@@ -1099,12 +1099,6 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
-        },
-        {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "position": "TE",
-          "team": "LV"
         },
         {
           "player_id": "11630",
@@ -1167,16 +1161,22 @@
           "team": "PHI"
         },
         {
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX"
+        },
+        {
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "team": "NO"
+        },
+        {
           "player_id": "7561",
           "name": "Elijah Mitchell",
           "position": "RB",
           "team": "FA"
-        },
-        {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
-          "position": "WR",
-          "team": "NYJ"
         },
         {
           "player_id": "9501",
@@ -1303,10 +1303,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
+          "player_id": "13305",
+          "name": "Mike Washington Jr.",
           "position": "RB",
-          "team": "ARI"
+          "team": "LV"
         },
         {
           "player_id": "11577",
@@ -1315,10 +1315,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
+          "player_id": "12509",
+          "name": "Tre' Harris",
           "position": "WR",
-          "team": "DAL"
+          "team": "LAC"
         },
         {
           "player_id": "8134",
@@ -1353,6 +1353,12 @@
       ],
       "bench": [
         {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL"
+        },
+        {
           "player_id": "12483",
           "name": "Jack Bech",
           "position": "WR",
@@ -1363,12 +1369,6 @@
           "name": "Tai Felton",
           "position": "WR",
           "team": "MIN"
-        },
-        {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "team": "LAC"
         },
         {
           "player_id": "12540",
@@ -1393,12 +1393,6 @@
           "name": "Reggie Virgil",
           "position": "WR",
           "team": "ARI"
-        },
-        {
-          "player_id": "13305",
-          "name": "Mike Washington Jr.",
-          "position": "RB",
-          "team": "LV"
         },
         {
           "player_id": "13317",
@@ -1435,6 +1429,12 @@
           "name": "Jahan Dotson",
           "position": "WR",
           "team": "ATL"
+        },
+        {
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI"
         },
         {
           "player_id": "8676",
