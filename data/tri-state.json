@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:20:30.165Z",
+  "generated_at": "2026-12-11T16:31:11.791Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 10
+      "daily_waivers_last_ran": 11
     },
     "scoring_settings": {
       "sack": 2,
@@ -525,10 +525,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "3271",
-          "name": "Tyler Higbee",
+          "player_id": "5012",
+          "name": "Mark Andrews",
           "position": "TE",
-          "team": "LAR"
+          "team": "BAL"
         },
         {
           "player_id": "12718",
@@ -575,6 +575,12 @@
           "team": "SF"
         },
         {
+          "player_id": "13299",
+          "name": "Nate Boerkircher",
+          "position": "TE",
+          "team": "JAX"
+        },
+        {
           "player_id": "4037",
           "name": "Chris Godwin Jr.",
           "position": "WR",
@@ -585,12 +591,6 @@
           "name": "Christian Kirk",
           "position": "WR",
           "team": "SF"
-        },
-        {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE",
-          "team": "BAL"
         },
         {
           "player_id": "6783",

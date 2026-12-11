@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:20:28.810Z",
+  "generated_at": "2026-12-11T16:31:10.398Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -324,7 +324,7 @@
     },
     "opponent": {
       "team": "Eyes On The Prize McBride",
-      "points": 0,
+      "points": 3.4,
       "roster_id": 18
     }
   },

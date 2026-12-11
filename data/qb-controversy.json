@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:20:29.271Z",
+  "generated_at": "2026-12-11T16:31:11.015Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 0
+      "points": 8.1
     },
     "opponent": {
       "team": "Ertz Boyz",
-      "points": 0,
+      "points": 18.49,
       "roster_id": 13
     }
   },
@@ -3272,10 +3272,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
+          "player_id": "6865",
+          "name": "Colby Parkinson",
           "position": "TE",
-          "team": "CAR"
+          "team": "LAR"
         },
         {
           "player_id": "12492",
@@ -3290,10 +3290,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
+          "player_id": "12483",
+          "name": "Jack Bech",
           "position": "WR",
-          "team": "DAL"
+          "team": "LV"
         }
       ],
       "bench": [
@@ -3322,10 +3322,10 @@
           "team": "LAR"
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
           "position": "WR",
-          "team": "LV"
+          "team": "DAL"
         },
         {
           "player_id": "12536",
@@ -3358,10 +3358,10 @@
           "team": "NE"
         },
         {
-          "player_id": "6865",
-          "name": "Colby Parkinson",
+          "player_id": "7694",
+          "name": "Tommy Tremble",
           "position": "TE",
-          "team": "LAR"
+          "team": "CAR"
         },
         {
           "player_id": "7891",
