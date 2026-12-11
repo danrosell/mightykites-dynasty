@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:56:56.657Z",
+  "generated_at": "2026-12-11T00:20:29.773Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -58,7 +58,7 @@
       "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 9
+      "daily_waivers_last_ran": 10
     },
     "scoring_settings": {
       "sack": 1,
@@ -509,10 +509,10 @@
       "rank": 1,
       "starters": [
         {
-          "player_id": "3294",
-          "name": "Dak Prescott",
+          "player_id": "1166",
+          "name": "Kirk Cousins",
           "position": "QB",
-          "team": "DAL"
+          "team": "MIN"
         },
         {
           "player_id": "6790",
@@ -527,10 +527,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
+          "player_id": "6819",
+          "name": "Michael Pittman Jr.",
           "position": "WR",
-          "team": "DAL"
+          "team": "PIT"
         },
         {
           "player_id": "13296",
@@ -545,10 +545,10 @@
           "team": "PIT"
         },
         {
-          "player_id": "8130",
-          "name": "Trey McBride",
+          "player_id": "10236",
+          "name": "Dalton Kincaid",
           "position": "TE",
-          "team": "ARI"
+          "team": "BUF"
         },
         {
           "player_id": "5967",
@@ -557,10 +557,10 @@
           "team": "TEN"
         },
         {
-          "player_id": "10236",
-          "name": "Dalton Kincaid",
-          "position": "TE",
-          "team": "BUF"
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
+          "position": "RB",
+          "team": "IND"
         }
       ],
       "bench": [
@@ -581,12 +581,6 @@
           "name": "Jalen McMillan",
           "position": "WR",
           "team": "TB"
-        },
-        {
-          "player_id": "1166",
-          "name": "Kirk Cousins",
-          "position": "QB",
-          "team": "MIN"
         },
         {
           "player_id": "12493",
@@ -637,6 +631,12 @@
           "team": "SF"
         },
         {
+          "player_id": "3294",
+          "name": "Dak Prescott",
+          "position": "QB",
+          "team": "DAL"
+        },
+        {
           "player_id": "4137",
           "name": "James Conner",
           "position": "RB",
@@ -649,22 +649,16 @@
           "team": "FA"
         },
         {
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "team": "DAL"
+        },
+        {
           "player_id": "6803",
           "name": "Brandon Aiyuk",
           "position": "WR",
           "team": "WAS"
-        },
-        {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
-          "position": "RB",
-          "team": "IND"
-        },
-        {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
-          "position": "WR",
-          "team": "PIT"
         },
         {
           "player_id": "7567",
@@ -677,6 +671,12 @@
           "name": "Jake Ferguson",
           "position": "TE",
           "team": "DAL"
+        },
+        {
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI"
         },
         {
           "player_id": "8676",
@@ -823,42 +823,16 @@
           "team": "SEA"
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "DAL"
-        },
-        {
-          "player_id": "9501",
-          "name": "DeMario Douglas",
-          "position": "WR",
-          "team": "NE"
-        },
-        {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
-        },
-        {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "position": "RB",
-          "team": "CIN"
-        },
-        {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
           "team": "JAX"
-        }
-      ],
-      "bench": [
+        },
         {
-          "player_id": "11564",
-          "name": "Drake Maye",
-          "position": "QB",
-          "team": "NE"
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ"
         },
         {
           "player_id": "11604",
@@ -867,10 +841,30 @@
           "team": "LV"
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ"
+          "player_id": "9224",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN"
+        },
+        {
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND"
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX"
+        },
+        {
+          "player_id": "11564",
+          "name": "Drake Maye",
+          "position": "QB",
+          "team": "NE"
         },
         {
           "player_id": "11630",
@@ -901,12 +895,6 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE"
-        },
-        {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "position": "TE",
-          "team": "IND"
         },
         {
           "player_id": "12535",
@@ -957,6 +945,12 @@
           "team": "LAR"
         },
         {
+          "player_id": "8137",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL"
+        },
+        {
           "player_id": "8180",
           "name": "Jalen Nailor",
           "position": "WR",
@@ -975,10 +969,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
+          "player_id": "9501",
+          "name": "DeMario Douglas",
           "position": "WR",
-          "team": "JAX"
+          "team": "NE"
         }
       ],
       "taxi": [],
@@ -1172,10 +1166,10 @@
           "team": "GB"
         },
         {
-          "player_id": "11637",
-          "name": "Keon Coleman",
+          "player_id": "9756",
+          "name": "Jordan Addison",
           "position": "WR",
-          "team": "BUF"
+          "team": "MIN"
         },
         {
           "player_id": "12469",
@@ -1214,6 +1208,12 @@
           "name": "Troy Franklin",
           "position": "WR",
           "team": "DEN"
+        },
+        {
+          "player_id": "11637",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "team": "BUF"
         },
         {
           "player_id": "11647",
@@ -1298,12 +1298,6 @@
           "name": "Keaton Mitchell",
           "position": "RB",
           "team": "LAC"
-        },
-        {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN"
         }
       ],
       "taxi": [],
@@ -2111,10 +2105,10 @@
           "team": "NO"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
+          "player_id": "9997",
+          "name": "Zay Flowers",
           "position": "WR",
-          "team": "LAR"
+          "team": "BAL"
         },
         {
           "player_id": "8167",
@@ -2135,10 +2129,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "4199",
-          "name": "Aaron Jones Sr.",
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
           "position": "RB",
-          "team": "MIN"
+          "team": "LV"
         }
       ],
       "bench": [
@@ -2179,10 +2173,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
-          "position": "RB",
-          "team": "LV"
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR"
         },
         {
           "player_id": "13305",
@@ -2233,6 +2227,12 @@
           "team": "LAR"
         },
         {
+          "player_id": "4199",
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "team": "MIN"
+        },
+        {
           "player_id": "4950",
           "name": "Christian Kirk",
           "position": "WR",
@@ -2255,12 +2255,6 @@
           "name": "Gardner Minshew II",
           "position": "QB",
           "team": "ARI"
-        },
-        {
-          "player_id": "9997",
-          "name": "Zay Flowers",
-          "position": "WR",
-          "team": "BAL"
         }
       ],
       "taxi": [],
@@ -2434,10 +2428,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR"
         },
         {
           "player_id": "10229",
@@ -2446,10 +2440,10 @@
           "team": "KC"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "8134",
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "team": "BUF"
         }
       ],
       "bench": [
@@ -2508,12 +2502,6 @@
           "team": "ARI"
         },
         {
-          "player_id": "13299",
-          "name": "Nate Boerkircher",
-          "position": "TE",
-          "team": "JAX"
-        },
-        {
           "player_id": "13320",
           "name": "Zachariah Branch",
           "position": "WR",
@@ -2536,12 +2524,6 @@
           "name": "Ameer Abdullah",
           "position": "RB",
           "team": "JAX"
-        },
-        {
-          "player_id": "2505",
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR"
         },
         {
           "player_id": "4033",
@@ -2643,13 +2625,6 @@
           "original_roster_id": 4,
           "original_team": "pvanexter",
           "is_own": false
-        },
-        {
-          "season": "2027",
-          "round": 3,
-          "original_roster_id": 7,
-          "original_team": "LSU BOYZZZ",
-          "is_own": true
         },
         {
           "season": "2027",
@@ -2770,10 +2745,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU"
+          "player_id": "11834",
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO"
         },
         {
           "player_id": "12533",
@@ -2800,12 +2775,6 @@
           "name": "Ryan Flournoy",
           "position": "WR",
           "team": "DAL"
-        },
-        {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO"
         },
         {
           "player_id": "13293",
@@ -2866,6 +2835,12 @@
           "name": "Baker Mayfield",
           "position": "QB",
           "team": "TB"
+        },
+        {
+          "player_id": "5892",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU"
         },
         {
           "player_id": "6865",
@@ -3498,12 +3473,6 @@
           "team": "DAL"
         },
         {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "team": "BUF"
-        },
-        {
           "player_id": "8161",
           "name": "Malik Willis",
           "position": "QB",
@@ -3584,6 +3553,13 @@
           "original_roster_id": 10,
           "original_team": "kherri04",
           "is_own": true
+        },
+        {
+          "season": "2027",
+          "round": 3,
+          "original_roster_id": 7,
+          "original_team": "LSU BOYZZZ",
+          "is_own": false
         },
         {
           "season": "2027",

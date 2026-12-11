@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:56:55.871Z",
+  "generated_at": "2026-12-11T00:20:28.810Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 9
+      "daily_waivers_last_ran": 10
     },
     "scoring_settings": {
       "sack": 1,
@@ -616,10 +616,10 @@
           "team": "DET"
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
+          "player_id": "8167",
+          "name": "Christian Watson",
           "position": "WR",
-          "team": "DAL"
+          "team": "GB"
         },
         {
           "player_id": "12506",
@@ -628,10 +628,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "8167",
-          "name": "Christian Watson",
-          "position": "WR",
-          "team": "GB"
+          "player_id": "7002",
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "team": "NO"
         },
         {
           "player_id": "13274",
@@ -672,10 +672,10 @@
           "team": "IND"
         },
         {
-          "player_id": "7002",
-          "name": "Juwan Johnson",
-          "position": "TE",
-          "team": "NO"
+          "player_id": "8137",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL"
         }
       ],
       "taxi": [
@@ -860,16 +860,16 @@
           "team": "NYJ"
         },
         {
+          "player_id": "12529",
+          "name": "TreVeyon Henderson",
+          "position": "RB",
+          "team": "NE"
+        },
+        {
           "player_id": "12545",
           "name": "Tyler Shough",
           "position": "QB",
           "team": "NO"
-        },
-        {
-          "player_id": "13301",
-          "name": "Antonio Williams",
-          "position": "WR",
-          "team": "WAS"
         },
         {
           "player_id": "13394",
@@ -894,10 +894,10 @@
       ],
       "reserve": [
         {
-          "player_id": "12529",
-          "name": "TreVeyon Henderson",
-          "position": "RB",
-          "team": "NE"
+          "player_id": "13301",
+          "name": "Antonio Williams",
+          "position": "WR",
+          "team": "WAS"
         },
         {
           "player_id": "4881",
@@ -1916,10 +1916,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "12535",
-          "name": "Isaac TeSlaa",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "DET"
+          "team": "JAX"
         },
         {
           "player_id": "10859",
@@ -1934,10 +1934,10 @@
           "team": "TB"
         },
         {
-          "player_id": "13338",
-          "name": "Kevin Coleman Jr.",
+          "player_id": "10213",
+          "name": "Tre Tucker",
           "position": "WR",
-          "team": "MIA"
+          "team": "LV"
         },
         {
           "player_id": "12494",
@@ -1948,10 +1948,16 @@
       ],
       "bench": [
         {
-          "player_id": "10213",
-          "name": "Tre Tucker",
+          "player_id": "12535",
+          "name": "Isaac TeSlaa",
           "position": "WR",
-          "team": "LV"
+          "team": "DET"
+        },
+        {
+          "player_id": "13338",
+          "name": "Kevin Coleman Jr.",
+          "position": "WR",
+          "team": "MIA"
         },
         {
           "player_id": "13424",
@@ -1964,12 +1970,6 @@
           "name": "Mac Jones",
           "position": "QB",
           "team": "SF"
-        },
-        {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX"
         }
       ],
       "taxi": [
@@ -2483,6 +2483,12 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11629",
+          "name": "Devontez Walker",
+          "position": "WR",
+          "team": "BAL"
+        },
         {
           "player_id": "4147",
           "name": "Samaje Perine",
@@ -3006,10 +3012,10 @@
       ],
       "bench": [
         {
-          "player_id": "11593",
-          "name": "Brevyn Spann-Ford",
-          "position": "TE",
-          "team": "DAL"
+          "player_id": "11575",
+          "name": "Ray Davis",
+          "position": "RB",
+          "team": "BUF"
         },
         {
           "player_id": "13296",
@@ -3024,10 +3030,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "6039",
-          "name": "Ty Johnson",
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
           "position": "RB",
-          "team": "BUF"
+          "team": "JAX"
         },
         {
           "player_id": "7567",

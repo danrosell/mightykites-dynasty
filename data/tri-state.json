@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:56:56.907Z",
+  "generated_at": "2026-12-11T00:20:30.165Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 9
+      "daily_waivers_last_ran": 10
     },
     "scoring_settings": {
       "sack": 2,
@@ -1762,13 +1762,19 @@
           "team": "GB"
         },
         {
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND"
+        }
+      ],
+      "bench": [
+        {
           "player_id": "11557",
           "name": "Joe Milton",
           "position": "QB",
           "team": "PHI"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "11603",
           "name": "AJ Barner",
@@ -1854,12 +1860,6 @@
           "team": "MIN"
         },
         {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND"
-        },
-        {
           "player_id": "9754",
           "name": "Quentin Johnston",
           "position": "WR",
@@ -1930,10 +1930,10 @@
       "rank": 1,
       "starters": [
         {
-          "player_id": "3294",
-          "name": "Dak Prescott",
+          "player_id": "6804",
+          "name": "Jordan Love",
           "position": "QB",
-          "team": "DAL"
+          "team": "GB"
         },
         {
           "player_id": "9224",
@@ -1948,10 +1948,10 @@
           "team": "KC"
         },
         {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
+          "player_id": "5846",
+          "name": "DK Metcalf",
           "position": "WR",
-          "team": "DAL"
+          "team": "PIT"
         },
         {
           "player_id": "8167",
@@ -2034,10 +2034,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "position": "WR",
-          "team": "PIT"
+          "player_id": "3294",
+          "name": "Dak Prescott",
+          "position": "QB",
+          "team": "DAL"
         },
         {
           "player_id": "5892",
@@ -2046,10 +2046,10 @@
           "team": "HOU"
         },
         {
-          "player_id": "6804",
-          "name": "Jordan Love",
-          "position": "QB",
-          "team": "GB"
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "team": "DAL"
         },
         {
           "player_id": "6806",
@@ -3083,16 +3083,16 @@
           "team": "GB"
         },
         {
-          "player_id": "8131",
-          "name": "Isaiah Likely",
-          "position": "TE",
-          "team": "NYG"
-        },
-        {
           "player_id": "5844",
           "name": "T.J. Hockenson",
           "position": "TE",
           "team": "MIN"
+        },
+        {
+          "player_id": "8131",
+          "name": "Isaiah Likely",
+          "position": "TE",
+          "team": "NYG"
         },
         {
           "player_id": "11566",
