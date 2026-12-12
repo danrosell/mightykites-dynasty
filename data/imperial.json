@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:31:10.398Z",
+  "generated_at": "2026-12-12T08:49:52.251Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 10
+      "daily_waivers_last_ran": 11
     },
     "scoring_settings": {
       "sack": 1,
@@ -1018,16 +1018,16 @@
       "rank": 15,
       "starters": [
         {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "team": "CLE"
-        },
-        {
           "player_id": "9511",
           "name": "Keaton Mitchell",
           "position": "RB",
           "team": "LAC"
+        },
+        {
+          "player_id": "6039",
+          "name": "Ty Johnson",
+          "position": "RB",
+          "team": "BUF"
         },
         {
           "player_id": "9488",
@@ -1080,10 +1080,10 @@
           "team": "KC"
         },
         {
-          "player_id": "13322",
-          "name": "Sam Roush",
-          "position": "TE",
-          "team": "CHI"
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE"
         },
         {
           "player_id": "6797",
@@ -2788,10 +2788,10 @@
           "team": "TB"
         },
         {
-          "player_id": "4035",
-          "name": "Alvin Kamara",
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
           "position": "RB",
-          "team": "NO"
+          "team": "IND"
         },
         {
           "player_id": "8112",
@@ -2824,25 +2824,13 @@
           "team": "CLE"
         },
         {
-          "player_id": "4943",
-          "name": "Sam Darnold",
-          "position": "QB",
-          "team": "SEA"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "13269",
           "name": "Fernando Mendoza",
           "position": "QB",
           "team": "LV"
-        },
-        {
-          "player_id": "3321",
-          "name": "Tyreek Hill",
-          "position": "WR",
-          "team": "FA"
-        },
+        }
+      ],
+      "bench": [
         {
           "player_id": "4018",
           "name": "Joe Mixon",
@@ -2850,10 +2838,16 @@
           "team": "SEA"
         },
         {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
+          "player_id": "4035",
+          "name": "Alvin Kamara",
           "position": "RB",
-          "team": "IND"
+          "team": "NO"
+        },
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA"
         },
         {
           "player_id": "8132",
@@ -2876,6 +2870,12 @@
           "name": "Jayden Reed",
           "position": "WR",
           "team": "GB"
+        },
+        {
+          "player_id": "3321",
+          "name": "Tyreek Hill",
+          "position": "WR",
+          "team": "FA"
         },
         {
           "player_id": "5927",

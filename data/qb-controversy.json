@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:31:11.015Z",
+  "generated_at": "2026-12-12T08:49:52.701Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 10
+      "daily_waivers_last_ran": 11
     },
     "scoring_settings": {
       "sack": 1,
@@ -1126,10 +1126,10 @@
           "team": "MIA"
         },
         {
-          "player_id": "11630",
-          "name": "Roman Wilson",
-          "position": "WR",
-          "team": "PIT"
+          "player_id": "13305",
+          "name": "Mike Washington Jr.",
+          "position": "RB",
+          "team": "LV"
         },
         {
           "player_id": "4892",
@@ -1158,6 +1158,12 @@
           "team": "TB"
         },
         {
+          "player_id": "11630",
+          "name": "Roman Wilson",
+          "position": "WR",
+          "team": "PIT"
+        },
+        {
           "player_id": "11647",
           "name": "Kimani Vidal",
           "position": "RB",
@@ -1180,12 +1186,6 @@
           "name": "Nate Boerkircher",
           "position": "TE",
           "team": "JAX"
-        },
-        {
-          "player_id": "13305",
-          "name": "Mike Washington Jr.",
-          "position": "RB",
-          "team": "LV"
         },
         {
           "player_id": "13317",
@@ -2839,6 +2839,12 @@
           "team": "IND"
         },
         {
+          "player_id": "6853",
+          "name": "Van Jefferson",
+          "position": "WR",
+          "team": "WAS"
+        },
+        {
           "player_id": "8119",
           "name": "Jahan Dotson",
           "position": "WR",
@@ -4094,10 +4100,10 @@
           "team": "HOU"
         },
         {
-          "player_id": "11370",
-          "name": "Chris Brooks",
-          "position": "RB",
-          "team": "GB"
+          "player_id": "3321",
+          "name": "Tyreek Hill",
+          "position": "WR",
+          "team": "FA"
         }
       ],
       "bench": [
@@ -4106,6 +4112,12 @@
           "name": "Cedric Tillman",
           "position": "WR",
           "team": "NO"
+        },
+        {
+          "player_id": "11370",
+          "name": "Chris Brooks",
+          "position": "RB",
+          "team": "GB"
         },
         {
           "player_id": "11571",
@@ -4154,12 +4166,6 @@
           "name": "Elijah Arroyo",
           "position": "TE",
           "team": "SEA"
-        },
-        {
-          "player_id": "3321",
-          "name": "Tyreek Hill",
-          "position": "WR",
-          "team": "FA"
         },
         {
           "player_id": "6803",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:31:11.410Z",
+  "generated_at": "2026-12-12T08:49:53.089Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -58,7 +58,7 @@
       "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 10
+      "daily_waivers_last_ran": 11
     },
     "scoring_settings": {
       "sack": 1,
@@ -3658,10 +3658,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "11729",
+          "name": "Sione Vaki",
           "position": "RB",
-          "team": "MIA"
+          "team": "DET"
         },
         {
           "player_id": "12507",
@@ -3694,10 +3694,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "11624",
-          "name": "Xavier Worthy",
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
           "position": "WR",
-          "team": "KC"
+          "team": "TEN"
         },
         {
           "player_id": "11632",
@@ -3707,12 +3707,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "11559",
-          "name": "Michael Penix Jr.",
-          "position": "QB",
-          "team": "ATL"
-        },
         {
           "player_id": "11575",
           "name": "Ray Davis",
@@ -3726,10 +3720,10 @@
           "team": "MIA"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET"
+          "player_id": "11624",
+          "name": "Xavier Worthy",
+          "position": "WR",
+          "team": "KC"
         },
         {
           "player_id": "12467",
@@ -3738,15 +3732,15 @@
           "team": "SF"
         },
         {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA"
+        },
+        {
           "player_id": "12502",
           "name": "Gunnar Helm",
           "position": "TE",
-          "team": "TEN"
-        },
-        {
-          "player_id": "12520",
-          "name": "Xavier Restrepo",
-          "position": "WR",
           "team": "TEN"
         },
         {
@@ -3772,6 +3766,12 @@
           "name": "Malachi Fields",
           "position": "WR",
           "team": "NYG"
+        },
+        {
+          "player_id": "13287",
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "team": "ARI"
         },
         {
           "player_id": "13301",
@@ -3831,10 +3831,10 @@
       "taxi": [],
       "reserve": [
         {
-          "player_id": "13287",
-          "name": "Jeremiyah Love",
-          "position": "RB",
-          "team": "ARI"
+          "player_id": "11559",
+          "name": "Michael Penix Jr.",
+          "position": "QB",
+          "team": "ATL"
         },
         {
           "player_id": "8188",
