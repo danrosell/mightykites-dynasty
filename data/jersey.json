@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:17:50.638Z",
+  "generated_at": "2026-12-13T16:10:54.762Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -805,10 +805,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "9221",
-          "name": "Jahmyr Gibbs",
+          "player_id": "9224",
+          "name": "Chase Brown",
           "position": "RB",
-          "team": "DET"
+          "team": "CIN"
         },
         {
           "player_id": "8151",
@@ -835,22 +835,22 @@
           "team": "NYJ"
         },
         {
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND"
+        },
+        {
           "player_id": "11604",
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV"
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "position": "RB",
-          "team": "CIN"
-        },
-        {
-          "player_id": "12518",
-          "name": "Tyler Warren",
+          "player_id": "9480",
+          "name": "Brenton Strange",
           "position": "TE",
-          "team": "IND"
+          "team": "JAX"
         }
       ],
       "bench": [
@@ -951,16 +951,16 @@
           "team": "LV"
         },
         {
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "team": "DET"
+        },
+        {
           "player_id": "9229",
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND"
-        },
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX"
         },
         {
           "player_id": "9487",
@@ -2087,16 +2087,16 @@
           "team": "DEN"
         },
         {
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV"
+        },
+        {
           "player_id": "4866",
           "name": "Saquon Barkley",
           "position": "RB",
           "team": "PHI"
-        },
-        {
-          "player_id": "8228",
-          "name": "Jaylen Warren",
-          "position": "RB",
-          "team": "PIT"
         },
         {
           "player_id": "8144",
@@ -2129,10 +2129,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
+          "player_id": "8228",
+          "name": "Jaylen Warren",
           "position": "RB",
-          "team": "LV"
+          "team": "PIT"
         }
       ],
       "bench": [
@@ -2703,10 +2703,10 @@
       "rank": 2,
       "starters": [
         {
-          "player_id": "11560",
-          "name": "Caleb Williams",
+          "player_id": "4046",
+          "name": "Patrick Mahomes",
           "position": "QB",
-          "team": "CHI"
+          "team": "KC"
         },
         {
           "player_id": "4034",
@@ -2715,10 +2715,10 @@
           "team": "SF"
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
+          "player_id": "11576",
+          "name": "Braelon Allen",
           "position": "RB",
-          "team": "LAR"
+          "team": "NYJ"
         },
         {
           "player_id": "2216",
@@ -2745,10 +2745,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO"
+          "player_id": "8150",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR"
         },
         {
           "player_id": "12533",
@@ -2765,16 +2765,22 @@
           "team": "CIN"
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ"
+          "player_id": "11560",
+          "name": "Caleb Williams",
+          "position": "QB",
+          "team": "CHI"
         },
         {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
           "team": "DAL"
+        },
+        {
+          "player_id": "11834",
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO"
         },
         {
           "player_id": "13293",
@@ -2811,12 +2817,6 @@
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE"
-        },
-        {
-          "player_id": "4046",
-          "name": "Patrick Mahomes",
-          "position": "QB",
-          "team": "KC"
         },
         {
           "player_id": "4177",
@@ -3983,10 +3983,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "6039",
-          "name": "Ty Johnson",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
           "position": "RB",
-          "team": "BUF"
+          "team": "GB"
         },
         {
           "player_id": "11620",
@@ -3995,10 +3995,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
+          "player_id": "13276",
+          "name": "Omar Cooper Jr.",
           "position": "WR",
-          "team": "TEN"
+          "team": "NYJ"
         },
         {
           "player_id": "4983",
@@ -4051,10 +4051,10 @@
           "team": "NYJ"
         },
         {
-          "player_id": "13276",
-          "name": "Omar Cooper Jr.",
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
           "position": "WR",
-          "team": "NYJ"
+          "team": "TEN"
         },
         {
           "player_id": "13277",
@@ -4087,15 +4087,15 @@
           "team": "TEN"
         },
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "team": "GB"
-        },
-        {
           "player_id": "5906",
           "name": "Dawson Knox",
           "position": "TE",
+          "team": "BUF"
+        },
+        {
+          "player_id": "6039",
+          "name": "Ty Johnson",
+          "position": "RB",
           "team": "BUF"
         },
         {
