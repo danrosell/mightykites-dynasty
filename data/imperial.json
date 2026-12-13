@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:49:52.251Z",
+  "generated_at": "2026-12-13T01:17:49.851Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 11
+      "daily_waivers_last_ran": 12
     },
     "scoring_settings": {
       "sack": 1,
@@ -1080,10 +1080,10 @@
           "team": "KC"
         },
         {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "team": "CLE"
+          "player_id": "12493",
+          "name": "Oronde Gadsden",
+          "position": "TE",
+          "team": "LAC"
         },
         {
           "player_id": "6797",
@@ -1114,6 +1114,12 @@
       ],
       "reserve": [
         {
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE"
+        },
+        {
           "player_id": "13286",
           "name": "Jadarian Price",
           "position": "RB",
@@ -1124,12 +1130,6 @@
           "name": "Isiah Pacheco",
           "position": "RB",
           "team": "DET"
-        },
-        {
-          "player_id": "9486",
-          "name": "Dontayvion Wicks",
-          "position": "WR",
-          "team": "PHI"
         }
       ],
       "picks": [
@@ -1381,10 +1381,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "13414",
+          "name": "Kaelon Black",
           "position": "RB",
-          "team": "MIA"
+          "team": "SF"
         },
         {
           "player_id": "11620",
@@ -1431,10 +1431,10 @@
           "team": "HOU"
         },
         {
-          "player_id": "13414",
-          "name": "Kaelon Black",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
           "position": "RB",
-          "team": "SF"
+          "team": "MIA"
         },
         {
           "player_id": "2307",
@@ -1573,16 +1573,16 @@
           "team": "NO"
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS"
-        },
-        {
           "player_id": "10236",
           "name": "Dalton Kincaid",
           "position": "TE",
           "team": "BUF"
+        },
+        {
+          "player_id": "12474",
+          "name": "Woody Marks",
+          "position": "RB",
+          "team": "HOU"
         },
         {
           "player_id": "4866",
@@ -1605,28 +1605,28 @@
           "team": "DEN"
         },
         {
-          "player_id": "12474",
-          "name": "Woody Marks",
-          "position": "RB",
-          "team": "HOU"
-        },
-        {
           "player_id": "12502",
           "name": "Gunnar Helm",
           "position": "TE",
           "team": "TEN"
         },
         {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "team": "LAC"
+          "player_id": "13302",
+          "name": "Adam Randall",
+          "position": "RB",
+          "team": "BAL"
         },
         {
           "player_id": "13670",
           "name": "Harrison Wallace III",
           "position": "WR",
           "team": "ARI"
+        },
+        {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS"
         }
       ],
       "taxi": [
@@ -1644,12 +1644,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "13302",
-          "name": "Adam Randall",
-          "position": "RB",
-          "team": "BAL"
-        },
         {
           "player_id": "4137",
           "name": "James Conner",
@@ -1731,10 +1725,10 @@
           "team": "TB"
         },
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
+          "player_id": "9997",
+          "name": "Zay Flowers",
           "position": "WR",
-          "team": "DAL"
+          "team": "BAL"
         },
         {
           "player_id": "9480",
@@ -1769,6 +1763,12 @@
           "team": "ATL"
         },
         {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL"
+        },
+        {
           "player_id": "9501",
           "name": "DeMario Douglas",
           "position": "WR",
@@ -1779,12 +1779,6 @@
           "name": "Kayshon Boutte",
           "position": "WR",
           "team": "HOU"
-        },
-        {
-          "player_id": "9997",
-          "name": "Zay Flowers",
-          "position": "WR",
-          "team": "BAL"
         }
       ],
       "taxi": [
@@ -1940,18 +1934,18 @@
           "team": "LV"
         },
         {
-          "player_id": "12494",
-          "name": "Kyle McCord",
-          "position": "QB",
-          "team": "MIA"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "12535",
           "name": "Isaac TeSlaa",
           "position": "WR",
           "team": "DET"
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "12494",
+          "name": "Kyle McCord",
+          "position": "QB",
+          "team": "MIA"
         },
         {
           "player_id": "13338",
@@ -2267,10 +2261,10 @@
           "team": "NO"
         },
         {
-          "player_id": "7571",
-          "name": "Rashod Bateman",
+          "player_id": "9502",
+          "name": "Tank Dell",
           "position": "WR",
-          "team": "BAL"
+          "team": "HOU"
         },
         {
           "player_id": "9482",
@@ -2279,10 +2273,10 @@
           "team": "LV"
         },
         {
-          "player_id": "9502",
-          "name": "Tank Dell",
-          "position": "WR",
-          "team": "HOU"
+          "player_id": "6865",
+          "name": "Colby Parkinson",
+          "position": "TE",
+          "team": "LAR"
         },
         {
           "player_id": "13276",
@@ -2291,19 +2285,13 @@
           "team": "NYJ"
         },
         {
-          "player_id": "12471",
-          "name": "DJ Giddens",
-          "position": "RB",
-          "team": "IND"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "11643",
           "name": "Jaylen Wright",
           "position": "RB",
           "team": "MIA"
-        },
+        }
+      ],
+      "bench": [
         {
           "player_id": "11647",
           "name": "Kimani Vidal",
@@ -2311,10 +2299,16 @@
           "team": "LAC"
         },
         {
-          "player_id": "6865",
-          "name": "Colby Parkinson",
-          "position": "TE",
-          "team": "LAR"
+          "player_id": "12471",
+          "name": "DJ Giddens",
+          "position": "RB",
+          "team": "IND"
+        },
+        {
+          "player_id": "7571",
+          "name": "Rashod Bateman",
+          "position": "WR",
+          "team": "BAL"
         },
         {
           "player_id": "9226",
