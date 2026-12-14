@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:10:54.762Z",
+  "generated_at": "2026-12-14T06:31:06.541Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -58,7 +58,7 @@
       "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 12
+      "daily_waivers_last_ran": 13
     },
     "scoring_settings": {
       "sack": 1,
@@ -416,11 +416,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 129.2
     },
     "opponent": {
       "team": "Bijans World",
-      "points": 0,
+      "points": 98.6,
       "roster_id": 9
     }
   },
@@ -1508,10 +1508,10 @@
           "team": "TEN"
         },
         {
-          "player_id": "12509",
-          "name": "Tre' Harris",
+          "player_id": "13317",
+          "name": "Ted Hurst III",
           "position": "WR",
-          "team": "LAC"
+          "team": "TB"
         },
         {
           "player_id": "9500",
@@ -1564,6 +1564,12 @@
           "team": "CLE"
         },
         {
+          "player_id": "12509",
+          "name": "Tre' Harris",
+          "position": "WR",
+          "team": "LAC"
+        },
+        {
           "player_id": "12545",
           "name": "Tyler Shough",
           "position": "QB",
@@ -1580,12 +1586,6 @@
           "name": "Chris Bell",
           "position": "WR",
           "team": "MIA"
-        },
-        {
-          "player_id": "13317",
-          "name": "Ted Hurst III",
-          "position": "WR",
-          "team": "TB"
         },
         {
           "player_id": "13434",
@@ -2404,10 +2404,10 @@
           "team": "NYJ"
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
-          "team": "CIN"
+          "team": "JAX"
         },
         {
           "player_id": "6794",
@@ -2428,10 +2428,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "2505",
-          "name": "Darren Waller",
+          "player_id": "4033",
+          "name": "David Njoku",
           "position": "TE",
-          "team": "CAR"
+          "team": "LAC"
         },
         {
           "player_id": "10229",
@@ -2452,12 +2452,6 @@
           "name": "Isaiah Davis",
           "position": "RB",
           "team": "NYJ"
-        },
-        {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX"
         },
         {
           "player_id": "12510",
@@ -2526,16 +2520,22 @@
           "team": "JAX"
         },
         {
-          "player_id": "4033",
-          "name": "David Njoku",
+          "player_id": "2505",
+          "name": "Darren Waller",
           "position": "TE",
-          "team": "LAC"
+          "team": "CAR"
         },
         {
           "player_id": "4037",
           "name": "Chris Godwin Jr.",
           "position": "WR",
           "team": "TB"
+        },
+        {
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN"
         },
         {
           "player_id": "5012",
@@ -3724,6 +3724,12 @@
           "name": "Jordan James",
           "position": "RB",
           "team": "SF"
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE"
         },
         {
           "player_id": "12495",

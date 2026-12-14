@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:10:55.223Z",
+  "generated_at": "2026-12-14T06:31:06.930Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -154,10 +154,10 @@
         "team": "BUF"
       },
       {
-        "player_id": "6790",
-        "name": "D'Andre Swift",
+        "player_id": "7543",
+        "name": "Travis Etienne Jr.",
         "position": "RB",
-        "team": "CHI"
+        "team": "NO"
       },
       {
         "player_id": "11584",
@@ -282,10 +282,10 @@
         "team": "JAX"
       },
       {
-        "player_id": "7543",
-        "name": "Travis Etienne Jr.",
+        "player_id": "6790",
+        "name": "D'Andre Swift",
         "position": "RB",
-        "team": "NO"
+        "team": "CHI"
       },
       {
         "player_id": "7561",
@@ -403,11 +403,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 151.02
     },
     "opponent": {
       "team": "Ruhungry",
-      "points": 0,
+      "points": 131.56,
       "roster_id": 9
     }
   },
@@ -1039,10 +1039,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
           "position": "RB",
-          "team": "CHI"
+          "team": "NO"
         },
         {
           "player_id": "11584",
@@ -1167,10 +1167,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
           "position": "RB",
-          "team": "NO"
+          "team": "CHI"
         },
         {
           "player_id": "7561",
@@ -2229,10 +2229,10 @@
           "team": "GB"
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
-          "position": "RB",
-          "team": "KC"
+          "player_id": "13294",
+          "name": "Makai Lemon",
+          "position": "WR",
+          "team": "PHI"
         },
         {
           "player_id": "11563",
@@ -2273,22 +2273,16 @@
           "team": "ARI"
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA"
-        },
-        {
-          "player_id": "13294",
-          "name": "Makai Lemon",
-          "position": "WR",
-          "team": "PHI"
-        },
-        {
           "player_id": "13302",
           "name": "Adam Randall",
           "position": "RB",
           "team": "BAL"
+        },
+        {
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC"
         },
         {
           "player_id": "13349",
@@ -2359,6 +2353,12 @@
           "name": "Jayden Higgins",
           "position": "WR",
           "team": "HOU"
+        },
+        {
+          "player_id": "13286",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA"
         },
         {
           "player_id": "5854",
@@ -2810,10 +2810,10 @@
           "team": "BAL"
         },
         {
-          "player_id": "7553",
-          "name": "Kyle Pitts Sr.",
+          "player_id": "4993",
+          "name": "Mike Gesicki",
           "position": "TE",
-          "team": "ATL"
+          "team": "CIN"
         },
         {
           "player_id": "8155",
@@ -2878,12 +2878,6 @@
           "team": "TEN"
         },
         {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "team": "CIN"
-        },
-        {
           "player_id": "5001",
           "name": "Dalton Schultz",
           "position": "TE",
@@ -2900,6 +2894,12 @@
           "name": "Dawson Knox",
           "position": "TE",
           "team": "BUF"
+        },
+        {
+          "player_id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL"
         },
         {
           "player_id": "8205",

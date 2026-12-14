@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:10:54.412Z",
+  "generated_at": "2026-12-14T06:31:06.122Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 12
+      "daily_waivers_last_ran": 13
     },
     "scoring_settings": {
       "sack": 1,
@@ -161,10 +161,10 @@
         "team": "NE"
       },
       {
-        "player_id": "12512",
-        "name": "Quinshon Judkins",
+        "player_id": "13345",
+        "name": "Jonah Coleman",
         "position": "RB",
-        "team": "CLE"
+        "team": "DEN"
       },
       {
         "player_id": "12501",
@@ -191,10 +191,10 @@
         "team": "ATL"
       },
       {
-        "player_id": "13345",
-        "name": "Jonah Coleman",
-        "position": "RB",
-        "team": "DEN"
+        "player_id": "9480",
+        "name": "Brenton Strange",
+        "position": "TE",
+        "team": "JAX"
       },
       {
         "player_id": "11603",
@@ -247,6 +247,12 @@
         "team": "NYJ"
       },
       {
+        "player_id": "12512",
+        "name": "Quinshon Judkins",
+        "position": "RB",
+        "team": "CLE"
+      },
+      {
         "player_id": "13075",
         "name": "Myles Price",
         "position": "WR",
@@ -281,12 +287,6 @@
         "name": "Jaylen Waddle",
         "position": "WR",
         "team": "DEN"
-      },
-      {
-        "player_id": "9480",
-        "name": "Brenton Strange",
-        "position": "TE",
-        "team": "JAX"
       },
       {
         "player_id": "9504",
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 8.1
+      "points": 121.83
     },
     "opponent": {
       "team": "Ertz Boyz",
-      "points": 18.49,
+      "points": 205.33,
       "roster_id": 13
     }
   },
@@ -1658,10 +1658,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "4035",
-          "name": "Alvin Kamara",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
-          "team": "NO"
+          "team": "SEA"
         },
         {
           "player_id": "9756",
@@ -1676,10 +1676,10 @@
           "team": "NO"
         },
         {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
+          "player_id": "4039",
+          "name": "Cooper Kupp",
           "position": "WR",
-          "team": "JAX"
+          "team": "SEA"
         },
         {
           "player_id": "4993",
@@ -1708,10 +1708,10 @@
       ],
       "bench": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA"
+          "player_id": "11631",
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "13286",
@@ -1732,10 +1732,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "4039",
-          "name": "Cooper Kupp",
-          "position": "WR",
-          "team": "SEA"
+          "player_id": "4035",
+          "name": "Alvin Kamara",
+          "position": "RB",
+          "team": "NO"
         },
         {
           "player_id": "4381",
@@ -1939,10 +1939,10 @@
           "team": "TEN"
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
+          "player_id": "3198",
+          "name": "Derrick Henry",
           "position": "RB",
-          "team": "CHI"
+          "team": "BAL"
         },
         {
           "player_id": "7547",
@@ -1969,10 +1969,10 @@
           "team": "NE"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
           "position": "RB",
-          "team": "BAL"
+          "team": "JAX"
         },
         {
           "player_id": "1466",
@@ -1988,12 +1988,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX"
-        },
         {
           "player_id": "11557",
           "name": "Joe Milton",
@@ -2041,6 +2035,12 @@
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE"
+        },
+        {
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI"
         },
         {
           "player_id": "7527",
@@ -2457,10 +2457,10 @@
           "team": "NE"
         },
         {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
+          "player_id": "13345",
+          "name": "Jonah Coleman",
           "position": "RB",
-          "team": "CLE"
+          "team": "DEN"
         },
         {
           "player_id": "12501",
@@ -2487,10 +2487,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "13345",
-          "name": "Jonah Coleman",
-          "position": "RB",
-          "team": "DEN"
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX"
         },
         {
           "player_id": "11603",
@@ -2543,6 +2543,12 @@
           "team": "NYJ"
         },
         {
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE"
+        },
+        {
           "player_id": "13075",
           "name": "Myles Price",
           "position": "WR",
@@ -2577,12 +2583,6 @@
           "name": "Jaylen Waddle",
           "position": "WR",
           "team": "DEN"
-        },
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX"
         },
         {
           "player_id": "9504",

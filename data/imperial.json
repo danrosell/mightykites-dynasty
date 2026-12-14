@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:10:54.024Z",
+  "generated_at": "2026-12-14T06:31:05.626Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 12
+      "daily_waivers_last_ran": 13
     },
     "scoring_settings": {
       "sack": 1,
@@ -320,11 +320,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 69.02
     },
     "opponent": {
       "team": "Eyes On The Prize McBride",
-      "points": 3.4,
+      "points": 101.58,
       "roster_id": 18
     }
   },
@@ -1018,16 +1018,16 @@
       "rank": 15,
       "starters": [
         {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET"
+        },
+        {
           "player_id": "9511",
           "name": "Keaton Mitchell",
           "position": "RB",
           "team": "LAC"
-        },
-        {
-          "player_id": "6039",
-          "name": "Ty Johnson",
-          "position": "RB",
-          "team": "BUF"
         },
         {
           "player_id": "9488",
@@ -1042,10 +1042,10 @@
           "team": "GB"
         },
         {
-          "player_id": "2505",
-          "name": "Darren Waller",
+          "player_id": "9479",
+          "name": "Darnell Washington",
           "position": "TE",
-          "team": "CAR"
+          "team": "PIT"
         },
         {
           "player_id": "9756",
@@ -1086,16 +1086,16 @@
           "team": "LAC"
         },
         {
+          "player_id": "6039",
+          "name": "Ty Johnson",
+          "position": "RB",
+          "team": "BUF"
+        },
+        {
           "player_id": "6797",
           "name": "Justin Herbert",
           "position": "QB",
           "team": "LAC"
-        },
-        {
-          "player_id": "9479",
-          "name": "Darnell Washington",
-          "position": "TE",
-          "team": "PIT"
         }
       ],
       "taxi": [
@@ -1126,10 +1126,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "team": "DET"
+          "player_id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR"
         }
       ],
       "picks": [
@@ -1707,10 +1707,10 @@
       "rank": 7,
       "starters": [
         {
-          "player_id": "9221",
-          "name": "Jahmyr Gibbs",
+          "player_id": "9225",
+          "name": "Tank Bigsby",
           "position": "RB",
-          "team": "DET"
+          "team": "PHI"
         },
         {
           "player_id": "7594",
@@ -1719,10 +1719,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
+          "player_id": "13150",
+          "name": "Darius Cooper",
           "position": "WR",
-          "team": "TB"
+          "team": "PHI"
         },
         {
           "player_id": "9997",
@@ -1737,10 +1737,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "13150",
-          "name": "Darius Cooper",
-          "position": "WR",
-          "team": "PHI"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "11631",
@@ -1769,6 +1769,18 @@
           "team": "DAL"
         },
         {
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB"
+        },
+        {
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "team": "DET"
+        },
+        {
           "player_id": "9501",
           "name": "DeMario Douglas",
           "position": "WR",
@@ -1793,12 +1805,6 @@
           "name": "Shedeur Sanders",
           "position": "QB",
           "team": "CLE"
-        },
-        {
-          "player_id": "9225",
-          "name": "Tank Bigsby",
-          "position": "RB",
-          "team": "PHI"
         }
       ],
       "reserve": [
@@ -1910,10 +1916,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "10859",
@@ -1964,6 +1970,12 @@
           "name": "Mac Jones",
           "position": "QB",
           "team": "SF"
+        },
+        {
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX"
         }
       ],
       "taxi": [
@@ -2085,10 +2097,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
+          "player_id": "7021",
+          "name": "Rico Dowdle",
           "position": "RB",
-          "team": "CHI"
+          "team": "PIT"
         },
         {
           "player_id": "7564",
@@ -2141,16 +2153,16 @@
           "team": "TEN"
         },
         {
-          "player_id": "4066",
-          "name": "Evan Engram",
-          "position": "TE",
-          "team": "DEN"
-        },
-        {
           "player_id": "4892",
           "name": "Baker Mayfield",
           "position": "QB",
           "team": "TB"
+        },
+        {
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI"
         },
         {
           "player_id": "8135",
@@ -2179,12 +2191,6 @@
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE"
-        },
-        {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "position": "RB",
-          "team": "PIT"
         },
         {
           "player_id": "8154",
@@ -2648,18 +2654,18 @@
           "team": "SF"
         },
         {
-          "player_id": "11577",
-          "name": "Will Shipley",
-          "position": "RB",
-          "team": "PHI"
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND"
         }
       ],
       "bench": [
         {
-          "player_id": "11439",
-          "name": "Jaleel McLaughlin",
+          "player_id": "11577",
+          "name": "Will Shipley",
           "position": "RB",
-          "team": "LAC"
+          "team": "PHI"
         },
         {
           "player_id": "13288",
@@ -2962,10 +2968,10 @@
           "team": "SF"
         },
         {
-          "player_id": "11655",
-          "name": "Tyrone Tracy Jr.",
+          "player_id": "6918",
+          "name": "Salvon Ahmed",
           "position": "RB",
-          "team": "NYG"
+          "team": "CHI"
         },
         {
           "player_id": "13298",
@@ -3010,6 +3016,12 @@
           "name": "Ray Davis",
           "position": "RB",
           "team": "BUF"
+        },
+        {
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "13296",
@@ -3128,10 +3140,10 @@
       "rank": 9,
       "starters": [
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
+          "player_id": "8150",
+          "name": "Kyren Williams",
           "position": "RB",
-          "team": "KC"
+          "team": "LAR"
         },
         {
           "player_id": "12507",
@@ -3196,16 +3208,16 @@
           "team": "BUF"
         },
         {
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC"
+        },
+        {
           "player_id": "4972",
           "name": "Mason Rudolph",
           "position": "QB",
           "team": "PIT"
-        },
-        {
-          "player_id": "8150",
-          "name": "Kyren Williams",
-          "position": "RB",
-          "team": "LAR"
         }
       ],
       "taxi": [
