@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:31:06.930Z",
+  "generated_at": "2026-12-15T03:47:50.400Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 13
+      "daily_waivers_last_ran": 14
     },
     "scoring_settings": {
       "sack": 2,
@@ -816,10 +816,10 @@
           "team": "DET"
         },
         {
-          "player_id": "7594",
-          "name": "Chuba Hubbard",
-          "position": "RB",
-          "team": "CAR"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "8183",
@@ -969,6 +969,13 @@
           "original_roster_id": 2,
           "original_team": "The Rusty Trombones",
           "is_own": true
+        },
+        {
+          "season": "2028",
+          "round": 1,
+          "original_roster_id": 6,
+          "original_team": "The Big Tuna",
+          "is_own": false
         },
         {
           "season": "2028",
@@ -2058,6 +2065,12 @@
           "team": "JAX"
         },
         {
+          "player_id": "7594",
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "team": "CAR"
+        },
+        {
           "player_id": "7600",
           "name": "Pat Freiermuth",
           "position": "TE",
@@ -2127,13 +2140,6 @@
         {
           "season": "2026",
           "round": 3,
-          "original_roster_id": 6,
-          "original_team": "The Big Tuna",
-          "is_own": true
-        },
-        {
-          "season": "2028",
-          "round": 1,
           "original_roster_id": 6,
           "original_team": "The Big Tuna",
           "is_own": true

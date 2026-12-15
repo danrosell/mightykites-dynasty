@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:31:05.626Z",
+  "generated_at": "2026-12-15T03:47:49.419Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 13
+      "daily_waivers_last_ran": 14
     },
     "scoring_settings": {
       "sack": 1,
@@ -320,11 +320,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 69.02
+      "points": 78.02
     },
     "opponent": {
       "team": "Eyes On The Prize McBride",
-      "points": 101.58,
+      "points": 125.38,
       "roster_id": 18
     }
   },

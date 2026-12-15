@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:31:06.122Z",
+  "generated_at": "2026-12-15T03:47:49.785Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 13
+      "daily_waivers_last_ran": 14
     },
     "scoring_settings": {
       "sack": 1,
@@ -1969,10 +1969,10 @@
           "team": "NE"
         },
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
+          "player_id": "13423",
+          "name": "Eli Heidenreich",
           "position": "RB",
-          "team": "JAX"
+          "team": "PIT"
         },
         {
           "player_id": "1466",
@@ -1988,6 +1988,12 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX"
+        },
         {
           "player_id": "11557",
           "name": "Joe Milton",
@@ -2011,12 +2017,6 @@
           "name": "Chris Bell",
           "position": "WR",
           "team": "MIA"
-        },
-        {
-          "player_id": "13423",
-          "name": "Eli Heidenreich",
-          "position": "RB",
-          "team": "PIT"
         },
         {
           "player_id": "13533",

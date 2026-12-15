@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:31:06.541Z",
+  "generated_at": "2026-12-15T03:47:50.109Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 14,
@@ -58,7 +58,7 @@
       "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 13
+      "daily_waivers_last_ran": 14
     },
     "scoring_settings": {
       "sack": 1,
@@ -416,7 +416,7 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 129.2
+      "points": 145.5
     },
     "opponent": {
       "team": "Bijans World",
