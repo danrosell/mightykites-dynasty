@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T03:47:50.109Z",
+  "generated_at": "2026-12-16T00:30:47.065Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 14,
+  "nfl_week": 15,
   "nfl_season": "2026",
   "league": {
     "id": "1312464433087250432",
@@ -11,7 +11,7 @@
     "status": "in_season",
     "settings": {
       "best_ball": 0,
-      "last_report": 13,
+      "last_report": 14,
       "waiver_budget": 200,
       "disable_adds": 0,
       "divisions": 0,
@@ -28,7 +28,7 @@
       "playoff_type": 1,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 13,
+      "last_scored_leg": 14,
       "daily_waivers_days": 5461,
       "playoff_week_start": 15,
       "waiver_clear_days": 1,
@@ -58,7 +58,7 @@
       "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 14
+      "daily_waivers_last_ran": 15
     },
     "scoring_settings": {
       "sack": 1,
@@ -142,10 +142,10 @@
     "owner_id": "866511772801196032",
     "team_name": "TheMightyKites",
     "is_me": true,
-    "record": "8-5",
-    "wins": 8,
+    "record": "9-5",
+    "wins": 9,
     "losses": 5,
-    "points_for": 1636.4,
+    "points_for": 1789.4,
     "rank": 4,
     "starters": [
       {
@@ -185,10 +185,10 @@
         "team": "CAR"
       },
       {
-        "player_id": "8210",
-        "name": "Chig Okonkwo",
+        "player_id": "8111",
+        "name": "Cade Otton",
         "position": "TE",
-        "team": "WAS"
+        "team": "TB"
       },
       {
         "player_id": "5947",
@@ -197,10 +197,10 @@
         "team": "JAX"
       },
       {
-        "player_id": "1479",
-        "name": "Keenan Allen",
-        "position": "WR",
-        "team": "SF"
+        "player_id": "12474",
+        "name": "Woody Marks",
+        "position": "RB",
+        "team": "HOU"
       }
     ],
     "bench": [
@@ -209,12 +209,6 @@
         "name": "J.J. McCarthy",
         "position": "QB",
         "team": "NYG"
-      },
-      {
-        "player_id": "12474",
-        "name": "Woody Marks",
-        "position": "RB",
-        "team": "HOU"
       },
       {
         "player_id": "12487",
@@ -265,6 +259,12 @@
         "team": "TB"
       },
       {
+        "player_id": "1479",
+        "name": "Keenan Allen",
+        "position": "WR",
+        "team": "SF"
+      },
+      {
         "player_id": "3214",
         "name": "Hunter Henry",
         "position": "TE",
@@ -313,10 +313,10 @@
         "team": "PIT"
       },
       {
-        "player_id": "8111",
-        "name": "Cade Otton",
+        "player_id": "8210",
+        "name": "Chig Okonkwo",
         "position": "TE",
-        "team": "TB"
+        "team": "WAS"
       },
       {
         "player_id": "9482",
@@ -416,12 +416,12 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 145.5
+      "points": 0
     },
     "opponent": {
-      "team": "Bijans World",
-      "points": 98.6,
-      "roster_id": 9
+      "team": "Roll Tide ",
+      "points": 0,
+      "roster_id": 12
     }
   },
   "my_picks": [
@@ -502,10 +502,10 @@
       "owner_id": "646587866931236864",
       "team_name": "PRIMETIME",
       "is_me": false,
-      "record": "11-2",
+      "record": "11-3",
       "wins": 11,
-      "losses": 2,
-      "points_for": 1967.8,
+      "losses": 3,
+      "points_for": 2095.8,
       "rank": 1,
       "starters": [
         {
@@ -792,10 +792,10 @@
       "owner_id": "405783718150565888",
       "team_name": "Tenacious D",
       "is_me": false,
-      "record": "9-4",
-      "wins": 9,
+      "record": "10-4",
+      "wins": 10,
       "losses": 4,
-      "points_for": 1973.2,
+      "points_for": 2107.5,
       "rank": 3,
       "starters": [
         {
@@ -1117,10 +1117,10 @@
       "owner_id": "651198204880187392",
       "team_name": "The Rusty Trombones",
       "is_me": false,
-      "record": "2-11",
+      "record": "2-12",
       "wins": 2,
-      "losses": 11,
-      "points_for": 1170.15,
+      "losses": 12,
+      "points_for": 1281.4,
       "rank": 12,
       "starters": [
         {
@@ -1136,10 +1136,16 @@
           "team": "DEN"
         },
         {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
+        },
+        {
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "11635",
@@ -1152,12 +1158,6 @@
           "name": "Emeka Egbuka",
           "position": "WR",
           "team": "TB"
-        },
-        {
-          "player_id": "13274",
-          "name": "Germie Bernard",
-          "position": "WR",
-          "team": "PIT"
         },
         {
           "player_id": "9484",
@@ -1238,6 +1238,18 @@
           "name": "Cam Ward",
           "position": "QB",
           "team": "TEN"
+        },
+        {
+          "player_id": "12534",
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "team": "CHI"
+        },
+        {
+          "player_id": "13274",
+          "name": "Germie Bernard",
+          "position": "WR",
+          "team": "PIT"
         },
         {
           "player_id": "13288",
@@ -1477,11 +1489,11 @@
       "owner_id": "469353230271246336",
       "team_name": "pvanexter",
       "is_me": false,
-      "record": "4-9",
+      "record": "4-10",
       "wins": 4,
-      "losses": 9,
-      "points_for": 1306.05,
-      "rank": 10,
+      "losses": 10,
+      "points_for": 1403.15,
+      "rank": 11,
       "starters": [
         {
           "player_id": "2306",
@@ -1798,10 +1810,10 @@
       "owner_id": "866511772801196032",
       "team_name": "TheMightyKites",
       "is_me": true,
-      "record": "8-5",
-      "wins": 8,
+      "record": "9-5",
+      "wins": 9,
       "losses": 5,
-      "points_for": 1636.4,
+      "points_for": 1789.4,
       "rank": 4,
       "starters": [
         {
@@ -1841,10 +1853,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
+          "player_id": "8111",
+          "name": "Cade Otton",
           "position": "TE",
-          "team": "WAS"
+          "team": "TB"
         },
         {
           "player_id": "5947",
@@ -1853,10 +1865,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF"
+          "player_id": "12474",
+          "name": "Woody Marks",
+          "position": "RB",
+          "team": "HOU"
         }
       ],
       "bench": [
@@ -1865,12 +1877,6 @@
           "name": "J.J. McCarthy",
           "position": "QB",
           "team": "NYG"
-        },
-        {
-          "player_id": "12474",
-          "name": "Woody Marks",
-          "position": "RB",
-          "team": "HOU"
         },
         {
           "player_id": "12487",
@@ -1921,6 +1927,12 @@
           "team": "TB"
         },
         {
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF"
+        },
+        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
@@ -1969,10 +1981,10 @@
           "team": "PIT"
         },
         {
-          "player_id": "8111",
-          "name": "Cade Otton",
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
           "position": "TE",
-          "team": "TB"
+          "team": "WAS"
         },
         {
           "player_id": "9482",
@@ -2074,10 +2086,10 @@
       "owner_id": "655144672024444928",
       "team_name": "Beast Mode",
       "is_me": false,
-      "record": "6-7",
-      "wins": 6,
+      "record": "7-7",
+      "wins": 7,
       "losses": 7,
-      "points_for": 1581.95,
+      "points_for": 1709.4,
       "rank": 7,
       "starters": [
         {
@@ -2385,11 +2397,11 @@
       "owner_id": "655180332705849344",
       "team_name": "LSU BOYZZZ",
       "is_me": false,
-      "record": "7-6",
-      "wins": 7,
+      "record": "8-6",
+      "wins": 8,
       "losses": 6,
-      "points_for": 1525.5,
-      "rank": 6,
+      "points_for": 1657.75,
+      "rank": 5,
       "starters": [
         {
           "player_id": "8183",
@@ -2398,16 +2410,16 @@
           "team": "SF"
         },
         {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "6794",
@@ -2428,11 +2440,25 @@
           "team": "ATL"
         },
         {
-          "player_id": "4033",
-          "name": "David Njoku",
-          "position": "TE",
-          "team": "LAC"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
+        {
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
+        },
+        {
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
+        }
+      ],
+      "bench": [
         {
           "player_id": "10229",
           "name": "Rashee Rice",
@@ -2440,18 +2466,16 @@
           "team": "KC"
         },
         {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "team": "BUF"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "11571",
           "name": "Isaiah Davis",
           "position": "RB",
           "team": "NYJ"
+        },
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX"
         },
         {
           "player_id": "12510",
@@ -2526,6 +2550,12 @@
           "team": "CAR"
         },
         {
+          "player_id": "4033",
+          "name": "David Njoku",
+          "position": "TE",
+          "team": "LAC"
+        },
+        {
           "player_id": "4037",
           "name": "Chris Godwin Jr.",
           "position": "WR",
@@ -2562,10 +2592,22 @@
           "team": "CHI"
         },
         {
+          "player_id": "8134",
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "team": "BUF"
+        },
+        {
           "player_id": "8136",
           "name": "Rachaad White",
           "position": "RB",
           "team": "WAS"
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ"
         }
       ],
       "taxi": [],
@@ -2696,10 +2738,10 @@
       "owner_id": "920729976993824768",
       "team_name": "Prestige Worldwide ***",
       "is_me": false,
-      "record": "10-3",
-      "wins": 10,
+      "record": "11-3",
+      "wins": 11,
       "losses": 3,
-      "points_for": 1770.15,
+      "points_for": 1887.99,
       "rank": 2,
       "starters": [
         {
@@ -3014,10 +3056,10 @@
       "owner_id": "444967805956124672",
       "team_name": "Bijans World",
       "is_me": false,
-      "record": "5-8",
+      "record": "5-9",
       "wins": 5,
-      "losses": 8,
-      "points_for": 1505.25,
+      "losses": 9,
+      "points_for": 1603.85,
       "rank": 8,
       "starters": [
         {
@@ -3326,10 +3368,10 @@
       "owner_id": "653300850810236928",
       "team_name": "kherri04",
       "is_me": false,
-      "record": "5-8",
+      "record": "5-9",
       "wins": 5,
-      "losses": 8,
-      "points_for": 1364.45,
+      "losses": 9,
+      "points_for": 1458.8,
       "rank": 9,
       "starters": [
         {
@@ -3645,11 +3687,11 @@
       "owner_id": "76814635617370112",
       "team_name": "James Jones #1 WR",
       "is_me": false,
-      "record": "8-5",
+      "record": "8-6",
       "wins": 8,
-      "losses": 5,
-      "points_for": 1448.15,
-      "rank": 5,
+      "losses": 6,
+      "points_for": 1554.2,
+      "rank": 6,
       "starters": [
         {
           "player_id": "11566",
@@ -3970,11 +4012,11 @@
       "owner_id": "921190198774525952",
       "team_name": "Roll Tide ",
       "is_me": false,
-      "record": "3-10",
-      "wins": 3,
+      "record": "4-10",
+      "wins": 4,
       "losses": 10,
-      "points_for": 1332.4,
-      "rank": 11,
+      "points_for": 1479.8,
+      "rank": 10,
       "starters": [
         {
           "player_id": "3163",

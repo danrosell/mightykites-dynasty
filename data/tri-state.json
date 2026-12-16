@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T03:47:50.400Z",
+  "generated_at": "2026-12-16T00:30:47.443Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 14,
+  "nfl_week": 15,
   "nfl_season": "2026",
   "league": {
     "id": "1312173783108300800",
@@ -11,7 +11,7 @@
     "status": "in_season",
     "settings": {
       "best_ball": 0,
-      "last_report": 13,
+      "last_report": 14,
       "waiver_budget": 200,
       "disable_adds": 0,
       "divisions": 2,
@@ -29,7 +29,7 @@
       "playoff_type": 1,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 13,
+      "last_scored_leg": 14,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -61,7 +61,7 @@
       "leg": 14,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 14
+      "daily_waivers_last_ran": 15
     },
     "scoring_settings": {
       "sack": 2,
@@ -141,11 +141,11 @@
     "owner_id": "866511772801196032",
     "team_name": "TheMightyKites",
     "is_me": true,
-    "record": "6-7",
-    "wins": 6,
+    "record": "7-7",
+    "wins": 7,
     "losses": 7,
-    "points_for": 1770.96,
-    "rank": 6,
+    "points_for": 1921.98,
+    "rank": 5,
     "starters": [
       {
         "player_id": "4984",
@@ -154,10 +154,10 @@
         "team": "BUF"
       },
       {
-        "player_id": "7543",
-        "name": "Travis Etienne Jr.",
+        "player_id": "6790",
+        "name": "D'Andre Swift",
         "position": "RB",
-        "team": "NO"
+        "team": "CHI"
       },
       {
         "player_id": "11584",
@@ -190,10 +190,10 @@
         "team": "LV"
       },
       {
-        "player_id": "8210",
-        "name": "Chig Okonkwo",
-        "position": "TE",
-        "team": "WAS"
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
+        "position": "RB",
+        "team": "MIA"
       },
       {
         "player_id": "11562",
@@ -232,12 +232,6 @@
         "name": "Oronde Gadsden",
         "position": "TE",
         "team": "LAC"
-      },
-      {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
-        "position": "RB",
-        "team": "MIA"
       },
       {
         "player_id": "12535",
@@ -282,16 +276,22 @@
         "team": "JAX"
       },
       {
-        "player_id": "6790",
-        "name": "D'Andre Swift",
+        "player_id": "7543",
+        "name": "Travis Etienne Jr.",
         "position": "RB",
-        "team": "CHI"
+        "team": "NO"
       },
       {
         "player_id": "7561",
         "name": "Elijah Mitchell",
         "position": "RB",
         "team": "FA"
+      },
+      {
+        "player_id": "8210",
+        "name": "Chig Okonkwo",
+        "position": "TE",
+        "team": "WAS"
       },
       {
         "player_id": "9501",
@@ -403,12 +403,12 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 151.02
+      "points": 0
     },
     "opponent": {
-      "team": "Ruhungry",
-      "points": 131.56,
-      "roster_id": 9
+      "team": "jayjay1823",
+      "points": 0,
+      "roster_id": 8
     }
   },
   "my_picks": [
@@ -482,10 +482,10 @@
       "owner_id": "85219789974683648",
       "team_name": "Average Joe's Gym 2qb",
       "is_me": false,
-      "record": "5-8",
+      "record": "5-9",
       "wins": 5,
-      "losses": 8,
-      "points_for": 1534.1,
+      "losses": 9,
+      "points_for": 1631.46,
       "rank": 9,
       "starters": [
         {
@@ -767,10 +767,10 @@
       "owner_id": "651198204880187392",
       "team_name": "The Rusty Trombones",
       "is_me": false,
-      "record": "5-8",
-      "wins": 5,
+      "record": "6-8",
+      "wins": 6,
       "losses": 8,
-      "points_for": 1768.76,
+      "points_for": 1927.82,
       "rank": 7,
       "starters": [
         {
@@ -816,10 +816,10 @@
           "team": "DET"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS"
         },
         {
           "player_id": "8183",
@@ -852,12 +852,6 @@
           "name": "Caleb Douglas",
           "position": "WR",
           "team": "MIA"
-        },
-        {
-          "player_id": "2449",
-          "name": "Stefon Diggs",
-          "position": "WR",
-          "team": "WAS"
         },
         {
           "player_id": "3198",
@@ -1033,11 +1027,11 @@
       "owner_id": "866511772801196032",
       "team_name": "TheMightyKites",
       "is_me": true,
-      "record": "6-7",
-      "wins": 6,
+      "record": "7-7",
+      "wins": 7,
       "losses": 7,
-      "points_for": 1770.96,
-      "rank": 6,
+      "points_for": 1921.98,
+      "rank": 5,
       "starters": [
         {
           "player_id": "4984",
@@ -1046,10 +1040,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
           "position": "RB",
-          "team": "NO"
+          "team": "CHI"
         },
         {
           "player_id": "11584",
@@ -1082,10 +1076,10 @@
           "team": "LV"
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS"
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA"
         },
         {
           "player_id": "11562",
@@ -1124,12 +1118,6 @@
           "name": "Oronde Gadsden",
           "position": "TE",
           "team": "LAC"
-        },
-        {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA"
         },
         {
           "player_id": "12535",
@@ -1174,16 +1162,22 @@
           "team": "JAX"
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
           "position": "RB",
-          "team": "CHI"
+          "team": "NO"
         },
         {
           "player_id": "7561",
           "name": "Elijah Mitchell",
           "position": "RB",
           "team": "FA"
+        },
+        {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS"
         },
         {
           "player_id": "9501",
@@ -1297,10 +1291,10 @@
       "owner_id": "562785236463558656",
       "team_name": "kylec55",
       "is_me": false,
-      "record": "2-11",
+      "record": "2-12",
       "wins": 2,
-      "losses": 11,
-      "points_for": 1317.74,
+      "losses": 12,
+      "points_for": 1392.74,
       "rank": 10,
       "starters": [
         {
@@ -1714,11 +1708,11 @@
       "owner_id": "405783718150565888",
       "team_name": "Tenacious D",
       "is_me": false,
-      "record": "9-4",
-      "wins": 9,
+      "record": "10-4",
+      "wins": 10,
       "losses": 4,
-      "points_for": 1885.58,
-      "rank": 2,
+      "points_for": 2013.32,
+      "rank": 3,
       "starters": [
         {
           "player_id": "1166",
@@ -1763,10 +1757,10 @@
           "team": "SF"
         },
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "team": "GB"
+          "player_id": "1466",
+          "name": "Travis Kelce",
+          "position": "TE",
+          "team": "KC"
         },
         {
           "player_id": "9229",
@@ -1831,12 +1825,6 @@
           "team": "NYJ"
         },
         {
-          "player_id": "1466",
-          "name": "Travis Kelce",
-          "position": "TE",
-          "team": "KC"
-        },
-        {
           "player_id": "2133",
           "name": "Davante Adams",
           "position": "WR",
@@ -1853,6 +1841,12 @@
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN"
+        },
+        {
+          "player_id": "5850",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB"
         },
         {
           "player_id": "5859",
@@ -1930,10 +1924,10 @@
       "owner_id": "646587866931236864",
       "team_name": "The Big Tuna",
       "is_me": false,
-      "record": "9-4",
-      "wins": 9,
+      "record": "10-4",
+      "wins": 10,
       "losses": 4,
-      "points_for": 1923.22,
+      "points_for": 2080.48,
       "rank": 1,
       "starters": [
         {
@@ -2186,10 +2180,10 @@
       "owner_id": "997278783776296960",
       "team_name": "White Trash with Cash",
       "is_me": false,
-      "record": "8-5",
+      "record": "8-6",
       "wins": 8,
-      "losses": 5,
-      "points_for": 1775.94,
+      "losses": 6,
+      "points_for": 1937.56,
       "rank": 4,
       "starters": [
         {
@@ -2486,11 +2480,11 @@
       "owner_id": "920449095888674816",
       "team_name": "jayjay1823",
       "is_me": false,
-      "record": "9-4",
-      "wins": 9,
+      "record": "10-4",
+      "wins": 10,
       "losses": 4,
-      "points_for": 1878.68,
-      "rank": 3,
+      "points_for": 2043.12,
+      "rank": 2,
       "starters": [
         {
           "player_id": "6770",
@@ -2773,10 +2767,10 @@
       "owner_id": "920517589149769728",
       "team_name": "Ruhungry",
       "is_me": false,
-      "record": "5-8",
+      "record": "5-9",
       "wins": 5,
-      "losses": 8,
-      "points_for": 1563.74,
+      "losses": 9,
+      "points_for": 1695.3,
       "rank": 8,
       "starters": [
         {
@@ -3046,17 +3040,17 @@
       "owner_id": "443834601794695168",
       "team_name": "nrandazzo624",
       "is_me": false,
-      "record": "7-6",
+      "record": "7-7",
       "wins": 7,
-      "losses": 6,
-      "points_for": 1729.06,
-      "rank": 5,
+      "losses": 7,
+      "points_for": 1874.82,
+      "rank": 6,
       "starters": [
         {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
+          "player_id": "11566",
+          "name": "Jayden Daniels",
           "position": "QB",
-          "team": "JAX"
+          "team": "WAS"
         },
         {
           "player_id": "8138",
@@ -3065,10 +3059,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "7611",
-          "name": "Rhamondre Stevenson",
+          "player_id": "12489",
+          "name": "RJ Harvey",
           "position": "RB",
-          "team": "NE"
+          "team": "DEN"
         },
         {
           "player_id": "11632",
@@ -3089,22 +3083,22 @@
           "team": "GB"
         },
         {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
-          "position": "TE",
-          "team": "MIN"
-        },
-        {
           "player_id": "8131",
           "name": "Isaiah Likely",
           "position": "TE",
           "team": "NYG"
         },
         {
-          "player_id": "11566",
-          "name": "Jayden Daniels",
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN"
+        },
+        {
+          "player_id": "4892",
+          "name": "Baker Mayfield",
           "position": "QB",
-          "team": "WAS"
+          "team": "TB"
         }
       ],
       "bench": [
@@ -3151,12 +3145,6 @@
           "team": "CAR"
         },
         {
-          "player_id": "12489",
-          "name": "RJ Harvey",
-          "position": "RB",
-          "team": "DEN"
-        },
-        {
           "player_id": "12514",
           "name": "Emeka Egbuka",
           "position": "WR",
@@ -3175,12 +3163,6 @@
           "team": "PHI"
         },
         {
-          "player_id": "4892",
-          "name": "Baker Mayfield",
-          "position": "QB",
-          "team": "TB"
-        },
-        {
           "player_id": "5872",
           "name": "Deebo Samuel Sr.",
           "position": "WR",
@@ -3191,6 +3173,18 @@
           "name": "Michael Pittman Jr.",
           "position": "WR",
           "team": "PIT"
+        },
+        {
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX"
+        },
+        {
+          "player_id": "7611",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "team": "NE"
         },
         {
           "player_id": "8154",
