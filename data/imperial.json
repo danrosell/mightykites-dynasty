@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:30:46.231Z",
+  "generated_at": "2026-12-16T12:31:39.960Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -8,7 +8,7 @@
     "id": "1393340029132079104",
     "name": "Imperial Gridiron Association",
     "season": "2026",
-    "status": "in_season",
+    "status": "post_season",
     "settings": {
       "best_ball": 0,
       "last_report": 14,
@@ -58,7 +58,7 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 0,
-      "leg": 14,
+      "leg": 15,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 15
@@ -243,12 +243,6 @@
         "name": "Christian Kirk",
         "position": "WR",
         "team": "SF"
-      },
-      {
-        "player_id": "8122",
-        "name": "Zonovan Knight",
-        "position": "RB",
-        "team": "ARI"
       }
     ],
     "picks": [
@@ -323,9 +317,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "Chosen Sentinels ",
+      "team": "The X Factors",
       "points": 0,
-      "roster_id": 2
+      "roster_id": 13
     }
   },
   "my_picks": [
@@ -512,12 +506,6 @@
           "name": "Christian Kirk",
           "position": "WR",
           "team": "SF"
-        },
-        {
-          "player_id": "8122",
-          "name": "Zonovan Knight",
-          "position": "RB",
-          "team": "ARI"
         }
       ],
       "picks": [
@@ -3504,10 +3492,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "3271",
-          "name": "Tyler Higbee",
+          "player_id": "8130",
+          "name": "Trey McBride",
           "position": "TE",
-          "team": "LAR"
+          "team": "ARI"
         },
         {
           "player_id": "12534",
@@ -3516,10 +3504,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "4177",
-          "name": "Mack Hollins",
-          "position": "WR",
-          "team": "NE"
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR"
         },
         {
           "player_id": "6770",
@@ -3530,28 +3518,28 @@
       ],
       "bench": [
         {
+          "player_id": "3271",
+          "name": "Tyler Higbee",
+          "position": "TE",
+          "team": "LAR"
+        },
+        {
           "player_id": "3634",
           "name": "Kalif Raymond",
           "position": "WR",
           "team": "CHI"
         },
         {
+          "player_id": "4177",
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE"
+        },
+        {
           "player_id": "6819",
           "name": "Michael Pittman Jr.",
           "position": "WR",
           "team": "PIT"
-        },
-        {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR"
-        },
-        {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "position": "TE",
-          "team": "ARI"
         },
         {
           "player_id": "9228",

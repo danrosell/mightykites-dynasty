@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:30:47.443Z",
+  "generated_at": "2026-12-16T12:31:41.132Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -8,7 +8,7 @@
     "id": "1312173783108300800",
     "name": "Tri State Dynasty",
     "season": "2026",
-    "status": "in_season",
+    "status": "post_season",
     "settings": {
       "best_ball": 0,
       "last_report": 14,
@@ -58,7 +58,7 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 14,
+      "leg": 15,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
       "daily_waivers_last_ran": 15
@@ -190,10 +190,10 @@
         "team": "LV"
       },
       {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
+        "player_id": "7543",
+        "name": "Travis Etienne Jr.",
         "position": "RB",
-        "team": "MIA"
+        "team": "NO"
       },
       {
         "player_id": "11562",
@@ -232,6 +232,12 @@
         "name": "Oronde Gadsden",
         "position": "TE",
         "team": "LAC"
+      },
+      {
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
+        "position": "RB",
+        "team": "MIA"
       },
       {
         "player_id": "12535",
@@ -274,12 +280,6 @@
         "name": "Jakobi Meyers",
         "position": "WR",
         "team": "JAX"
-      },
-      {
-        "player_id": "7543",
-        "name": "Travis Etienne Jr.",
-        "position": "RB",
-        "team": "NO"
       },
       {
         "player_id": "7561",
@@ -406,9 +406,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "jayjay1823",
+      "team": "Tenacious D",
       "points": 0,
-      "roster_id": 8
+      "roster_id": 5
     }
   },
   "my_picks": [
@@ -1076,10 +1076,10 @@
           "team": "LV"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
           "position": "RB",
-          "team": "MIA"
+          "team": "NO"
         },
         {
           "player_id": "11562",
@@ -1118,6 +1118,12 @@
           "name": "Oronde Gadsden",
           "position": "TE",
           "team": "LAC"
+        },
+        {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA"
         },
         {
           "player_id": "12535",
@@ -1160,12 +1166,6 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX"
-        },
-        {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO"
         },
         {
           "player_id": "7561",
@@ -2041,12 +2041,6 @@
           "team": "DAL"
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU"
-        },
-        {
           "player_id": "6786",
           "name": "CeeDee Lamb",
           "position": "WR",
@@ -2121,6 +2115,12 @@
           "name": "TreVeyon Henderson",
           "position": "RB",
           "team": "NE"
+        },
+        {
+          "player_id": "5892",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU"
         }
       ],
       "picks": [
@@ -2193,10 +2193,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "12507",
-          "name": "Omarion Hampton",
+          "player_id": "7588",
+          "name": "Javonte Williams",
           "position": "RB",
-          "team": "LAC"
+          "team": "DAL"
         },
         {
           "player_id": "12527",
@@ -2211,10 +2211,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "12492",
-          "name": "Pat Bryant",
+          "player_id": "8137",
+          "name": "George Pickens",
           "position": "WR",
-          "team": "DEN"
+          "team": "DAL"
         },
         {
           "player_id": "11620",
@@ -2223,16 +2223,16 @@
           "team": "CHI"
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
+          "player_id": "9480",
+          "name": "Brenton Strange",
           "position": "TE",
-          "team": "GB"
+          "team": "JAX"
         },
         {
-          "player_id": "13294",
-          "name": "Makai Lemon",
+          "player_id": "12492",
+          "name": "Pat Bryant",
           "position": "WR",
-          "team": "PHI"
+          "team": "DEN"
         },
         {
           "player_id": "11563",
@@ -2255,6 +2255,12 @@
           "team": "GB"
         },
         {
+          "player_id": "12507",
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "team": "LAC"
+        },
+        {
           "player_id": "12511",
           "name": "Will Howard",
           "position": "QB",
@@ -2271,6 +2277,12 @@
           "name": "Carson Beck",
           "position": "QB",
           "team": "ARI"
+        },
+        {
+          "player_id": "13294",
+          "name": "Makai Lemon",
+          "position": "WR",
+          "team": "PHI"
         },
         {
           "player_id": "13302",
@@ -2303,22 +2315,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "team": "DAL"
-        },
-        {
-          "player_id": "8137",
-          "name": "George Pickens",
-          "position": "WR",
-          "team": "DAL"
-        },
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
+          "player_id": "9484",
+          "name": "Tucker Kraft",
           "position": "TE",
-          "team": "JAX"
+          "team": "GB"
         },
         {
           "player_id": "9487",

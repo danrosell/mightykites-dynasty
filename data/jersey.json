@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:30:47.065Z",
+  "generated_at": "2026-12-16T12:31:40.869Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -8,7 +8,7 @@
     "id": "1312464433087250432",
     "name": "Jersey Dynasty",
     "season": "2026",
-    "status": "in_season",
+    "status": "post_season",
     "settings": {
       "best_ball": 0,
       "last_report": 14,
@@ -55,7 +55,7 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 14,
+      "leg": 15,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 15
@@ -419,9 +419,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "Roll Tide ",
+      "team": "LSU BOYZZZ",
       "points": 0,
-      "roster_id": 12
+      "roster_id": 7
     }
   },
   "my_picks": [
@@ -3700,10 +3700,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
           "position": "RB",
-          "team": "DET"
+          "team": "ARI"
         },
         {
           "player_id": "12507",
@@ -3712,10 +3712,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
+          "player_id": "11632",
+          "name": "Malik Nabers",
           "position": "WR",
-          "team": "NYJ"
+          "team": "NYG"
         },
         {
           "player_id": "6801",
@@ -3736,16 +3736,16 @@
           "team": "CLE"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX"
+          "player_id": "7600",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT"
         },
         {
-          "player_id": "11632",
-          "name": "Malik Nabers",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
           "position": "WR",
-          "team": "NYG"
+          "team": "NYJ"
         }
       ],
       "bench": [
@@ -3760,6 +3760,12 @@
           "name": "Xavier Worthy",
           "position": "WR",
           "team": "KC"
+        },
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET"
         },
         {
           "player_id": "12467",
@@ -3834,6 +3840,12 @@
           "team": "NYJ"
         },
         {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX"
+        },
+        {
           "player_id": "5849",
           "name": "Kyler Murray",
           "position": "QB",
@@ -3846,20 +3858,8 @@
           "team": "NO"
         },
         {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT"
-        },
-        {
           "player_id": "8122",
           "name": "Zonovan Knight",
-          "position": "RB",
-          "team": "ARI"
-        },
-        {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
           "position": "RB",
           "team": "ARI"
         },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:30:46.594Z",
+  "generated_at": "2026-12-16T12:31:40.415Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -8,7 +8,7 @@
     "id": "1312927511985807360",
     "name": "QB Controversy",
     "season": "2026",
-    "status": "in_season",
+    "status": "post_season",
     "settings": {
       "best_ball": 0,
       "last_report": 14,
@@ -57,7 +57,7 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 1,
-      "leg": 14,
+      "leg": 15,
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
@@ -415,9 +415,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "Hot Sauce 🌶️",
+      "team": "Ertz Boyz",
       "points": 0,
-      "roster_id": 12
+      "roster_id": 13
     }
   },
   "my_picks": [
@@ -838,10 +838,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
           "position": "RB",
-          "team": "TB"
+          "team": "DET"
         },
         {
           "player_id": "7564",
@@ -868,16 +868,16 @@
           "team": "SF"
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "11579",
-          "name": "Audric Estime",
-          "position": "RB",
-          "team": "NO"
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "3163",
@@ -887,6 +887,18 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO"
+        },
+        {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB"
+        },
         {
           "player_id": "11593",
           "name": "Brevyn Spann-Ford",
@@ -960,16 +972,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "9221",
-          "name": "Jahmyr Gibbs",
-          "position": "RB",
-          "team": "DET"
-        },
-        {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX"
+          "player_id": "9484",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB"
         }
       ],
       "taxi": [
@@ -2998,10 +3004,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "13293",
-          "name": "Ja'Kobi Lane",
-          "position": "WR",
-          "team": "BAL"
+          "player_id": "12529",
+          "name": "TreVeyon Henderson",
+          "position": "RB",
+          "team": "NE"
         },
         {
           "player_id": "11576",
@@ -3010,16 +3016,16 @@
           "team": "NYJ"
         },
         {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
+          "player_id": "11564",
+          "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
         }
       ],
       "bench": [
         {
-          "player_id": "11564",
-          "name": "Drake Maye",
+          "player_id": "11292",
+          "name": "Tommy DeVito",
           "position": "QB",
           "team": "NE"
         },
@@ -3048,12 +3054,6 @@
           "team": "LAC"
         },
         {
-          "player_id": "12529",
-          "name": "TreVeyon Henderson",
-          "position": "RB",
-          "team": "NE"
-        },
-        {
           "player_id": "12530",
           "name": "Travis Hunter",
           "position": "DB",
@@ -3070,6 +3070,12 @@
           "name": "Dohnte Meyers",
           "position": "WR",
           "team": "CIN"
+        },
+        {
+          "player_id": "13293",
+          "name": "Ja'Kobi Lane",
+          "position": "WR",
+          "team": "BAL"
         },
         {
           "player_id": "13297",
@@ -3254,10 +3260,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "11575",
-          "name": "Ray Davis",
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
           "position": "RB",
-          "team": "BUF"
+          "team": "DET"
         },
         {
           "player_id": "3634",
@@ -3290,19 +3296,25 @@
           "team": "DEN"
         },
         {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL"
+        },
+        {
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "team": "NYJ"
+        }
+      ],
+      "bench": [
+        {
           "player_id": "10226",
           "name": "Andrei Iosivas",
           "position": "WR",
           "team": "CIN"
         },
-        {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "team": "LV"
-        }
-      ],
-      "bench": [
         {
           "player_id": "10231",
           "name": "Elijah Higgins",
@@ -3314,6 +3326,12 @@
           "name": "Jaleel McLaughlin",
           "position": "RB",
           "team": "LAC"
+        },
+        {
+          "player_id": "11575",
+          "name": "Ray Davis",
+          "position": "RB",
+          "team": "BUF"
         },
         {
           "player_id": "11592",
@@ -3328,10 +3346,10 @@
           "team": "LAR"
         },
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
+          "player_id": "12483",
+          "name": "Jack Bech",
           "position": "WR",
-          "team": "DAL"
+          "team": "LV"
         },
         {
           "player_id": "12536",
@@ -3373,18 +3391,6 @@
           "player_id": "7891",
           "name": "Brock Wright",
           "position": "TE",
-          "team": "DET"
-        },
-        {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
-          "position": "WR",
-          "team": "NYJ"
-        },
-        {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
           "team": "DET"
         }
       ],
@@ -4168,12 +4174,6 @@
           "team": "CLE"
         },
         {
-          "player_id": "12521",
-          "name": "Elijah Arroyo",
-          "position": "TE",
-          "team": "SEA"
-        },
-        {
           "player_id": "3321",
           "name": "Tyreek Hill",
           "position": "WR",
@@ -4226,10 +4226,10 @@
       ],
       "reserve": [
         {
-          "player_id": "13964",
-          "name": "Myles Montgomery",
-          "position": "RB",
-          "team": "NE"
+          "player_id": "12521",
+          "name": "Elijah Arroyo",
+          "position": "TE",
+          "team": "SEA"
         },
         {
           "player_id": "6904",
