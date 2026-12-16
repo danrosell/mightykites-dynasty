@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:31:39.960Z",
+  "generated_at": "2026-12-16T21:49:32.369Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -61,7 +61,7 @@
       "leg": 15,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 15
+      "daily_waivers_last_ran": 16
     },
     "scoring_settings": {
       "sack": 1,
@@ -193,16 +193,16 @@
         "team": "SEA"
       },
       {
-        "player_id": "12491",
-        "name": "Corey Kiner",
-        "position": "RB",
-        "team": "NE"
-      },
-      {
         "player_id": "13285",
         "name": "Malachi Fields",
         "position": "WR",
         "team": "NYG"
+      },
+      {
+        "player_id": "13297",
+        "name": "Reggie Virgil",
+        "position": "WR",
+        "team": "ARI"
       },
       {
         "player_id": "13305",
@@ -456,16 +456,16 @@
           "team": "SEA"
         },
         {
-          "player_id": "12491",
-          "name": "Corey Kiner",
-          "position": "RB",
-          "team": "NE"
-        },
-        {
           "player_id": "13285",
           "name": "Malachi Fields",
           "position": "WR",
           "team": "NYG"
+        },
+        {
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "team": "ARI"
         },
         {
           "player_id": "13305",
@@ -642,6 +642,12 @@
           "team": "CLE"
         },
         {
+          "player_id": "12509",
+          "name": "Tre' Harris",
+          "position": "WR",
+          "team": "LAC"
+        },
+        {
           "player_id": "12530",
           "name": "Travis Hunter",
           "position": "DB",
@@ -652,12 +658,6 @@
           "name": "Jack Endries",
           "position": "TE",
           "team": "CIN"
-        },
-        {
-          "player_id": "6427",
-          "name": "Ashton Dulin",
-          "position": "WR",
-          "team": "IND"
         },
         {
           "player_id": "8137",
@@ -1006,16 +1006,16 @@
       "rank": 15,
       "starters": [
         {
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE"
+        },
+        {
           "player_id": "8205",
           "name": "Isiah Pacheco",
           "position": "RB",
           "team": "DET"
-        },
-        {
-          "player_id": "9511",
-          "name": "Keaton Mitchell",
-          "position": "RB",
-          "team": "LAC"
         },
         {
           "player_id": "9488",
@@ -1074,10 +1074,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "6039",
-          "name": "Ty Johnson",
-          "position": "RB",
-          "team": "BUF"
+          "player_id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR"
         },
         {
           "player_id": "6797",
@@ -1102,22 +1102,10 @@
       ],
       "reserve": [
         {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "team": "CLE"
-        },
-        {
           "player_id": "13286",
           "name": "Jadarian Price",
           "position": "RB",
           "team": "SEA"
-        },
-        {
-          "player_id": "2505",
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR"
         }
       ],
       "picks": [
@@ -1731,10 +1719,10 @@
           "team": "DAL"
         },
         {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX"
+          "player_id": "5022",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "team": "PHI"
         },
         {
           "player_id": "11565",
@@ -1745,10 +1733,10 @@
       ],
       "bench": [
         {
-          "player_id": "11559",
-          "name": "Michael Penix Jr.",
-          "position": "QB",
-          "team": "ATL"
+          "player_id": "11631",
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "13150",
@@ -1791,16 +1779,16 @@
       ],
       "reserve": [
         {
+          "player_id": "11559",
+          "name": "Michael Penix Jr.",
+          "position": "QB",
+          "team": "ATL"
+        },
+        {
           "player_id": "12508",
           "name": "Jaxson Dart",
           "position": "QB",
           "team": "NYG"
-        },
-        {
-          "player_id": "5022",
-          "name": "Dallas Goedert",
-          "position": "TE",
-          "team": "PHI"
         },
         {
           "player_id": "5859",
@@ -1898,10 +1886,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "10859",
@@ -1952,12 +1940,6 @@
           "name": "Mac Jones",
           "position": "QB",
           "team": "SF"
-        },
-        {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX"
         }
       ],
       "taxi": [
@@ -2488,6 +2470,12 @@
           "name": "Brandon Aiyuk",
           "position": "WR",
           "team": "WAS"
+        },
+        {
+          "player_id": "7828",
+          "name": "Noah Gray",
+          "position": "TE",
+          "team": "KC"
         }
       ],
       "taxi": [
@@ -2764,8 +2752,8 @@
       "rank": 1,
       "starters": [
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
+          "player_id": "12787",
+          "name": "Josh Williams",
           "position": "RB",
           "team": "TB"
         },
@@ -2813,6 +2801,12 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB"
+        },
         {
           "player_id": "13269",
           "name": "Fernando Mendoza",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:31:40.869Z",
+  "generated_at": "2026-12-16T21:49:33.360Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -58,7 +58,7 @@
       "leg": 15,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 15
+      "daily_waivers_last_ran": 16
     },
     "scoring_settings": {
       "sack": 1,
@@ -2170,7 +2170,7 @@
           "player_id": "12457",
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": "FA"
+          "team": "NO"
         },
         {
           "player_id": "12504",
@@ -2410,22 +2410,22 @@
           "team": "SF"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ"
         },
         {
-          "player_id": "6794",
-          "name": "Justin Jefferson",
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
           "position": "WR",
-          "team": "MIN"
+          "team": "SF"
         },
         {
           "player_id": "7564",
@@ -2440,22 +2440,22 @@
           "team": "ATL"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "2505",
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "8134",
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "team": "BUF"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "6794",
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "team": "MIN"
         }
       ],
       "bench": [
@@ -2470,12 +2470,6 @@
           "name": "Isaiah Davis",
           "position": "RB",
           "team": "NYJ"
-        },
-        {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX"
         },
         {
           "player_id": "12510",
@@ -2500,6 +2494,12 @@
           "name": "Jordan Watkins",
           "position": "WR",
           "team": "SF"
+        },
+        {
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
         },
         {
           "player_id": "13075",
@@ -2538,18 +2538,6 @@
           "team": "NE"
         },
         {
-          "player_id": "2359",
-          "name": "Ameer Abdullah",
-          "position": "RB",
-          "team": "JAX"
-        },
-        {
-          "player_id": "2505",
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR"
-        },
-        {
           "player_id": "4033",
           "name": "David Njoku",
           "position": "TE",
@@ -2574,12 +2562,6 @@
           "team": "BAL"
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "team": "SF"
-        },
-        {
           "player_id": "8121",
           "name": "Romeo Doubs",
           "position": "WR",
@@ -2592,22 +2574,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "team": "BUF"
-        },
-        {
           "player_id": "8136",
           "name": "Rachaad White",
           "position": "RB",
           "team": "WAS"
-        },
-        {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ"
         }
       ],
       "taxi": [],
@@ -3443,12 +3413,6 @@
           "team": "NO"
         },
         {
-          "player_id": "11593",
-          "name": "Brevyn Spann-Ford",
-          "position": "TE",
-          "team": "DAL"
-        },
-        {
           "player_id": "11631",
           "name": "Brian Thomas Jr.",
           "position": "WR",
@@ -3507,6 +3471,12 @@
           "name": "Javonte Williams",
           "position": "RB",
           "team": "DAL"
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR"
         },
         {
           "player_id": "8161",

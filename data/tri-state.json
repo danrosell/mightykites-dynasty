@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:31:41.132Z",
+  "generated_at": "2026-12-16T21:49:33.709Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -61,7 +61,7 @@
       "leg": 15,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 15
+      "daily_waivers_last_ran": 16
     },
     "scoring_settings": {
       "sack": 2,
@@ -160,10 +160,10 @@
         "team": "CHI"
       },
       {
-        "player_id": "11584",
-        "name": "Bucky Irving",
+        "player_id": "7543",
+        "name": "Travis Etienne Jr.",
         "position": "RB",
-        "team": "TB"
+        "team": "NO"
       },
       {
         "player_id": "8146",
@@ -190,10 +190,10 @@
         "team": "LV"
       },
       {
-        "player_id": "7543",
-        "name": "Travis Etienne Jr.",
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
         "position": "RB",
-        "team": "NO"
+        "team": "MIA"
       },
       {
         "player_id": "11562",
@@ -216,6 +216,12 @@
         "team": "NE"
       },
       {
+        "player_id": "11584",
+        "name": "Bucky Irving",
+        "position": "RB",
+        "team": "TB"
+      },
+      {
         "player_id": "11630",
         "name": "Roman Wilson",
         "position": "WR",
@@ -234,12 +240,6 @@
         "team": "LAC"
       },
       {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
-        "position": "RB",
-        "team": "MIA"
-      },
-      {
         "player_id": "12535",
         "name": "Isaac TeSlaa",
         "position": "WR",
@@ -250,6 +250,12 @@
         "name": "Tyler Shough",
         "position": "QB",
         "team": "NO"
+      },
+      {
+        "player_id": "12787",
+        "name": "Josh Williams",
+        "position": "RB",
+        "team": "TB"
       },
       {
         "player_id": "13322",
@@ -280,12 +286,6 @@
         "name": "Jakobi Meyers",
         "position": "WR",
         "team": "JAX"
-      },
-      {
-        "player_id": "7561",
-        "name": "Elijah Mitchell",
-        "position": "RB",
-        "team": "FA"
       },
       {
         "player_id": "8210",
@@ -495,10 +495,10 @@
           "team": "TEN"
         },
         {
-          "player_id": "12474",
-          "name": "Woody Marks",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
           "position": "RB",
-          "team": "HOU"
+          "team": "NYG"
         },
         {
           "player_id": "8228",
@@ -525,10 +525,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
+          "player_id": "8130",
+          "name": "Trey McBride",
           "position": "TE",
-          "team": "BAL"
+          "team": "ARI"
         },
         {
           "player_id": "12718",
@@ -563,10 +563,10 @@
           "team": "GB"
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "12474",
+          "name": "Woody Marks",
           "position": "RB",
-          "team": "NYG"
+          "team": "HOU"
         },
         {
           "player_id": "12634",
@@ -593,6 +593,12 @@
           "team": "SF"
         },
         {
+          "player_id": "5012",
+          "name": "Mark Andrews",
+          "position": "TE",
+          "team": "BAL"
+        },
+        {
           "player_id": "6783",
           "name": "Jerry Jeudy",
           "position": "WR",
@@ -603,12 +609,6 @@
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT"
-        },
-        {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "position": "TE",
-          "team": "ARI"
         },
         {
           "player_id": "8136",
@@ -1046,10 +1046,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
           "position": "RB",
-          "team": "TB"
+          "team": "NO"
         },
         {
           "player_id": "8146",
@@ -1076,10 +1076,10 @@
           "team": "LV"
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
           "position": "RB",
-          "team": "NO"
+          "team": "MIA"
         },
         {
           "player_id": "11562",
@@ -1102,6 +1102,12 @@
           "team": "NE"
         },
         {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB"
+        },
+        {
           "player_id": "11630",
           "name": "Roman Wilson",
           "position": "WR",
@@ -1120,12 +1126,6 @@
           "team": "LAC"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA"
-        },
-        {
           "player_id": "12535",
           "name": "Isaac TeSlaa",
           "position": "WR",
@@ -1136,6 +1136,12 @@
           "name": "Tyler Shough",
           "position": "QB",
           "team": "NO"
+        },
+        {
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
         },
         {
           "player_id": "13322",
@@ -1166,12 +1172,6 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX"
-        },
-        {
-          "player_id": "7561",
-          "name": "Elijah Mitchell",
-          "position": "RB",
-          "team": "FA"
         },
         {
           "player_id": "8210",
