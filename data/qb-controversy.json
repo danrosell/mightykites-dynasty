@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:41:12.813Z",
+  "generated_at": "2026-12-17T21:18:46.370Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 16
+      "daily_waivers_last_ran": 17
     },
     "scoring_settings": {
       "sack": 1,
@@ -643,7 +643,7 @@
           "player_id": "8116",
           "name": "Pierre Strong Jr.",
           "position": "RB",
-          "team": "FA"
+          "team": "PIT"
         },
         {
           "player_id": "9494",
