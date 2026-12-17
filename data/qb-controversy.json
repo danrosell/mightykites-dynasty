@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:49:32.923Z",
+  "generated_at": "2026-12-17T02:31:48.291Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -868,10 +868,10 @@
           "team": "SF"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
         },
         {
           "player_id": "9487",
@@ -916,12 +916,6 @@
           "name": "Kedon Slovis",
           "position": "QB",
           "team": "ARI"
-        },
-        {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB"
         },
         {
           "player_id": "3257",
