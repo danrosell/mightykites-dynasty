@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:03:23.216Z",
+  "generated_at": "2026-12-17T16:41:13.628Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -61,7 +61,7 @@
       "leg": 15,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 16
+      "daily_waivers_last_ran": 17
     },
     "scoring_settings": {
       "sack": 2,
@@ -1316,10 +1316,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "12509",
-          "name": "Tre' Harris",
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
           "position": "WR",
-          "team": "LAC"
+          "team": "ARI"
         },
         {
           "player_id": "8134",
@@ -1372,6 +1372,18 @@
           "team": "MIN"
         },
         {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "team": "TEN"
+        },
+        {
+          "player_id": "12509",
+          "name": "Tre' Harris",
+          "position": "WR",
+          "team": "LAC"
+        },
+        {
           "player_id": "12540",
           "name": "Chimere Dike",
           "position": "WR",
@@ -1402,12 +1414,6 @@
           "team": "TB"
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI"
-        },
-        {
           "player_id": "3321",
           "name": "Tyreek Hill",
           "position": "WR",
@@ -1424,12 +1430,6 @@
           "name": "Tommy Tremble",
           "position": "TE",
           "team": "CAR"
-        },
-        {
-          "player_id": "8119",
-          "name": "Jahan Dotson",
-          "position": "WR",
-          "team": "ATL"
         },
         {
           "player_id": "8132",
@@ -1451,12 +1451,6 @@
         }
       ],
       "taxi": [
-        {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "team": "TEN"
-        },
         {
           "player_id": "13276",
           "name": "Omar Cooper Jr.",

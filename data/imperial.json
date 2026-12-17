@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:03:21.563Z",
+  "generated_at": "2026-12-17T16:41:12.272Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -622,10 +622,10 @@
           "team": "NO"
         },
         {
-          "player_id": "13274",
-          "name": "Germie Bernard",
+          "player_id": "8137",
+          "name": "George Pickens",
           "position": "WR",
-          "team": "PIT"
+          "team": "DAL"
         },
         {
           "player_id": "7523",
@@ -654,16 +654,16 @@
           "team": "JAX"
         },
         {
+          "player_id": "13274",
+          "name": "Germie Bernard",
+          "position": "WR",
+          "team": "PIT"
+        },
+        {
           "player_id": "13282",
           "name": "Jack Endries",
           "position": "TE",
           "team": "CIN"
-        },
-        {
-          "player_id": "8137",
-          "name": "George Pickens",
-          "position": "WR",
-          "team": "DAL"
         }
       ],
       "taxi": [
@@ -3498,10 +3498,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR"
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB"
         },
         {
           "player_id": "6770",
@@ -3518,12 +3518,6 @@
           "team": "LAR"
         },
         {
-          "player_id": "3634",
-          "name": "Kalif Raymond",
-          "position": "WR",
-          "team": "CHI"
-        },
-        {
           "player_id": "4177",
           "name": "Mack Hollins",
           "position": "WR",
@@ -3534,6 +3528,12 @@
           "name": "Michael Pittman Jr.",
           "position": "WR",
           "team": "PIT"
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR"
         },
         {
           "player_id": "9228",
@@ -3554,12 +3554,6 @@
           "name": "Roman Hemby",
           "position": "RB",
           "team": "LV"
-        },
-        {
-          "player_id": "9506",
-          "name": "Sean Tucker",
-          "position": "RB",
-          "team": "TB"
         }
       ],
       "reserve": [],

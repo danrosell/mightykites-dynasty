@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:03:22.806Z",
+  "generated_at": "2026-12-17T16:41:13.187Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -2428,10 +2428,10 @@
           "team": "SF"
         },
         {
-          "player_id": "7564",
-          "name": "Ja'Marr Chase",
+          "player_id": "8134",
+          "name": "Khalil Shakir",
           "position": "WR",
-          "team": "CIN"
+          "team": "BUF"
         },
         {
           "player_id": "8112",
@@ -2446,10 +2446,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
+          "player_id": "7564",
+          "name": "Ja'Marr Chase",
           "position": "WR",
-          "team": "BUF"
+          "team": "CIN"
         },
         {
           "player_id": "6794",
