@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:31:48.996Z",
+  "generated_at": "2026-12-17T10:03:23.216Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -2187,10 +2187,10 @@
       "rank": 4,
       "starters": [
         {
-          "player_id": "4943",
-          "name": "Sam Darnold",
+          "player_id": "11563",
+          "name": "Bo Nix",
           "position": "QB",
-          "team": "SEA"
+          "team": "DEN"
         },
         {
           "player_id": "7588",
@@ -2235,10 +2235,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "11563",
-          "name": "Bo Nix",
+          "player_id": "6797",
+          "name": "Justin Herbert",
           "position": "QB",
-          "team": "DEN"
+          "team": "LAC"
         }
       ],
       "bench": [
@@ -2303,16 +2303,16 @@
           "team": "PHI"
         },
         {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA"
+        },
+        {
           "player_id": "5870",
           "name": "Daniel Jones",
           "position": "QB",
           "team": "ATL"
-        },
-        {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC"
         },
         {
           "player_id": "9484",
