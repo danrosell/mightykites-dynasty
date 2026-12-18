@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:32:09.963Z",
+  "generated_at": "2026-12-18T08:27:42.228Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -420,7 +420,7 @@
     },
     "opponent": {
       "team": "LSU BOYZZZ",
-      "points": 10.35,
+      "points": 46.15,
       "roster_id": 7
     }
   },

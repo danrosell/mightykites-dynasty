@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:32:09.505Z",
+  "generated_at": "2026-12-18T08:27:41.841Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -416,7 +416,7 @@
     },
     "opponent": {
       "team": "Ertz Boyz",
-      "points": 12.1,
+      "points": 27.7,
       "roster_id": 13
     }
   },
