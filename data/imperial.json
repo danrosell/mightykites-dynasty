@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:27:41.322Z",
+  "generated_at": "2026-12-18T15:50:31.798Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -1695,16 +1695,16 @@
           "team": "CAR"
         },
         {
-          "player_id": "9501",
-          "name": "DeMario Douglas",
-          "position": "WR",
-          "team": "NE"
-        },
-        {
           "player_id": "9997",
           "name": "Zay Flowers",
           "position": "WR",
           "team": "BAL"
+        },
+        {
+          "player_id": "9501",
+          "name": "DeMario Douglas",
+          "position": "WR",
+          "team": "NE"
         },
         {
           "player_id": "9480",
