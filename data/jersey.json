@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:50:32.524Z",
+  "generated_at": "2026-12-18T20:36:37.929Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -58,7 +58,7 @@
       "leg": 15,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 17
+      "daily_waivers_last_ran": 18
     },
     "scoring_settings": {
       "sack": 1,
@@ -3345,10 +3345,10 @@
       "rank": 9,
       "starters": [
         {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
+          "player_id": "3257",
+          "name": "Jacoby Brissett",
           "position": "QB",
-          "team": "JAX"
+          "team": "BAL"
         },
         {
           "player_id": "7611",
@@ -3381,10 +3381,10 @@
           "team": "NO"
         },
         {
-          "player_id": "7553",
-          "name": "Kyle Pitts Sr.",
+          "player_id": "7694",
+          "name": "Tommy Tremble",
           "position": "TE",
-          "team": "ATL"
+          "team": "CAR"
         },
         {
           "player_id": "12492",
@@ -3455,28 +3455,28 @@
           "team": "ARI"
         },
         {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
-          "position": "QB",
-          "team": "BAL"
-        },
-        {
           "player_id": "5859",
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE"
         },
         {
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX"
+        },
+        {
+          "player_id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL"
+        },
+        {
           "player_id": "7588",
           "name": "Javonte Williams",
           "position": "RB",
           "team": "DAL"
-        },
-        {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR"
         },
         {
           "player_id": "8161",
