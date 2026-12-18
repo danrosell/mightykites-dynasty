@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:18:46.370Z",
+  "generated_at": "2026-12-18T01:32:09.505Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -416,7 +416,7 @@
     },
     "opponent": {
       "team": "Ertz Boyz",
-      "points": 0,
+      "points": 12.1,
       "roster_id": 13
     }
   },
@@ -1939,10 +1939,10 @@
           "team": "TEN"
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
           "position": "RB",
-          "team": "BAL"
+          "team": "CHI"
         },
         {
           "player_id": "7547",
@@ -1963,22 +1963,22 @@
           "team": "JAX"
         },
         {
-          "player_id": "3214",
-          "name": "Hunter Henry",
-          "position": "TE",
-          "team": "NE"
-        },
-        {
-          "player_id": "13423",
-          "name": "Eli Heidenreich",
-          "position": "RB",
-          "team": "PIT"
-        },
-        {
           "player_id": "1466",
           "name": "Travis Kelce",
           "position": "TE",
           "team": "KC"
+        },
+        {
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL"
+        },
+        {
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL"
         },
         {
           "player_id": "1373",
@@ -2019,6 +2019,12 @@
           "team": "MIA"
         },
         {
+          "player_id": "13423",
+          "name": "Eli Heidenreich",
+          "position": "RB",
+          "team": "PIT"
+        },
+        {
           "player_id": "13533",
           "name": "Barion Brown",
           "position": "WR",
@@ -2031,16 +2037,16 @@
           "team": "ARI"
         },
         {
+          "player_id": "3214",
+          "name": "Hunter Henry",
+          "position": "TE",
+          "team": "NE"
+        },
+        {
           "player_id": "4017",
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE"
-        },
-        {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
-          "position": "RB",
-          "team": "CHI"
         },
         {
           "player_id": "7527",
@@ -2053,12 +2059,6 @@
           "name": "Rashod Bateman",
           "position": "WR",
           "team": "BAL"
-        },
-        {
-          "player_id": "7588",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "team": "DAL"
         },
         {
           "player_id": "8132",

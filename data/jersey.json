@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:18:46.824Z",
+  "generated_at": "2026-12-18T01:32:09.963Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -420,7 +420,7 @@
     },
     "opponent": {
       "team": "LSU BOYZZZ",
-      "points": 0,
+      "points": 10.35,
       "roster_id": 7
     }
   },
@@ -805,10 +805,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
           "position": "RB",
-          "team": "CIN"
+          "team": "DET"
         },
         {
           "player_id": "8151",
@@ -823,22 +823,16 @@
           "team": "SEA"
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "LV"
+          "team": "JAX"
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
+          "player_id": "8137",
+          "name": "George Pickens",
           "position": "WR",
-          "team": "NYJ"
-        },
-        {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "position": "TE",
-          "team": "IND"
+          "team": "DAL"
         },
         {
           "player_id": "11604",
@@ -847,10 +841,16 @@
           "team": "LV"
         },
         {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX"
+          "player_id": "9224",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN"
+        },
+        {
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ"
         }
       ],
       "bench": [
@@ -879,6 +879,12 @@
           "team": "MIA"
         },
         {
+          "player_id": "12483",
+          "name": "Jack Bech",
+          "position": "WR",
+          "team": "LV"
+        },
+        {
           "player_id": "12485",
           "name": "Tez Johnson",
           "position": "WR",
@@ -889,6 +895,12 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE"
+        },
+        {
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND"
         },
         {
           "player_id": "12535",
@@ -939,22 +951,10 @@
           "team": "LAR"
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
-          "position": "WR",
-          "team": "DAL"
-        },
-        {
           "player_id": "8180",
           "name": "Jalen Nailor",
           "position": "WR",
           "team": "LV"
-        },
-        {
-          "player_id": "9221",
-          "name": "Jahmyr Gibbs",
-          "position": "RB",
-          "team": "DET"
         },
         {
           "player_id": "9229",
@@ -963,9 +963,9 @@
           "team": "IND"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
           "team": "JAX"
         },
         {
@@ -2440,10 +2440,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "2505",
-          "name": "Darren Waller",
+          "player_id": "4033",
+          "name": "David Njoku",
           "position": "TE",
-          "team": "CAR"
+          "team": "LAC"
         },
         {
           "player_id": "7564",
@@ -2538,10 +2538,10 @@
           "team": "NE"
         },
         {
-          "player_id": "4033",
-          "name": "David Njoku",
+          "player_id": "2505",
+          "name": "Darren Waller",
           "position": "TE",
-          "team": "LAC"
+          "team": "CAR"
         },
         {
           "player_id": "4037",

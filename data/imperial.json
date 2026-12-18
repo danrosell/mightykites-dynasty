@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:18:45.940Z",
+  "generated_at": "2026-12-18T01:32:08.888Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -318,7 +318,7 @@
     },
     "opponent": {
       "team": "The X Factors",
-      "points": 0,
+      "points": 1.7,
       "roster_id": 13
     }
   },
@@ -1719,10 +1719,10 @@
           "team": "DAL"
         },
         {
-          "player_id": "5022",
-          "name": "Dallas Goedert",
-          "position": "TE",
-          "team": "PHI"
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB"
         },
         {
           "player_id": "11565",
@@ -1745,10 +1745,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
-          "position": "WR",
-          "team": "TB"
+          "player_id": "5022",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "team": "PHI"
         },
         {
           "player_id": "9225",

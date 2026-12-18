@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:18:47.145Z",
+  "generated_at": "2026-12-18T01:32:10.249Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -407,7 +407,7 @@
     },
     "opponent": {
       "team": "Tenacious D",
-      "points": 0,
+      "points": 15.3,
       "roster_id": 5
     }
   },
@@ -1709,10 +1709,10 @@
       "rank": 3,
       "starters": [
         {
-          "player_id": "1166",
-          "name": "Kirk Cousins",
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
           "position": "QB",
-          "team": "MIN"
+          "team": "IND"
         },
         {
           "player_id": "4034",
@@ -1757,10 +1757,10 @@
           "team": "KC"
         },
         {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
+          "player_id": "1166",
+          "name": "Kirk Cousins",
           "position": "QB",
-          "team": "IND"
+          "team": "MIN"
         }
       ],
       "bench": [
