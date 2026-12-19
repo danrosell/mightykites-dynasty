@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:39:35.875Z",
+  "generated_at": "2026-12-19T06:27:10.462Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -1387,10 +1387,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "4039",
-          "name": "Cooper Kupp",
-          "position": "WR",
-          "team": "SEA"
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA"
         },
         {
           "player_id": "11566",
@@ -1407,16 +1407,22 @@
           "team": "HOU"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "13287",
+          "name": "Jeremiyah Love",
           "position": "RB",
-          "team": "MIA"
+          "team": "ARI"
         },
         {
           "player_id": "2307",
           "name": "Marcus Mariota",
           "position": "QB",
           "team": "WAS"
+        },
+        {
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "team": "SEA"
         },
         {
           "player_id": "5870",
@@ -1438,12 +1444,6 @@
           "player_id": "10232",
           "name": "Michael Wilson",
           "position": "WR",
-          "team": "ARI"
-        },
-        {
-          "player_id": "13287",
-          "name": "Jeremiyah Love",
-          "position": "RB",
           "team": "ARI"
         }
       ],
