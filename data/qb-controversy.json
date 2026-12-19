@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:36:37.609Z",
+  "generated_at": "2026-12-19T00:39:36.090Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -3529,10 +3529,10 @@
       "rank": 6,
       "starters": [
         {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
+          "player_id": "11566",
+          "name": "Jayden Daniels",
           "position": "QB",
-          "team": "JAX"
+          "team": "WAS"
         },
         {
           "player_id": "5850",
@@ -3583,10 +3583,10 @@
           "team": "KC"
         },
         {
-          "player_id": "11566",
-          "name": "Jayden Daniels",
-          "position": "QB",
-          "team": "WAS"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         }
       ],
       "bench": [
@@ -3661,6 +3661,12 @@
           "name": "Jerry Jeudy",
           "position": "WR",
           "team": "CLE"
+        },
+        {
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX"
         },
         {
           "player_id": "8408",
