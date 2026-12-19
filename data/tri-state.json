@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:22:29.598Z",
+  "generated_at": "2026-12-19T18:33:31.916Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -495,10 +495,10 @@
           "team": "TEN"
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "9506",
+          "name": "Sean Tucker",
           "position": "RB",
-          "team": "NYG"
+          "team": "TB"
         },
         {
           "player_id": "8228",
@@ -569,6 +569,12 @@
           "team": "HOU"
         },
         {
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "team": "NYG"
+        },
+        {
           "player_id": "12634",
           "name": "Jordan Watkins",
           "position": "WR",
@@ -621,12 +627,6 @@
           "name": "Malik Willis",
           "position": "QB",
           "team": "MIA"
-        },
-        {
-          "player_id": "9506",
-          "name": "Sean Tucker",
-          "position": "RB",
-          "team": "TB"
         },
         {
           "player_id": "9756",

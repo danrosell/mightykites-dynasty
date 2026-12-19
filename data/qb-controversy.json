@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:22:28.519Z",
+  "generated_at": "2026-12-19T18:33:31.021Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 18
+      "daily_waivers_last_ran": 19
     },
     "scoring_settings": {
       "sack": 1,
@@ -3571,10 +3571,10 @@
           "team": "LV"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
           "position": "RB",
-          "team": "MIA"
+          "team": "NYG"
         },
         {
           "player_id": "9500",
@@ -3583,10 +3583,10 @@
           "team": "KC"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE"
         }
       ],
       "bench": [
@@ -3627,10 +3627,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
           "position": "RB",
-          "team": "NYG"
+          "team": "MIA"
         },
         {
           "player_id": "12504",
@@ -3649,12 +3649,6 @@
           "name": "Cole Payton",
           "position": "QB",
           "team": "PHI"
-        },
-        {
-          "player_id": "5906",
-          "name": "Dawson Knox",
-          "position": "TE",
-          "team": "BUF"
         },
         {
           "player_id": "6783",
@@ -3687,12 +3681,6 @@
           "name": "Jalen Milroe",
           "position": "QB",
           "team": "SEA"
-        },
-        {
-          "player_id": "12524",
-          "name": "Shedeur Sanders",
-          "position": "QB",
-          "team": "CLE"
         },
         {
           "player_id": "13269",
