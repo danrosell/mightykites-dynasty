@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:33:30.351Z",
+  "generated_at": "2026-12-19T22:17:12.291Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -318,7 +318,7 @@
     },
     "opponent": {
       "team": "The X Factors",
-      "points": 21.7,
+      "points": 23.7,
       "roster_id": 13
     }
   },
@@ -1006,16 +1006,16 @@
       "rank": 15,
       "starters": [
         {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "team": "CLE"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "team": "DET"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "9488",
@@ -1102,10 +1102,22 @@
       ],
       "reserve": [
         {
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE"
+        },
+        {
           "player_id": "13286",
           "name": "Jadarian Price",
           "position": "RB",
           "team": "SEA"
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET"
         }
       ],
       "picks": [

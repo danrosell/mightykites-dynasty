@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:33:31.021Z",
+  "generated_at": "2026-12-19T22:17:12.767Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -416,7 +416,7 @@
     },
     "opponent": {
       "team": "Ertz Boyz",
-      "points": 27.7,
+      "points": 29.8,
       "roster_id": 13
     }
   },
@@ -2226,10 +2226,10 @@
           "team": "TB"
         },
         {
-          "player_id": "13287",
-          "name": "Jeremiyah Love",
-          "position": "RB",
-          "team": "ARI"
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR"
         },
         {
           "player_id": "12522",
@@ -2270,10 +2270,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR"
+          "player_id": "13287",
+          "name": "Jeremiyah Love",
+          "position": "RB",
+          "team": "ARI"
         },
         {
           "player_id": "4018",
