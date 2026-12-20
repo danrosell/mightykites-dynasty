@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:17:12.767Z",
+  "generated_at": "2026-12-20T01:11:55.328Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -416,7 +416,7 @@
     },
     "opponent": {
       "team": "Ertz Boyz",
-      "points": 29.8,
+      "points": 45.2,
       "roster_id": 13
     }
   },
@@ -3254,10 +3254,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
+          "player_id": "11575",
+          "name": "Ray Davis",
           "position": "RB",
-          "team": "DET"
+          "team": "BUF"
         },
         {
           "player_id": "3634",
@@ -3319,13 +3319,7 @@
           "player_id": "11439",
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "FA"
-        },
-        {
-          "player_id": "11575",
-          "name": "Ray Davis",
-          "position": "RB",
-          "team": "BUF"
+          "team": "LAC"
         },
         {
           "player_id": "11592",
@@ -3385,6 +3379,12 @@
           "player_id": "7891",
           "name": "Brock Wright",
           "position": "TE",
+          "team": "DET"
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
           "team": "DET"
         }
       ],

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:17:12.291Z",
+  "generated_at": "2026-12-20T01:11:54.779Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -314,11 +314,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 9.5
     },
     "opponent": {
       "team": "The X Factors",
-      "points": 23.7,
+      "points": 41.6,
       "roster_id": 13
     }
   },
@@ -1922,10 +1922,10 @@
           "team": "LV"
         },
         {
-          "player_id": "12535",
-          "name": "Isaac TeSlaa",
-          "position": "WR",
-          "team": "DET"
+          "player_id": "13424",
+          "name": "Seth McGowan",
+          "position": "RB",
+          "team": "IND"
         }
       ],
       "bench": [
@@ -1936,16 +1936,16 @@
           "team": "MIA"
         },
         {
+          "player_id": "12535",
+          "name": "Isaac TeSlaa",
+          "position": "WR",
+          "team": "DET"
+        },
+        {
           "player_id": "13338",
           "name": "Kevin Coleman Jr.",
           "position": "WR",
           "team": "MIA"
-        },
-        {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND"
         },
         {
           "player_id": "7527",
