@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:11:55.328Z",
+  "generated_at": "2026-12-20T06:34:13.513Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 0
+      "points": 48.24
     },
     "opponent": {
       "team": "Ertz Boyz",
-      "points": 45.2,
+      "points": 108.44,
       "roster_id": 13
     }
   },
@@ -1957,10 +1957,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
           "position": "WR",
-          "team": "JAX"
+          "team": "ARI"
         },
         {
           "player_id": "1466",
@@ -2031,12 +2031,6 @@
           "team": "NO"
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI"
-        },
-        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
@@ -2047,6 +2041,12 @@
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE"
+        },
+        {
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "7527",
@@ -3792,10 +3792,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "4983",
+          "name": "DJ Moore",
           "position": "WR",
-          "team": "CIN"
+          "team": "BUF"
         },
         {
           "player_id": "7569",
@@ -3810,10 +3810,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "4983",
-          "name": "DJ Moore",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "BUF"
+          "team": "CIN"
         },
         {
           "player_id": "7543",

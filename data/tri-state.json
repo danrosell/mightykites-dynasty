@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:11:56.289Z",
+  "generated_at": "2026-12-20T06:34:14.438Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -403,7 +403,7 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 78.34
     },
     "opponent": {
       "team": "Tenacious D",
@@ -3053,10 +3053,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "12489",
-          "name": "RJ Harvey",
+          "player_id": "11576",
+          "name": "Braelon Allen",
           "position": "RB",
-          "team": "DEN"
+          "team": "NYJ"
         },
         {
           "player_id": "11632",
@@ -3109,12 +3109,6 @@
           "team": "NYG"
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ"
-        },
-        {
           "player_id": "11618",
           "name": "Jalen McMillan",
           "position": "WR",
@@ -3137,6 +3131,12 @@
           "name": "Jalen Coker",
           "position": "WR",
           "team": "CAR"
+        },
+        {
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN"
         },
         {
           "player_id": "12514",
