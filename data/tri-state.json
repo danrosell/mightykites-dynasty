@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:31:18.490Z",
+  "generated_at": "2026-12-20T18:35:07.872Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -190,10 +190,10 @@
         "team": "LV"
       },
       {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
-        "position": "RB",
-        "team": "MIA"
+        "player_id": "8210",
+        "name": "Chig Okonkwo",
+        "position": "TE",
+        "team": "WAS"
       },
       {
         "player_id": "11562",
@@ -238,6 +238,12 @@
         "name": "Oronde Gadsden",
         "position": "TE",
         "team": "LAC"
+      },
+      {
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
+        "position": "RB",
+        "team": "MIA"
       },
       {
         "player_id": "12535",
@@ -286,12 +292,6 @@
         "name": "Jakobi Meyers",
         "position": "WR",
         "team": "JAX"
-      },
-      {
-        "player_id": "8210",
-        "name": "Chig Okonkwo",
-        "position": "TE",
-        "team": "WAS"
       },
       {
         "player_id": "9501",
@@ -403,11 +403,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 78.34
+      "points": 84.72
     },
     "opponent": {
       "team": "Tenacious D",
-      "points": 67.3,
+      "points": 84.48,
       "roster_id": 5
     }
   },
@@ -1076,10 +1076,10 @@
           "team": "LV"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA"
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS"
         },
         {
           "player_id": "11562",
@@ -1124,6 +1124,12 @@
           "name": "Oronde Gadsden",
           "position": "TE",
           "team": "LAC"
+        },
+        {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA"
         },
         {
           "player_id": "12535",
@@ -1172,12 +1178,6 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX"
-        },
-        {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS"
         },
         {
           "player_id": "9501",
@@ -3083,10 +3083,10 @@
           "team": "NYG"
         },
         {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
-          "position": "TE",
-          "team": "MIN"
+          "player_id": "11646",
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR"
         },
         {
           "player_id": "4892",
@@ -3127,12 +3127,6 @@
           "team": "BUF"
         },
         {
-          "player_id": "11646",
-          "name": "Jalen Coker",
-          "position": "WR",
-          "team": "CAR"
-        },
-        {
           "player_id": "12489",
           "name": "RJ Harvey",
           "position": "RB",
@@ -3155,6 +3149,12 @@
           "name": "Saquon Barkley",
           "position": "RB",
           "team": "PHI"
+        },
+        {
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN"
         },
         {
           "player_id": "5872",

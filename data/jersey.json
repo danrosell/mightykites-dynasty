@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:31:18.103Z",
+  "generated_at": "2026-12-20T18:35:07.608Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -58,7 +58,7 @@
       "leg": 15,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 19
+      "daily_waivers_last_ran": 20
     },
     "scoring_settings": {
       "sack": 1,
@@ -416,11 +416,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 35.5
+      "points": 38.7
     },
     "opponent": {
       "team": "LSU BOYZZZ",
-      "points": 71.15,
+      "points": 75.55,
       "roster_id": 7
     }
   },
@@ -811,10 +811,10 @@
           "team": "DET"
         },
         {
-          "player_id": "8151",
-          "name": "Kenneth Walker III",
+          "player_id": "9224",
+          "name": "Chase Brown",
           "position": "RB",
-          "team": "KC"
+          "team": "CIN"
         },
         {
           "player_id": "9488",
@@ -841,16 +841,16 @@
           "team": "LV"
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
           "position": "RB",
-          "team": "CIN"
+          "team": "KC"
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ"
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND"
         }
       ],
       "bench": [
@@ -865,6 +865,12 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
+        },
+        {
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ"
         },
         {
           "player_id": "11630",
@@ -895,12 +901,6 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE"
-        },
-        {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "position": "TE",
-          "team": "IND"
         },
         {
           "player_id": "12535",
@@ -3670,10 +3670,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
+          "player_id": "12472",
+          "name": "Raheim Sanders",
           "position": "RB",
-          "team": "ARI"
+          "team": "CLE"
         },
         {
           "player_id": "12507",
@@ -3706,10 +3706,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT"
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI"
         },
         {
           "player_id": "8146",
@@ -3742,12 +3742,6 @@
           "name": "Jordan James",
           "position": "RB",
           "team": "SF"
-        },
-        {
-          "player_id": "12472",
-          "name": "Raheim Sanders",
-          "position": "RB",
-          "team": "CLE"
         },
         {
           "player_id": "12495",
@@ -3826,6 +3820,12 @@
           "name": "Juwan Johnson",
           "position": "TE",
           "team": "NO"
+        },
+        {
+          "player_id": "7600",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT"
         },
         {
           "player_id": "8122",

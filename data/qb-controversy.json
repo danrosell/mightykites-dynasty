@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:31:17.718Z",
+  "generated_at": "2026-12-20T18:35:07.108Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 19
+      "daily_waivers_last_ran": 20
     },
     "scoring_settings": {
       "sack": 1,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 48.24
+      "points": 54.72
     },
     "opponent": {
       "team": "Ertz Boyz",
-      "points": 108.44,
+      "points": 124.74,
       "roster_id": 13
     }
   },

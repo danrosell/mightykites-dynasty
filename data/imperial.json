@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:31:17.259Z",
+  "generated_at": "2026-12-20T18:35:06.737Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -61,7 +61,7 @@
       "leg": 15,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 19
+      "daily_waivers_last_ran": 20
     },
     "scoring_settings": {
       "sack": 1,
@@ -314,11 +314,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 9.5
+      "points": 12.8
     },
     "opponent": {
       "team": "The X Factors",
-      "points": 41.6,
+      "points": 46.5,
       "roster_id": 13
     }
   },
@@ -1072,6 +1072,12 @@
           "name": "Oronde Gadsden",
           "position": "TE",
           "team": "LAC"
+        },
+        {
+          "player_id": "13319",
+          "name": "Oscar Delp",
+          "position": "TE",
+          "team": "NO"
         },
         {
           "player_id": "2505",
