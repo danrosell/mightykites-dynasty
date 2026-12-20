@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:34:13.513Z",
+  "generated_at": "2026-12-20T13:31:17.718Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -1126,10 +1126,10 @@
           "team": "MIA"
         },
         {
-          "player_id": "13305",
-          "name": "Mike Washington Jr.",
-          "position": "RB",
-          "team": "LV"
+          "player_id": "13317",
+          "name": "Ted Hurst III",
+          "position": "WR",
+          "team": "TB"
         },
         {
           "player_id": "4892",
@@ -1188,10 +1188,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "13317",
-          "name": "Ted Hurst III",
-          "position": "WR",
-          "team": "TB"
+          "player_id": "13305",
+          "name": "Mike Washington Jr.",
+          "position": "RB",
+          "team": "LV"
         },
         {
           "player_id": "13417",

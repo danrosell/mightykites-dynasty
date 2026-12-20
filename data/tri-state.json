@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:34:14.438Z",
+  "generated_at": "2026-12-20T13:31:18.490Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -61,7 +61,7 @@
       "leg": 15,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 19
+      "daily_waivers_last_ran": 20
     },
     "scoring_settings": {
       "sack": 2,
@@ -1751,10 +1751,10 @@
           "team": "SF"
         },
         {
-          "player_id": "1466",
-          "name": "Travis Kelce",
-          "position": "TE",
-          "team": "KC"
+          "player_id": "5850",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB"
         },
         {
           "player_id": "1166",
@@ -1819,6 +1819,12 @@
           "team": "NYJ"
         },
         {
+          "player_id": "1466",
+          "name": "Travis Kelce",
+          "position": "TE",
+          "team": "KC"
+        },
+        {
           "player_id": "2133",
           "name": "Davante Adams",
           "position": "WR",
@@ -1835,12 +1841,6 @@
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN"
-        },
-        {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "team": "GB"
         },
         {
           "player_id": "5859",
