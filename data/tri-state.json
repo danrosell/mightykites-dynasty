@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:18:43.874Z",
+  "generated_at": "2026-12-21T10:51:42.523Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 15,
@@ -407,7 +407,7 @@
     },
     "opponent": {
       "team": "Tenacious D",
-      "points": 135,
+      "points": 147.98,
       "roster_id": 5
     }
   },
