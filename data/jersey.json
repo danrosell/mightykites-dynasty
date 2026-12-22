@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:28:32.659Z",
+  "generated_at": "2026-12-22T18:01:22.123Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -58,7 +58,7 @@
       "leg": 15,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 21
+      "daily_waivers_last_ran": 22
     },
     "scoring_settings": {
       "sack": 1,
@@ -799,10 +799,10 @@
       "rank": 3,
       "starters": [
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
-          "team": "CAR"
+          "team": "LV"
         },
         {
           "player_id": "9221",
@@ -811,10 +811,10 @@
           "team": "DET"
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
           "position": "RB",
-          "team": "CIN"
+          "team": "KC"
         },
         {
           "player_id": "9488",
@@ -835,22 +835,22 @@
           "team": "DAL"
         },
         {
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND"
+        },
+        {
           "player_id": "11604",
           "name": "Brock Bowers",
           "position": "TE",
           "team": "LV"
         },
         {
-          "player_id": "8151",
-          "name": "Kenneth Walker III",
-          "position": "RB",
-          "team": "KC"
-        },
-        {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "position": "TE",
-          "team": "IND"
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ"
         }
       ],
       "bench": [
@@ -865,12 +865,6 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
-        },
-        {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ"
         },
         {
           "player_id": "11630",
@@ -915,12 +909,6 @@
           "team": "BAL"
         },
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV"
-        },
-        {
           "player_id": "13302",
           "name": "Adam Randall",
           "position": "RB",
@@ -955,6 +943,18 @@
           "name": "Jalen Nailor",
           "position": "WR",
           "team": "LV"
+        },
+        {
+          "player_id": "9224",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN"
+        },
+        {
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR"
         },
         {
           "player_id": "9229",
@@ -1633,7 +1633,7 @@
           "player_id": "6149",
           "name": "Darius Slayton",
           "position": "WR",
-          "team": "FA"
+          "team": "MIN"
         },
         {
           "player_id": "6151",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:28:32.128Z",
+  "generated_at": "2026-12-22T18:01:21.885Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 21
+      "daily_waivers_last_ran": 22
     },
     "scoring_settings": {
       "sack": 1,
@@ -1759,7 +1759,7 @@
           "player_id": "6149",
           "name": "Darius Slayton",
           "position": "WR",
-          "team": "FA"
+          "team": "MIN"
         },
         {
           "player_id": "7537",
@@ -2729,16 +2729,16 @@
           "team": "KC"
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
+          "player_id": "9509",
+          "name": "Bijan Robinson",
           "position": "RB",
-          "team": "KC"
+          "team": "ATL"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
+          "player_id": "2133",
+          "name": "Davante Adams",
           "position": "WR",
-          "team": "SF"
+          "team": "LAR"
         },
         {
           "player_id": "2449",
@@ -2759,16 +2759,16 @@
           "team": "ARI"
         },
         {
-          "player_id": "4866",
-          "name": "Saquon Barkley",
-          "position": "RB",
-          "team": "PHI"
+          "player_id": "2216",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF"
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
           "position": "RB",
-          "team": "ATL"
+          "team": "IND"
         },
         {
           "player_id": "3294",
@@ -2783,6 +2783,12 @@
           "name": "Tai Felton",
           "position": "WR",
           "team": "MIN"
+        },
+        {
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC"
         },
         {
           "player_id": "1479",
@@ -2815,10 +2821,10 @@
           "team": "TB"
         },
         {
-          "player_id": "4972",
-          "name": "Mason Rudolph",
-          "position": "QB",
-          "team": "PIT"
+          "player_id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI"
         },
         {
           "player_id": "5012",
@@ -2831,12 +2837,6 @@
           "name": "Justin Herbert",
           "position": "QB",
           "team": "LAC"
-        },
-        {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
-          "position": "RB",
-          "team": "IND"
         },
         {
           "player_id": "6853",
@@ -2872,12 +2872,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "2133",
-          "name": "Davante Adams",
-          "position": "WR",
-          "team": "LAR"
-        },
         {
           "player_id": "8698",
           "name": "Jake Tonges",

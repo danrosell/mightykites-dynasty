@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:28:31.633Z",
+  "generated_at": "2026-12-22T18:01:21.569Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -61,7 +61,7 @@
       "leg": 15,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 21
+      "daily_waivers_last_ran": 22
     },
     "scoring_settings": {
       "sack": 1,
@@ -3325,10 +3325,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "13279",
-          "name": "Carnell Tate",
+          "player_id": "13293",
+          "name": "Ja'Kobi Lane",
           "position": "WR",
-          "team": "TEN"
+          "team": "BAL"
         },
         {
           "player_id": "5001",
@@ -3349,18 +3349,18 @@
           "team": "KC"
         },
         {
-          "player_id": "1166",
-          "name": "Kirk Cousins",
+          "player_id": "6804",
+          "name": "Jordan Love",
           "position": "QB",
-          "team": "MIN"
+          "team": "GB"
         }
       ],
       "bench": [
         {
-          "player_id": "13293",
-          "name": "Ja'Kobi Lane",
-          "position": "WR",
-          "team": "BAL"
+          "player_id": "1166",
+          "name": "Kirk Cousins",
+          "position": "QB",
+          "team": "MIN"
         },
         {
           "player_id": "13330",
@@ -3379,12 +3379,6 @@
           "name": "Justice Hill",
           "position": "RB",
           "team": "BAL"
-        },
-        {
-          "player_id": "6804",
-          "name": "Jordan Love",
-          "position": "QB",
-          "team": "GB"
         }
       ],
       "taxi": [
@@ -3402,6 +3396,12 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "13279",
+          "name": "Carnell Tate",
+          "position": "WR",
+          "team": "TEN"
+        },
         {
           "player_id": "8110",
           "name": "Jake Ferguson",
