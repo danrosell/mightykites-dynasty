@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:01:22.517Z",
+  "generated_at": "2026-12-22T23:17:18.624Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -2487,8 +2487,8 @@
           "team": "CIN"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET"
         },
@@ -2529,10 +2529,10 @@
           "team": "IND"
         },
         {
-          "player_id": "9758",
-          "name": "C.J. Stroud",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
-          "team": "HOU"
+          "team": "LV"
         }
       ],
       "bench": [
@@ -2555,6 +2555,12 @@
           "team": "CAR"
         },
         {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET"
+        },
+        {
           "player_id": "12498",
           "name": "Mason Taylor",
           "position": "TE",
@@ -2571,12 +2577,6 @@
           "name": "Travis Hunter",
           "position": "DB",
           "team": "JAX"
-        },
-        {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV"
         },
         {
           "player_id": "13278",
@@ -2609,12 +2609,6 @@
           "team": "WAS"
         },
         {
-          "player_id": "9221",
-          "name": "Jahmyr Gibbs",
-          "position": "RB",
-          "team": "DET"
-        },
-        {
           "player_id": "9502",
           "name": "Tank Dell",
           "position": "WR",
@@ -2625,6 +2619,12 @@
           "name": "Kendre Miller",
           "position": "RB",
           "team": "DAL"
+        },
+        {
+          "player_id": "9758",
+          "name": "C.J. Stroud",
+          "position": "QB",
+          "team": "HOU"
         }
       ],
       "taxi": [],
