@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:17:17.282Z",
+  "generated_at": "2026-12-23T06:14:13.562Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -2422,10 +2422,10 @@
           "team": "GB"
         },
         {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
+          "player_id": "4147",
+          "name": "Samaje Perine",
           "position": "RB",
-          "team": "SEA"
+          "team": "CIN"
         },
         {
           "player_id": "7547",
@@ -2472,12 +2472,6 @@
           "team": "BAL"
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "team": "CIN"
-        },
-        {
           "player_id": "5849",
           "name": "Kyler Murray",
           "position": "QB",
@@ -2494,6 +2488,12 @@
           "name": "Noah Gray",
           "position": "TE",
           "team": "KC"
+        },
+        {
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA"
         }
       ],
       "taxi": [
@@ -3030,10 +3030,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "6918",
-          "name": "Salvon Ahmed",
-          "position": "RB",
-          "team": "CHI"
+          "player_id": "8161",
+          "name": "Malik Willis",
+          "position": "QB",
+          "team": "MIA"
         }
       ],
       "taxi": [
@@ -3058,16 +3058,16 @@
           "team": "CHI"
         },
         {
+          "player_id": "6918",
+          "name": "Salvon Ahmed",
+          "position": "RB",
+          "team": "CHI"
+        },
+        {
           "player_id": "7567",
           "name": "Kenny Gainwell",
           "position": "RB",
           "team": "TB"
-        },
-        {
-          "player_id": "8161",
-          "name": "Malik Willis",
-          "position": "QB",
-          "team": "MIA"
         }
       ],
       "picks": [

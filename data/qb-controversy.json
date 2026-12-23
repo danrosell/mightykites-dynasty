@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:17:17.728Z",
+  "generated_at": "2026-12-23T06:14:14.084Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -4040,10 +4040,28 @@
           "team": "FA"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "9508",
+          "name": "Tyjae Spears",
+          "position": "RB",
+          "team": "TEN"
+        },
+        {
+          "player_id": "8136",
+          "name": "Rachaad White",
+          "position": "RB",
+          "team": "WAS"
+        },
+        {
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "position": "WR",
+          "team": "HOU"
+        },
+        {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "0",
@@ -4052,28 +4070,10 @@
           "team": "FA"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
-        },
-        {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
-        },
-        {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
-        },
-        {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "12506",
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "team": "CLE"
         },
         {
           "player_id": "0",
@@ -4144,12 +4144,6 @@
           "team": "CAR"
         },
         {
-          "player_id": "11628",
-          "name": "Marvin Harrison Jr.",
-          "position": "WR",
-          "team": "HOU"
-        },
-        {
           "player_id": "11650",
           "name": "Luke McCaffrey",
           "position": "WR",
@@ -4168,22 +4162,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "12506",
-          "name": "Harold Fannin Jr.",
-          "position": "TE",
-          "team": "CLE"
-        },
-        {
           "player_id": "13273",
           "name": "Josh Cuevas",
           "position": "TE",
           "team": "BAL"
-        },
-        {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX"
         },
         {
           "player_id": "13770",
@@ -4216,22 +4198,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "8136",
-          "name": "Rachaad White",
-          "position": "RB",
-          "team": "WAS"
-        },
-        {
           "player_id": "8188",
           "name": "Tyquan Thornton",
           "position": "WR",
           "team": "KC"
-        },
-        {
-          "player_id": "9508",
-          "name": "Tyjae Spears",
-          "position": "RB",
-          "team": "TEN"
         },
         {
           "player_id": "9999",

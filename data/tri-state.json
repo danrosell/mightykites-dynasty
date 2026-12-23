@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:17:18.624Z",
+  "generated_at": "2026-12-23T06:14:15.367Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -1334,22 +1334,22 @@
           "team": "CLE"
         },
         {
-          "player_id": "8172",
-          "name": "Greg Dulcich",
-          "position": "TE",
-          "team": "MIA"
-        },
-        {
           "player_id": "7002",
           "name": "Juwan Johnson",
           "position": "TE",
           "team": "NO"
         },
         {
-          "player_id": "13274",
-          "name": "Germie Bernard",
-          "position": "WR",
-          "team": "PIT"
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI"
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR"
         }
       ],
       "bench": [
@@ -1396,6 +1396,12 @@
           "team": "NE"
         },
         {
+          "player_id": "13274",
+          "name": "Germie Bernard",
+          "position": "WR",
+          "team": "PIT"
+        },
+        {
           "player_id": "13293",
           "name": "Ja'Kobi Lane",
           "position": "WR",
@@ -1426,16 +1432,10 @@
           "team": "BAL"
         },
         {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
+          "player_id": "8172",
+          "name": "Greg Dulcich",
           "position": "TE",
-          "team": "CAR"
-        },
-        {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI"
+          "team": "MIA"
         },
         {
           "player_id": "8676",
