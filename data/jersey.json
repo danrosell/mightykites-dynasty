@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:02:57.197Z",
+  "generated_at": "2026-12-23T19:59:49.633Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -58,7 +58,7 @@
       "leg": 16,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 22
+      "daily_waivers_last_ran": 23
     },
     "scoring_settings": {
       "sack": 1,
@@ -527,10 +527,10 @@
           "team": "CAR"
         },
         {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
           "position": "WR",
-          "team": "PIT"
+          "team": "DAL"
         },
         {
           "player_id": "13296",
@@ -545,10 +545,10 @@
           "team": "PIT"
         },
         {
-          "player_id": "10236",
-          "name": "Dalton Kincaid",
+          "player_id": "8130",
+          "name": "Trey McBride",
           "position": "TE",
-          "team": "BUF"
+          "team": "ARI"
         },
         {
           "player_id": "5967",
@@ -569,6 +569,12 @@
           "name": "Michael Wilson",
           "position": "WR",
           "team": "ARI"
+        },
+        {
+          "player_id": "10236",
+          "name": "Dalton Kincaid",
+          "position": "TE",
+          "team": "BUF"
         },
         {
           "player_id": "11557",
@@ -649,16 +655,16 @@
           "team": "FA"
         },
         {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
-          "position": "WR",
-          "team": "DAL"
-        },
-        {
           "player_id": "6803",
           "name": "Brandon Aiyuk",
           "position": "WR",
           "team": "WAS"
+        },
+        {
+          "player_id": "6819",
+          "name": "Michael Pittman Jr.",
+          "position": "WR",
+          "team": "PIT"
         },
         {
           "player_id": "7567",
@@ -671,12 +677,6 @@
           "name": "Jake Ferguson",
           "position": "TE",
           "team": "DAL"
-        },
-        {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "position": "TE",
-          "team": "ARI"
         },
         {
           "player_id": "8676",
@@ -2416,34 +2416,16 @@
           "team": "JAX"
         },
         {
-          "player_id": "8155",
-          "name": "Breece Hall",
+          "player_id": "4147",
+          "name": "Samaje Perine",
           "position": "RB",
-          "team": "NYJ"
+          "team": "CIN"
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "player_id": "6794",
+          "name": "Justin Jefferson",
           "position": "WR",
-          "team": "SF"
-        },
-        {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "team": "BUF"
-        },
-        {
-          "player_id": "8112",
-          "name": "Drake London",
-          "position": "WR",
-          "team": "ATL"
-        },
-        {
-          "player_id": "4033",
-          "name": "David Njoku",
-          "position": "TE",
-          "team": "LAC"
+          "team": "MIN"
         },
         {
           "player_id": "7564",
@@ -2452,10 +2434,28 @@
           "team": "CIN"
         },
         {
-          "player_id": "6794",
-          "name": "Justin Jefferson",
+          "player_id": "8134",
+          "name": "Khalil Shakir",
           "position": "WR",
-          "team": "MIN"
+          "team": "BUF"
+        },
+        {
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
+        },
+        {
+          "player_id": "8112",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL"
+        },
+        {
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         }
       ],
       "bench": [
@@ -2464,6 +2464,12 @@
           "name": "Rashee Rice",
           "position": "WR",
           "team": "KC"
+        },
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO"
         },
         {
           "player_id": "11571",
@@ -2544,28 +2550,28 @@
           "team": "CAR"
         },
         {
+          "player_id": "4033",
+          "name": "David Njoku",
+          "position": "TE",
+          "team": "LAC"
+        },
+        {
           "player_id": "4037",
           "name": "Chris Godwin Jr.",
           "position": "WR",
           "team": "TB"
         },
         {
-          "player_id": "4144",
-          "name": "Jonnu Smith",
-          "position": "TE",
-          "team": "GB"
-        },
-        {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "team": "CIN"
-        },
-        {
           "player_id": "5012",
           "name": "Mark Andrews",
           "position": "TE",
           "team": "BAL"
+        },
+        {
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF"
         },
         {
           "player_id": "8121",
@@ -2578,6 +2584,12 @@
           "name": "Rachaad White",
           "position": "RB",
           "team": "WAS"
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ"
         }
       ],
       "taxi": [],
@@ -2715,10 +2727,10 @@
       "rank": 2,
       "starters": [
         {
-          "player_id": "4046",
-          "name": "Patrick Mahomes",
+          "player_id": "11560",
+          "name": "Caleb Williams",
           "position": "QB",
-          "team": "KC"
+          "team": "CHI"
         },
         {
           "player_id": "4034",
@@ -2733,10 +2745,10 @@
           "team": "NYJ"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
+          "player_id": "11834",
+          "name": "Devaughn Vele",
           "position": "WR",
-          "team": "SF"
+          "team": "NO"
         },
         {
           "player_id": "8148",
@@ -2777,22 +2789,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "11560",
-          "name": "Caleb Williams",
-          "position": "QB",
-          "team": "CHI"
-        },
-        {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
           "team": "DAL"
-        },
-        {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO"
         },
         {
           "player_id": "13293",
@@ -2819,6 +2819,12 @@
           "team": "SF"
         },
         {
+          "player_id": "2216",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF"
+        },
+        {
           "player_id": "3634",
           "name": "Kalif Raymond",
           "position": "WR",
@@ -2829,6 +2835,12 @@
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE"
+        },
+        {
+          "player_id": "4046",
+          "name": "Patrick Mahomes",
+          "position": "QB",
+          "team": "KC"
         },
         {
           "player_id": "4177",

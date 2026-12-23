@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:02:56.500Z",
+  "generated_at": "2026-12-23T19:59:48.637Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -61,7 +61,7 @@
       "leg": 16,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 22
+      "daily_waivers_last_ran": 23
     },
     "scoring_settings": {
       "sack": 1,
@@ -1056,12 +1056,6 @@
       ],
       "bench": [
         {
-          "player_id": "11557",
-          "name": "Joe Milton",
-          "position": "QB",
-          "team": "PHI"
-        },
-        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
@@ -1074,10 +1068,22 @@
           "team": "LAC"
         },
         {
+          "player_id": "12511",
+          "name": "Will Howard",
+          "position": "QB",
+          "team": "PIT"
+        },
+        {
           "player_id": "13319",
           "name": "Oscar Delp",
           "position": "TE",
           "team": "NO"
+        },
+        {
+          "player_id": "13402",
+          "name": "Skyler Bell",
+          "position": "WR",
+          "team": "BUF"
         },
         {
           "player_id": "6797",
@@ -2466,12 +2472,6 @@
       ],
       "bench": [
         {
-          "player_id": "11629",
-          "name": "Devontez Walker",
-          "position": "WR",
-          "team": "BAL"
-        },
-        {
           "player_id": "5849",
           "name": "Kyler Murray",
           "position": "QB",
@@ -2488,6 +2488,12 @@
           "name": "Noah Gray",
           "position": "TE",
           "team": "KC"
+        },
+        {
+          "player_id": "8119",
+          "name": "Jahan Dotson",
+          "position": "WR",
+          "team": "ATL"
         },
         {
           "player_id": "9753",
@@ -2770,8 +2776,8 @@
       "rank": 1,
       "starters": [
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
+          "player_id": "12787",
+          "name": "Josh Williams",
           "position": "RB",
           "team": "TB"
         },
@@ -2820,10 +2826,16 @@
       ],
       "bench": [
         {
-          "player_id": "12787",
-          "name": "Josh Williams",
+          "player_id": "11584",
+          "name": "Bucky Irving",
           "position": "RB",
           "team": "TB"
+        },
+        {
+          "player_id": "12482",
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB"
         },
         {
           "player_id": "4018",
@@ -2842,12 +2854,6 @@
           "name": "Sam Darnold",
           "position": "QB",
           "team": "SEA"
-        },
-        {
-          "player_id": "6783",
-          "name": "Jerry Jeudy",
-          "position": "WR",
-          "team": "CLE"
         }
       ],
       "taxi": [

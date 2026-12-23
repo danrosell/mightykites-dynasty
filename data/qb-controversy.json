@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:02:56.831Z",
+  "generated_at": "2026-12-23T19:59:49.205Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 22
+      "daily_waivers_last_ran": 23
     },
     "scoring_settings": {
       "sack": 1,
@@ -3571,16 +3571,16 @@
           "team": "NYG"
         },
         {
-          "player_id": "9500",
-          "name": "Josh Downs",
-          "position": "WR",
-          "team": "KC"
+          "player_id": "12517",
+          "name": "Colston Loveland",
+          "position": "TE",
+          "team": "CHI"
         },
         {
-          "player_id": "12524",
-          "name": "Shedeur Sanders",
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
           "position": "QB",
-          "team": "CLE"
+          "team": "JAX"
         }
       ],
       "bench": [
@@ -3633,10 +3633,10 @@
           "team": "GB"
         },
         {
-          "player_id": "12517",
-          "name": "Colston Loveland",
-          "position": "TE",
-          "team": "CHI"
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE"
         },
         {
           "player_id": "13335",
@@ -3651,16 +3651,16 @@
           "team": "CLE"
         },
         {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
-          "position": "QB",
-          "team": "JAX"
-        },
-        {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
           "team": "MIN"
+        },
+        {
+          "player_id": "9500",
+          "name": "Josh Downs",
+          "position": "WR",
+          "team": "KC"
         },
         {
           "player_id": "9502",
@@ -3786,16 +3786,16 @@
           "team": "SEA"
         },
         {
-          "player_id": "4983",
-          "name": "DJ Moore",
-          "position": "WR",
-          "team": "BUF"
-        },
-        {
           "player_id": "7569",
           "name": "Nico Collins",
           "position": "WR",
           "team": "HOU"
+        },
+        {
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF"
         },
         {
           "player_id": "5844",
@@ -3804,16 +3804,16 @@
           "team": "MIN"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN"
-        },
-        {
           "player_id": "7543",
           "name": "Travis Etienne Jr.",
           "position": "RB",
           "team": "NO"
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
         },
         {
           "player_id": "1166",
