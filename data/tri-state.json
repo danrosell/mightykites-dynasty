@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:14:15.367Z",
+  "generated_at": "2026-12-23T14:02:57.436Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -58,10 +58,10 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 15,
+      "leg": 16,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 22
+      "daily_waivers_last_ran": 23
     },
     "scoring_settings": {
       "sack": 2,
@@ -190,10 +190,10 @@
         "team": "LV"
       },
       {
-        "player_id": "8210",
-        "name": "Chig Okonkwo",
-        "position": "TE",
-        "team": "WAS"
+        "player_id": "11584",
+        "name": "Bucky Irving",
+        "position": "RB",
+        "team": "TB"
       },
       {
         "player_id": "11562",
@@ -214,12 +214,6 @@
         "name": "Drake Maye",
         "position": "QB",
         "team": "NE"
-      },
-      {
-        "player_id": "11584",
-        "name": "Bucky Irving",
-        "position": "RB",
-        "team": "TB"
       },
       {
         "player_id": "11630",
@@ -292,6 +286,12 @@
         "name": "Jakobi Meyers",
         "position": "WR",
         "team": "JAX"
+      },
+      {
+        "player_id": "8210",
+        "name": "Chig Okonkwo",
+        "position": "TE",
+        "team": "WAS"
       },
       {
         "player_id": "9501",
@@ -406,9 +406,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "Average Joe's Gym 2qb",
+      "team": "The Big Tuna",
       "points": 0,
-      "roster_id": 1
+      "roster_id": 6
     }
   },
   "my_picks": [
@@ -1076,10 +1076,10 @@
           "team": "LV"
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS"
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB"
         },
         {
           "player_id": "11562",
@@ -1100,12 +1100,6 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
-        },
-        {
-          "player_id": "11584",
-          "name": "Bucky Irving",
-          "position": "RB",
-          "team": "TB"
         },
         {
           "player_id": "11630",
@@ -1178,6 +1172,12 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX"
+        },
+        {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS"
         },
         {
           "player_id": "9501",

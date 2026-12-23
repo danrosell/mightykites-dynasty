@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:14:13.562Z",
+  "generated_at": "2026-12-23T14:02:56.500Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -58,7 +58,7 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 0,
-      "leg": 15,
+      "leg": 16,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 22
@@ -317,9 +317,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "Chosen Sentinels ",
+      "team": "DatTightDik",
       "points": 0,
-      "roster_id": 2
+      "roster_id": 7
     }
   },
   "my_picks": [

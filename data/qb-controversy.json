@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:14:14.084Z",
+  "generated_at": "2026-12-23T14:02:56.831Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -57,7 +57,7 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 1,
-      "leg": 15,
+      "leg": 16,
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
@@ -415,9 +415,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "Tenacious D",
+      "team": "Chillin With Mahomes",
       "points": 0,
-      "roster_id": 1
+      "roster_id": 2
     }
   },
   "my_picks": [
