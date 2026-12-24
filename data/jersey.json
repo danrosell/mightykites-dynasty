@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:45:40.715Z",
+  "generated_at": "2026-12-24T21:20:43.365Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -58,7 +58,7 @@
       "leg": 16,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 23
+      "daily_waivers_last_ran": 24
     },
     "scoring_settings": {
       "sack": 1,
@@ -2537,6 +2537,12 @@
           "team": "CAR"
         },
         {
+          "player_id": "4018",
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "SEA"
+        },
+        {
           "player_id": "4033",
           "name": "David Njoku",
           "position": "TE",
@@ -2577,12 +2583,6 @@
           "name": "Breece Hall",
           "position": "RB",
           "team": "NYJ"
-        },
-        {
-          "player_id": "8207",
-          "name": "Tyler Goodson",
-          "position": "RB",
-          "team": "DAL"
         }
       ],
       "taxi": [],
@@ -3350,10 +3350,10 @@
       "rank": 9,
       "starters": [
         {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
           "position": "QB",
-          "team": "BAL"
+          "team": "JAX"
         },
         {
           "player_id": "7611",
@@ -3368,10 +3368,10 @@
           "team": "LAR"
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
+          "player_id": "12492",
+          "name": "Pat Bryant",
           "position": "WR",
-          "team": "CLE"
+          "team": "DEN"
         },
         {
           "player_id": "7569",
@@ -3392,16 +3392,16 @@
           "team": "CAR"
         },
         {
-          "player_id": "12492",
-          "name": "Pat Bryant",
-          "position": "WR",
-          "team": "DEN"
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB"
         },
         {
-          "player_id": "8408",
-          "name": "Jordan Mason",
+          "player_id": "7588",
+          "name": "Javonte Williams",
           "position": "RB",
-          "team": "MIN"
+          "team": "DAL"
         }
       ],
       "bench": [
@@ -3454,10 +3454,22 @@
           "team": "CHI"
         },
         {
+          "player_id": "13346",
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE"
+        },
+        {
           "player_id": "13670",
           "name": "Harrison Wallace III",
           "position": "WR",
           "team": "ARI"
+        },
+        {
+          "player_id": "3257",
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "team": "BAL"
         },
         {
           "player_id": "5859",
@@ -3466,22 +3478,10 @@
           "team": "NE"
         },
         {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
-          "position": "QB",
-          "team": "JAX"
-        },
-        {
           "player_id": "7553",
           "name": "Kyle Pitts Sr.",
           "position": "TE",
           "team": "ATL"
-        },
-        {
-          "player_id": "7588",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "team": "DAL"
         },
         {
           "player_id": "8161",
@@ -3496,6 +3496,12 @@
           "team": "MIA"
         },
         {
+          "player_id": "8408",
+          "name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN"
+        },
+        {
           "player_id": "9225",
           "name": "Tank Bigsby",
           "position": "RB",
@@ -3506,12 +3512,6 @@
           "name": "Kayshon Boutte",
           "position": "WR",
           "team": "HOU"
-        },
-        {
-          "player_id": "9506",
-          "name": "Sean Tucker",
-          "position": "RB",
-          "team": "TB"
         },
         {
           "player_id": "9754",
