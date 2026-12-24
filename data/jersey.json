@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:30:01.920Z",
+  "generated_at": "2026-12-24T15:45:40.715Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -2483,12 +2483,6 @@
           "team": "CHI"
         },
         {
-          "player_id": "12540",
-          "name": "Chimere Dike",
-          "position": "WR",
-          "team": "TEN"
-        },
-        {
           "player_id": "12634",
           "name": "Jordan Watkins",
           "position": "WR",
@@ -2583,21 +2577,27 @@
           "name": "Breece Hall",
           "position": "RB",
           "team": "NYJ"
-        }
-      ],
-      "taxi": [],
-      "reserve": [
-        {
-          "player_id": "4881",
-          "name": "Lamar Jackson",
-          "position": "QB",
-          "team": "BAL"
         },
         {
           "player_id": "8207",
           "name": "Tyler Goodson",
           "position": "RB",
           "team": "DAL"
+        }
+      ],
+      "taxi": [],
+      "reserve": [
+        {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN"
+        },
+        {
+          "player_id": "4881",
+          "name": "Lamar Jackson",
+          "position": "QB",
+          "team": "BAL"
         }
       ],
       "picks": [
