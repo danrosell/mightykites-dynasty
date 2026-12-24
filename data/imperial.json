@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:29:08.555Z",
+  "generated_at": "2026-12-24T07:30:01.016Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -1579,19 +1579,25 @@
           "team": "HOU"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI"
         },
+        {
+          "player_id": "9758",
+          "name": "C.J. Stroud",
+          "position": "QB",
+          "team": "HOU"
+        }
+      ],
+      "bench": [
         {
           "player_id": "11563",
           "name": "Bo Nix",
           "position": "QB",
           "team": "DEN"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "12502",
           "name": "Gunnar Helm",
@@ -1605,22 +1611,10 @@
           "team": "BAL"
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "team": "ARI"
-        },
-        {
           "player_id": "8210",
           "name": "Chig Okonkwo",
           "position": "TE",
           "team": "WAS"
-        },
-        {
-          "player_id": "9758",
-          "name": "C.J. Stroud",
-          "position": "QB",
-          "team": "HOU"
         }
       ],
       "taxi": [
@@ -2986,10 +2980,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "8172",
-          "name": "Greg Dulcich",
+          "player_id": "12517",
+          "name": "Colston Loveland",
           "position": "TE",
-          "team": "MIA"
+          "team": "CHI"
         },
         {
           "player_id": "2216",
@@ -3024,12 +3018,6 @@
           "team": "MIA"
         },
         {
-          "player_id": "2359",
-          "name": "Ameer Abdullah",
-          "position": "RB",
-          "team": "JAX"
-        },
-        {
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
@@ -3039,6 +3027,12 @@
           "player_id": "8161",
           "name": "Malik Willis",
           "position": "QB",
+          "team": "MIA"
+        },
+        {
+          "player_id": "8172",
+          "name": "Greg Dulcich",
+          "position": "TE",
           "team": "MIA"
         }
       ],
@@ -3057,18 +3051,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "12517",
-          "name": "Colston Loveland",
-          "position": "TE",
-          "team": "CHI"
-        },
-        {
-          "player_id": "6918",
-          "name": "Salvon Ahmed",
-          "position": "RB",
-          "team": "CHI"
-        },
         {
           "player_id": "7567",
           "name": "Kenny Gainwell",

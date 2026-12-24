@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:29:08.926Z",
+  "generated_at": "2026-12-24T07:30:01.486Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -2759,10 +2759,10 @@
           "team": "ARI"
         },
         {
-          "player_id": "8172",
-          "name": "Greg Dulcich",
-          "position": "TE",
-          "team": "MIA"
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF"
         },
         {
           "player_id": "6813",
@@ -2789,12 +2789,6 @@
           "name": "Emmett Johnson",
           "position": "RB",
           "team": "KC"
-        },
-        {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF"
         },
         {
           "player_id": "19",
@@ -2849,6 +2843,12 @@
           "name": "Jahan Dotson",
           "position": "WR",
           "team": "ATL"
+        },
+        {
+          "player_id": "8172",
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA"
         },
         {
           "player_id": "9501",
