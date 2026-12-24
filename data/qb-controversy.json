@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:59:49.205Z",
+  "generated_at": "2026-12-24T00:29:08.926Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -2735,10 +2735,10 @@
           "team": "ATL"
         },
         {
-          "player_id": "2133",
-          "name": "Davante Adams",
+          "player_id": "2216",
+          "name": "Mike Evans",
           "position": "WR",
-          "team": "LAR"
+          "team": "SF"
         },
         {
           "player_id": "2449",
@@ -2759,10 +2759,10 @@
           "team": "ARI"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "position": "WR",
-          "team": "SF"
+          "player_id": "8172",
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA"
         },
         {
           "player_id": "6813",
@@ -2803,6 +2803,12 @@
           "team": "CIN"
         },
         {
+          "player_id": "2133",
+          "name": "Davante Adams",
+          "position": "WR",
+          "team": "LAR"
+        },
+        {
           "player_id": "2307",
           "name": "Marcus Mariota",
           "position": "QB",
@@ -2819,12 +2825,6 @@
           "name": "Chris Godwin Jr.",
           "position": "WR",
           "team": "TB"
-        },
-        {
-          "player_id": "4866",
-          "name": "Saquon Barkley",
-          "position": "RB",
-          "team": "PHI"
         },
         {
           "player_id": "5012",
@@ -2851,12 +2851,6 @@
           "team": "ATL"
         },
         {
-          "player_id": "8172",
-          "name": "Greg Dulcich",
-          "position": "TE",
-          "team": "MIA"
-        },
-        {
           "player_id": "9501",
           "name": "DeMario Douglas",
           "position": "WR",
@@ -2872,6 +2866,12 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "4866",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI"
+        },
         {
           "player_id": "8698",
           "name": "Jake Tonges",

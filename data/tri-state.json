@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:59:49.972Z",
+  "generated_at": "2026-12-24T00:29:09.488Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -190,10 +190,10 @@
         "team": "LV"
       },
       {
-        "player_id": "11584",
-        "name": "Bucky Irving",
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
         "position": "RB",
-        "team": "TB"
+        "team": "MIA"
       },
       {
         "player_id": "11562",
@@ -216,6 +216,12 @@
         "team": "NE"
       },
       {
+        "player_id": "11584",
+        "name": "Bucky Irving",
+        "position": "RB",
+        "team": "TB"
+      },
+      {
         "player_id": "11630",
         "name": "Roman Wilson",
         "position": "WR",
@@ -232,12 +238,6 @@
         "name": "Oronde Gadsden",
         "position": "TE",
         "team": "LAC"
-      },
-      {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
-        "position": "RB",
-        "team": "MIA"
       },
       {
         "player_id": "12535",
@@ -1076,10 +1076,10 @@
           "team": "LV"
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
           "position": "RB",
-          "team": "TB"
+          "team": "MIA"
         },
         {
           "player_id": "11562",
@@ -1102,6 +1102,12 @@
           "team": "NE"
         },
         {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB"
+        },
+        {
           "player_id": "11630",
           "name": "Roman Wilson",
           "position": "WR",
@@ -1118,12 +1124,6 @@
           "name": "Oronde Gadsden",
           "position": "TE",
           "team": "LAC"
-        },
-        {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA"
         },
         {
           "player_id": "12535",

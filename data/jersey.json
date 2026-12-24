@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:59:49.633Z",
+  "generated_at": "2026-12-24T00:29:09.239Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -1160,10 +1160,10 @@
           "team": "TB"
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
+          "player_id": "9479",
+          "name": "Darnell Washington",
           "position": "TE",
-          "team": "GB"
+          "team": "PIT"
         },
         {
           "player_id": "9756",
@@ -1228,6 +1228,12 @@
           "team": "IND"
         },
         {
+          "player_id": "12484",
+          "name": "Jayden Higgins",
+          "position": "WR",
+          "team": "HOU"
+        },
+        {
           "player_id": "12491",
           "name": "Corey Kiner",
           "position": "RB",
@@ -1270,6 +1276,12 @@
           "team": "MIA"
         },
         {
+          "player_id": "13417",
+          "name": "De'Zhaun Stribling",
+          "position": "WR",
+          "team": "SF"
+        },
+        {
           "player_id": "6557",
           "name": "Jeff Smith",
           "position": "WR",
@@ -1294,14 +1306,8 @@
           "team": "MIA"
         },
         {
-          "player_id": "9479",
-          "name": "Darnell Washington",
-          "position": "TE",
-          "team": "PIT"
-        },
-        {
-          "player_id": "9481",
-          "name": "Luke Musgrave",
+          "player_id": "9484",
+          "name": "Tucker Kraft",
           "position": "TE",
           "team": "GB"
         },
@@ -1313,20 +1319,7 @@
         }
       ],
       "taxi": [],
-      "reserve": [
-        {
-          "player_id": "12484",
-          "name": "Jayden Higgins",
-          "position": "WR",
-          "team": "HOU"
-        },
-        {
-          "player_id": "13417",
-          "name": "De'Zhaun Stribling",
-          "position": "WR",
-          "team": "SF"
-        }
-      ],
+      "reserve": [],
       "picks": [
         {
           "season": "2026",
