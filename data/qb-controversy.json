@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:46:46.043Z",
+  "generated_at": "2026-12-25T17:50:02.759Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 24
+      "daily_waivers_last_ran": 25
     },
     "scoring_settings": {
       "sack": 1,
@@ -3529,10 +3529,10 @@
       "rank": 6,
       "starters": [
         {
-          "player_id": "11566",
-          "name": "Jayden Daniels",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
-          "team": "WAS"
+          "team": "LV"
         },
         {
           "player_id": "5850",
@@ -3591,6 +3591,12 @@
       ],
       "bench": [
         {
+          "player_id": "11566",
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "team": "WAS"
+        },
+        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
@@ -3601,12 +3607,6 @@
           "name": "Adonai Mitchell",
           "position": "WR",
           "team": "NYJ"
-        },
-        {
-          "player_id": "12467",
-          "name": "Jordan James",
-          "position": "RB",
-          "team": "SF"
         },
         {
           "player_id": "12469",
@@ -3681,12 +3681,6 @@
           "name": "Jalen Milroe",
           "position": "QB",
           "team": "SEA"
-        },
-        {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV"
         }
       ],
       "reserve": [
