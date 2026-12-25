@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:20:43.365Z",
+  "generated_at": "2026-12-25T02:38:51.720Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -416,7 +416,7 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 7.2
     },
     "opponent": {
       "team": "James Jones #1 WR",
@@ -1136,10 +1136,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "12534",
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "team": "CHI"
         },
         {
           "player_id": "0",
@@ -1160,10 +1160,10 @@
           "team": "TB"
         },
         {
-          "player_id": "9479",
-          "name": "Darnell Washington",
+          "player_id": "9484",
+          "name": "Tucker Kraft",
           "position": "TE",
-          "team": "PIT"
+          "team": "GB"
         },
         {
           "player_id": "9756",
@@ -1246,12 +1246,6 @@
           "team": "TEN"
         },
         {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI"
-        },
-        {
           "player_id": "13274",
           "name": "Germie Bernard",
           "position": "WR",
@@ -1282,12 +1276,6 @@
           "team": "SF"
         },
         {
-          "player_id": "6557",
-          "name": "Jeff Smith",
-          "position": "WR",
-          "team": "FA"
-        },
-        {
           "player_id": "6797",
           "name": "Justin Herbert",
           "position": "QB",
@@ -1306,10 +1294,10 @@
           "team": "MIA"
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
+          "player_id": "9479",
+          "name": "Darnell Washington",
           "position": "TE",
-          "team": "GB"
+          "team": "PIT"
         },
         {
           "player_id": "9511",
@@ -2433,10 +2421,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "12517",
+          "name": "Colston Loveland",
+          "position": "TE",
+          "team": "CHI"
         },
         {
           "player_id": "8112",
@@ -2475,12 +2463,6 @@
           "name": "Jalen Milroe",
           "position": "QB",
           "team": "SEA"
-        },
-        {
-          "player_id": "12517",
-          "name": "Colston Loveland",
-          "position": "TE",
-          "team": "CHI"
         },
         {
           "player_id": "12634",
@@ -3086,10 +3068,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "9502",
-          "name": "Tank Dell",
-          "position": "WR",
-          "team": "HOU"
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL"
         }
       ],
       "bench": [
@@ -3208,10 +3190,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
-          "position": "RB",
-          "team": "ATL"
+          "player_id": "9502",
+          "name": "Tank Dell",
+          "position": "WR",
+          "team": "HOU"
         }
       ],
       "taxi": [],

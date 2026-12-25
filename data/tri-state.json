@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:20:43.665Z",
+  "generated_at": "2026-12-25T02:38:52.017Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -190,10 +190,10 @@
         "team": "LV"
       },
       {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
-        "position": "RB",
-        "team": "MIA"
+        "player_id": "5947",
+        "name": "Jakobi Meyers",
+        "position": "WR",
+        "team": "JAX"
       },
       {
         "player_id": "11562",
@@ -240,6 +240,12 @@
         "team": "LAC"
       },
       {
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
+        "position": "RB",
+        "team": "MIA"
+      },
+      {
         "player_id": "12535",
         "name": "Isaac TeSlaa",
         "position": "WR",
@@ -280,12 +286,6 @@
         "name": "Dallas Goedert",
         "position": "TE",
         "team": "PHI"
-      },
-      {
-        "player_id": "5947",
-        "name": "Jakobi Meyers",
-        "position": "WR",
-        "team": "JAX"
       },
       {
         "player_id": "8210",
@@ -1076,10 +1076,10 @@
           "team": "LV"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA"
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "11562",
@@ -1126,6 +1126,12 @@
           "team": "LAC"
         },
         {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA"
+        },
+        {
           "player_id": "12535",
           "name": "Isaac TeSlaa",
           "position": "WR",
@@ -1166,12 +1172,6 @@
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI"
-        },
-        {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
-          "position": "WR",
-          "team": "JAX"
         },
         {
           "player_id": "8210",
