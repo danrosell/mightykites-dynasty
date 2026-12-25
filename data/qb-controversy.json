@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:50:02.759Z",
+  "generated_at": "2026-12-25T23:02:42.184Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 0
+      "points": 47.4
     },
     "opponent": {
       "team": "Chillin With Mahomes",
-      "points": 0,
+      "points": 10.06,
       "roster_id": 2
     }
   },
@@ -2226,10 +2226,10 @@
           "team": "TB"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR"
+          "player_id": "4018",
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "SEA"
         },
         {
           "player_id": "12522",
@@ -2270,16 +2270,16 @@
           "team": "CLE"
         },
         {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR"
+        },
+        {
           "player_id": "13287",
           "name": "Jeremiyah Love",
           "position": "RB",
           "team": "ARI"
-        },
-        {
-          "player_id": "4018",
-          "name": "Joe Mixon",
-          "position": "RB",
-          "team": "SEA"
         },
         {
           "player_id": "4454",
@@ -2729,16 +2729,16 @@
           "team": "KC"
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
           "position": "RB",
-          "team": "ATL"
+          "team": "IND"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
+          "player_id": "8119",
+          "name": "Jahan Dotson",
           "position": "WR",
-          "team": "SF"
+          "team": "ATL"
         },
         {
           "player_id": "2449",
@@ -2747,10 +2747,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
+          "player_id": "1479",
+          "name": "Keenan Allen",
           "position": "WR",
-          "team": "ATL"
+          "team": "SF"
         },
         {
           "player_id": "8130",
@@ -2759,16 +2759,16 @@
           "team": "ARI"
         },
         {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF"
+          "player_id": "5012",
+          "name": "Mark Andrews",
+          "position": "TE",
+          "team": "BAL"
         },
         {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
-          "position": "RB",
-          "team": "IND"
+          "player_id": "8172",
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA"
         },
         {
           "player_id": "3294",
@@ -2803,6 +2803,12 @@
           "team": "LAR"
         },
         {
+          "player_id": "2216",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF"
+        },
+        {
           "player_id": "2307",
           "name": "Marcus Mariota",
           "position": "QB",
@@ -2821,12 +2827,6 @@
           "team": "TB"
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE",
-          "team": "BAL"
-        },
-        {
           "player_id": "6797",
           "name": "Justin Herbert",
           "position": "QB",
@@ -2839,16 +2839,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "8119",
-          "name": "Jahan Dotson",
+          "player_id": "8112",
+          "name": "Drake London",
           "position": "WR",
           "team": "ATL"
-        },
-        {
-          "player_id": "8172",
-          "name": "Greg Dulcich",
-          "position": "TE",
-          "team": "MIA"
         },
         {
           "player_id": "9230",
@@ -2861,6 +2855,12 @@
           "name": "DeMario Douglas",
           "position": "WR",
           "team": "NE"
+        },
+        {
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL"
         }
       ],
       "taxi": [
@@ -4034,16 +4034,16 @@
       "rank": 14,
       "starters": [
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "5849",
+          "name": "Kyler Murray",
+          "position": "QB",
+          "team": "MIN"
         },
         {
-          "player_id": "9508",
-          "name": "Tyjae Spears",
+          "player_id": "11729",
+          "name": "Sione Vaki",
           "position": "RB",
-          "team": "TEN"
+          "team": "DET"
         },
         {
           "player_id": "8136",
@@ -4064,10 +4064,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "12503",
+          "name": "Isaiah Bond",
+          "position": "WR",
+          "team": "CLE"
         },
         {
           "player_id": "12506",
@@ -4076,31 +4076,25 @@
           "team": "CLE"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
-        },
-        {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
-        },
-        {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "10444",
           "name": "Cedric Tillman",
           "position": "WR",
           "team": "NO"
         },
+        {
+          "player_id": "13273",
+          "name": "Josh Cuevas",
+          "position": "TE",
+          "team": "BAL"
+        },
+        {
+          "player_id": "11608",
+          "name": "Isaiah Williams",
+          "position": "WR",
+          "team": "NYJ"
+        }
+      ],
+      "bench": [
         {
           "player_id": "11370",
           "name": "Chris Brooks",
@@ -4126,12 +4120,6 @@
           "team": "CAR"
         },
         {
-          "player_id": "11608",
-          "name": "Isaiah Williams",
-          "position": "WR",
-          "team": "NYJ"
-        },
-        {
           "player_id": "11610",
           "name": "Malik Washington",
           "position": "WR",
@@ -4150,24 +4138,6 @@
           "team": "WAS"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET"
-        },
-        {
-          "player_id": "12503",
-          "name": "Isaiah Bond",
-          "position": "WR",
-          "team": "CLE"
-        },
-        {
-          "player_id": "13273",
-          "name": "Josh Cuevas",
-          "position": "TE",
-          "team": "BAL"
-        },
-        {
           "player_id": "13770",
           "name": "J. Michael Sturdivant",
           "position": "WR",
@@ -4178,12 +4148,6 @@
           "name": "Tyreek Hill",
           "position": "WR",
           "team": "FA"
-        },
-        {
-          "player_id": "5849",
-          "name": "Kyler Murray",
-          "position": "QB",
-          "team": "MIN"
         },
         {
           "player_id": "6803",
@@ -4202,6 +4166,12 @@
           "name": "Tyquan Thornton",
           "position": "WR",
           "team": "KC"
+        },
+        {
+          "player_id": "9508",
+          "name": "Tyjae Spears",
+          "position": "RB",
+          "team": "TEN"
         },
         {
           "player_id": "9999",

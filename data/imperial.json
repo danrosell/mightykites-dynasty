@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:50:02.178Z",
+  "generated_at": "2026-12-25T23:02:41.883Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -318,7 +318,7 @@
     },
     "opponent": {
       "team": "DatTightDik",
-      "points": 23.96,
+      "points": 39.16,
       "roster_id": 7
     }
   },
@@ -1543,10 +1543,10 @@
       "rank": 5,
       "starters": [
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
+          "player_id": "13302",
+          "name": "Adam Randall",
           "position": "RB",
-          "team": "ATL"
+          "team": "BAL"
         },
         {
           "player_id": "11586",
@@ -1605,12 +1605,6 @@
           "team": "TEN"
         },
         {
-          "player_id": "13302",
-          "name": "Adam Randall",
-          "position": "RB",
-          "team": "BAL"
-        },
-        {
           "player_id": "8210",
           "name": "Chig Okonkwo",
           "position": "TE",
@@ -1621,6 +1615,12 @@
           "name": "Marvin Mims Jr.",
           "position": "WR",
           "team": "DEN"
+        },
+        {
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL"
         }
       ],
       "taxi": [
@@ -2776,10 +2776,10 @@
       "rank": 1,
       "starters": [
         {
-          "player_id": "12787",
-          "name": "Josh Williams",
+          "player_id": "4018",
+          "name": "Joe Mixon",
           "position": "RB",
-          "team": "TB"
+          "team": "SEA"
         },
         {
           "player_id": "6813",
@@ -2788,10 +2788,10 @@
           "team": "IND"
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
-          "position": "WR",
-          "team": "ATL"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
           "player_id": "12526",
@@ -2838,10 +2838,10 @@
           "team": "GB"
         },
         {
-          "player_id": "4018",
-          "name": "Joe Mixon",
+          "player_id": "12787",
+          "name": "Josh Williams",
           "position": "RB",
-          "team": "SEA"
+          "team": "TB"
         },
         {
           "player_id": "4035",
@@ -2854,6 +2854,12 @@
           "name": "Sam Darnold",
           "position": "QB",
           "team": "SEA"
+        },
+        {
+          "player_id": "8112",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL"
         }
       ],
       "taxi": [
@@ -2992,10 +2998,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
+          "player_id": "13296",
+          "name": "Caleb Douglas",
           "position": "WR",
-          "team": "SF"
+          "team": "MIA"
         },
         {
           "player_id": "2449",
@@ -3018,10 +3024,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "13296",
-          "name": "Caleb Douglas",
+          "player_id": "2216",
+          "name": "Mike Evans",
           "position": "WR",
-          "team": "MIA"
+          "team": "SF"
         },
         {
           "player_id": "6806",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:50:03.237Z",
+  "generated_at": "2026-12-25T23:02:42.573Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -416,11 +416,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 9.9
+      "points": 36.25
     },
     "opponent": {
       "team": "James Jones #1 WR",
-      "points": 0,
+      "points": 5.2,
       "roster_id": 11
     }
   },
@@ -2427,16 +2427,16 @@
           "team": "CHI"
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
+          "player_id": "13297",
+          "name": "Reggie Virgil",
           "position": "WR",
-          "team": "ATL"
+          "team": "ARI"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ"
         }
       ],
       "bench": [
@@ -2487,12 +2487,6 @@
           "name": "Max Klare",
           "position": "TE",
           "team": "LAR"
-        },
-        {
-          "player_id": "13297",
-          "name": "Reggie Virgil",
-          "position": "WR",
-          "team": "ARI"
         },
         {
           "player_id": "13320",
@@ -2549,6 +2543,12 @@
           "team": "SF"
         },
         {
+          "player_id": "8112",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL"
+        },
+        {
           "player_id": "8121",
           "name": "Romeo Doubs",
           "position": "WR",
@@ -2559,12 +2559,6 @@
           "name": "Rachaad White",
           "position": "RB",
           "team": "WAS"
-        },
-        {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ"
         }
       ],
       "taxi": [],
