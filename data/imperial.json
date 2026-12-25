@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:38:50.791Z",
+  "generated_at": "2026-12-25T10:46:45.767Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -318,7 +318,7 @@
     },
     "opponent": {
       "team": "DatTightDik",
-      "points": 14.58,
+      "points": 23.96,
       "roster_id": 7
     }
   },
@@ -3313,10 +3313,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "5045",
-          "name": "Courtland Sutton",
+          "player_id": "13279",
+          "name": "Carnell Tate",
           "position": "WR",
-          "team": "DEN"
+          "team": "TEN"
         },
         {
           "player_id": "13293",
@@ -3369,6 +3369,12 @@
           "team": "PHI"
         },
         {
+          "player_id": "5045",
+          "name": "Courtland Sutton",
+          "position": "WR",
+          "team": "DEN"
+        },
+        {
           "player_id": "5995",
           "name": "Justice Hill",
           "position": "RB",
@@ -3390,12 +3396,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "13279",
-          "name": "Carnell Tate",
-          "position": "WR",
-          "team": "TEN"
-        },
         {
           "player_id": "8110",
           "name": "Jake Ferguson",
