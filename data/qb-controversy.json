@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:07:17.748Z",
+  "generated_at": "2026-12-26T10:16:55.363Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -850,10 +850,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "SF"
+          "team": "JAX"
         },
         {
           "player_id": "8167",
@@ -874,10 +874,10 @@
           "team": "TB"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
           "position": "WR",
-          "team": "JAX"
+          "team": "SF"
         },
         {
           "player_id": "3163",
