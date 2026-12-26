@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:16:55.363Z",
+  "generated_at": "2026-12-26T16:30:50.423Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -1427,10 +1427,10 @@
           "team": "LV"
         },
         {
-          "player_id": "8111",
-          "name": "Cade Otton",
-          "position": "TE",
-          "team": "TB"
+          "player_id": "8161",
+          "name": "Malik Willis",
+          "position": "QB",
+          "team": "MIA"
         }
       ],
       "bench": [
@@ -1495,12 +1495,6 @@
           "team": "DAL"
         },
         {
-          "player_id": "7567",
-          "name": "Kenny Gainwell",
-          "position": "RB",
-          "team": "TB"
-        },
-        {
           "player_id": "7591",
           "name": "Justin Fields",
           "position": "QB",
@@ -1511,6 +1505,12 @@
           "name": "Jake Ferguson",
           "position": "TE",
           "team": "DAL"
+        },
+        {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB"
         },
         {
           "player_id": "9511",
@@ -1541,10 +1541,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "8161",
-          "name": "Malik Willis",
-          "position": "QB",
-          "team": "MIA"
+          "player_id": "7567",
+          "name": "Kenny Gainwell",
+          "position": "RB",
+          "team": "TB"
         }
       ],
       "picks": [
