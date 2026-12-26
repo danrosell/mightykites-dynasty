@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:30:50.958Z",
+  "generated_at": "2026-12-26T20:58:18.731Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -1967,10 +1967,10 @@
           "team": "IND"
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "position": "RB",
-          "team": "CIN"
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "team": "TEN"
         },
         {
           "player_id": "11560",
@@ -2009,12 +2009,6 @@
           "name": "Colston Loveland",
           "position": "TE",
           "team": "CHI"
-        },
-        {
-          "player_id": "12520",
-          "name": "Xavier Restrepo",
-          "position": "WR",
-          "team": "TEN"
         },
         {
           "player_id": "13264",
@@ -2075,6 +2069,12 @@
           "name": "Treylon Burks",
           "position": "WR",
           "team": "WAS"
+        },
+        {
+          "player_id": "9224",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN"
         }
       ],
       "taxi": [
