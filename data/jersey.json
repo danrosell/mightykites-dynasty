@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:02:42.573Z",
+  "generated_at": "2026-12-26T03:07:18.140Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -416,7 +416,7 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 36.25
+      "points": 55.45
     },
     "opponent": {
       "team": "James Jones #1 WR",
@@ -799,10 +799,10 @@
       "rank": 3,
       "starters": [
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
+          "player_id": "9228",
+          "name": "Bryce Young",
           "position": "QB",
-          "team": "LV"
+          "team": "CAR"
         },
         {
           "player_id": "9221",
@@ -909,6 +909,12 @@
           "team": "BAL"
         },
         {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        },
+        {
           "player_id": "13302",
           "name": "Adam Randall",
           "position": "RB",
@@ -949,12 +955,6 @@
           "name": "Chase Brown",
           "position": "RB",
           "team": "CIN"
-        },
-        {
-          "player_id": "9228",
-          "name": "Bryce Young",
-          "position": "QB",
-          "team": "CAR"
         },
         {
           "player_id": "9229",
