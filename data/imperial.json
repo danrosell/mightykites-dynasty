@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:26:39.074Z",
+  "generated_at": "2026-12-27T20:45:16.272Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -61,7 +61,7 @@
       "leg": 16,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 26
+      "daily_waivers_last_ran": 27
     },
     "scoring_settings": {
       "sack": 1,
@@ -314,11 +314,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 17.44
+      "points": 35.94
     },
     "opponent": {
       "team": "DatTightDik",
-      "points": 61.06,
+      "points": 95.06,
       "roster_id": 7
     }
   },

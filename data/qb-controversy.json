@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:26:39.344Z",
+  "generated_at": "2026-12-27T20:45:16.683Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 26
+      "daily_waivers_last_ran": 27
     },
     "scoring_settings": {
       "sack": 1,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 71.52
+      "points": 87.82
     },
     "opponent": {
       "team": "Chillin With Mahomes",
-      "points": 37.66,
+      "points": 38.06,
       "roster_id": 2
     }
   },

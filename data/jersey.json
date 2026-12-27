@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:26:39.639Z",
+  "generated_at": "2026-12-27T20:45:17.049Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -58,7 +58,7 @@
       "leg": 16,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 26
+      "daily_waivers_last_ran": 27
     },
     "scoring_settings": {
       "sack": 1,
@@ -235,6 +235,12 @@
         "team": "CIN"
       },
       {
+        "player_id": "13297",
+        "name": "Reggie Virgil",
+        "position": "WR",
+        "team": "ARI"
+      },
+      {
         "player_id": "13307",
         "name": "Marlin Klein",
         "position": "TE",
@@ -257,12 +263,6 @@
         "name": "Jalon Daniels",
         "position": "QB",
         "team": "TB"
-      },
-      {
-        "player_id": "1479",
-        "name": "Keenan Allen",
-        "position": "WR",
-        "team": "SF"
       },
       {
         "player_id": "3214",
@@ -416,11 +416,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 55.45
+      "points": 76.85
     },
     "opponent": {
       "team": "James Jones #1 WR",
-      "points": 28.1,
+      "points": 102.5,
       "roster_id": 11
     }
   },
@@ -799,10 +799,10 @@
       "rank": 3,
       "starters": [
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
-          "team": "CAR"
+          "team": "LV"
         },
         {
           "player_id": "9221",
@@ -909,12 +909,6 @@
           "team": "BAL"
         },
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV"
-        },
-        {
           "player_id": "13302",
           "name": "Adam Randall",
           "position": "RB",
@@ -955,6 +949,12 @@
           "name": "Chase Brown",
           "position": "RB",
           "team": "CIN"
+        },
+        {
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR"
         },
         {
           "player_id": "9229",
@@ -1884,6 +1884,12 @@
           "team": "CIN"
         },
         {
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "team": "ARI"
+        },
+        {
           "player_id": "13307",
           "name": "Marlin Klein",
           "position": "TE",
@@ -1906,12 +1912,6 @@
           "name": "Jalon Daniels",
           "position": "QB",
           "team": "TB"
-        },
-        {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF"
         },
         {
           "player_id": "3214",
@@ -2427,10 +2427,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "13297",
-          "name": "Reggie Virgil",
+          "player_id": "1479",
+          "name": "Keenan Allen",
           "position": "WR",
-          "team": "ARI"
+          "team": "SF"
         },
         {
           "player_id": "8155",
@@ -3020,8 +3020,8 @@
           "team": "HOU"
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
           "position": "RB",
           "team": "ATL"
         },
@@ -3062,8 +3062,8 @@
           "team": "PHI"
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
+          "player_id": "7608",
+          "name": "Khalil Herbert",
           "position": "RB",
           "team": "ATL"
         }
@@ -3172,12 +3172,6 @@
           "team": "TEN"
         },
         {
-          "player_id": "7608",
-          "name": "Khalil Herbert",
-          "position": "RB",
-          "team": "ATL"
-        },
-        {
           "player_id": "8135",
           "name": "Treylon Burks",
           "position": "WR",
@@ -3188,6 +3182,12 @@
           "name": "Tank Dell",
           "position": "WR",
           "team": "HOU"
+        },
+        {
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL"
         }
       ],
       "taxi": [],
