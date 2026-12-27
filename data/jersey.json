@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:58:18.405Z",
+  "generated_at": "2026-12-27T00:55:44.022Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -420,7 +420,7 @@
     },
     "opponent": {
       "team": "James Jones #1 WR",
-      "points": 5.2,
+      "points": 12.5,
       "roster_id": 11
     }
   },
@@ -847,10 +847,10 @@
           "team": "LV"
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
+          "player_id": "12535",
+          "name": "Isaac TeSlaa",
           "position": "WR",
-          "team": "NYJ"
+          "team": "DET"
         }
       ],
       "bench": [
@@ -865,6 +865,12 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
+        },
+        {
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ"
         },
         {
           "player_id": "11630",
@@ -895,12 +901,6 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE"
-        },
-        {
-          "player_id": "12535",
-          "name": "Isaac TeSlaa",
-          "position": "WR",
-          "team": "DET"
         },
         {
           "player_id": "13268",
@@ -3651,10 +3651,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "12472",
-          "name": "Raheim Sanders",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
           "position": "RB",
-          "team": "CLE"
+          "team": "MIA"
         },
         {
           "player_id": "12507",
@@ -3687,8 +3687,8 @@
           "team": "CLE"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
+          "player_id": "13287",
+          "name": "Jeremiyah Love",
           "position": "RB",
           "team": "ARI"
         },
@@ -3725,10 +3725,10 @@
           "team": "SF"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "12472",
+          "name": "Raheim Sanders",
           "position": "RB",
-          "team": "MIA"
+          "team": "CLE"
         },
         {
           "player_id": "12502",
@@ -3765,12 +3765,6 @@
           "name": "Malachi Fields",
           "position": "WR",
           "team": "NYG"
-        },
-        {
-          "player_id": "13287",
-          "name": "Jeremiyah Love",
-          "position": "RB",
-          "team": "ARI"
         },
         {
           "player_id": "13301",
@@ -3811,6 +3805,12 @@
         {
           "player_id": "8122",
           "name": "Zonovan Knight",
+          "position": "RB",
+          "team": "ARI"
+        },
+        {
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
           "position": "RB",
           "team": "ARI"
         },
