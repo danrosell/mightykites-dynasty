@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:22:54.329Z",
+  "generated_at": "2026-12-27T15:26:39.639Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -847,10 +847,10 @@
           "team": "LV"
         },
         {
-          "player_id": "12535",
-          "name": "Isaac TeSlaa",
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
           "position": "WR",
-          "team": "DET"
+          "team": "NYJ"
         }
       ],
       "bench": [
@@ -865,12 +865,6 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
-        },
-        {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ"
         },
         {
           "player_id": "11630",
@@ -901,6 +895,12 @@
           "name": "Quinshon Judkins",
           "position": "RB",
           "team": "CLE"
+        },
+        {
+          "player_id": "12535",
+          "name": "Isaac TeSlaa",
+          "position": "WR",
+          "team": "DET"
         },
         {
           "player_id": "13268",
