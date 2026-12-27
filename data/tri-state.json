@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:55:44.408Z",
+  "generated_at": "2026-12-27T07:22:54.845Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -407,7 +407,7 @@
     },
     "opponent": {
       "team": "The Big Tuna",
-      "points": 57.46,
+      "points": 69.36,
       "roster_id": 6
     }
   },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:55:44.022Z",
+  "generated_at": "2026-12-27T07:22:54.329Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -420,7 +420,7 @@
     },
     "opponent": {
       "team": "James Jones #1 WR",
-      "points": 12.5,
+      "points": 28.1,
       "roster_id": 11
     }
   },
