@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:45:16.683Z",
+  "generated_at": "2026-12-28T01:20:15.624Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -412,11 +412,11 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 87.82
+      "points": 91.57
     },
     "opponent": {
       "team": "Chillin With Mahomes",
-      "points": 38.06,
+      "points": 60,
       "roster_id": 2
     }
   },
