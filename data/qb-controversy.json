@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T03:46:01.898Z",
+  "generated_at": "2026-12-29T12:46:24.934Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 16,
+  "nfl_week": 17,
   "nfl_season": "2026",
   "league": {
     "id": "1312927511985807360",
@@ -28,7 +28,7 @@
       "playoff_type": 0,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 15,
+      "last_scored_leg": 16,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -412,12 +412,12 @@
   "my_matchup": {
     "me": {
       "team": "The Ham Cannons",
-      "points": 101.52
+      "points": 0
     },
     "opponent": {
-      "team": "Chillin With Mahomes",
-      "points": 98.56,
-      "roster_id": 2
+      "team": "Tenacious D",
+      "points": 0,
+      "roster_id": 1
     }
   },
   "my_picks": [
@@ -2735,10 +2735,10 @@
           "team": "IND"
         },
         {
-          "player_id": "8119",
-          "name": "Jahan Dotson",
+          "player_id": "2216",
+          "name": "Mike Evans",
           "position": "WR",
-          "team": "ATL"
+          "team": "SF"
         },
         {
           "player_id": "2449",
@@ -2747,10 +2747,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "1479",
-          "name": "Keenan Allen",
+          "player_id": "8112",
+          "name": "Drake London",
           "position": "WR",
-          "team": "SF"
+          "team": "ATL"
         },
         {
           "player_id": "8130",
@@ -2759,16 +2759,16 @@
           "team": "ARI"
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE",
-          "team": "BAL"
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF"
         },
         {
-          "player_id": "8172",
-          "name": "Greg Dulcich",
-          "position": "TE",
-          "team": "MIA"
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL"
         },
         {
           "player_id": "3294",
@@ -2803,12 +2803,6 @@
           "team": "LAR"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "position": "WR",
-          "team": "SF"
-        },
-        {
           "player_id": "2307",
           "name": "Marcus Mariota",
           "position": "QB",
@@ -2827,6 +2821,12 @@
           "team": "TB"
         },
         {
+          "player_id": "5012",
+          "name": "Mark Andrews",
+          "position": "TE",
+          "team": "BAL"
+        },
+        {
           "player_id": "6797",
           "name": "Justin Herbert",
           "position": "QB",
@@ -2839,10 +2839,16 @@
           "team": "WAS"
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
+          "player_id": "8119",
+          "name": "Jahan Dotson",
           "position": "WR",
           "team": "ATL"
+        },
+        {
+          "player_id": "8172",
+          "name": "Greg Dulcich",
+          "position": "TE",
+          "team": "MIA"
         },
         {
           "player_id": "9230",
@@ -2855,12 +2861,6 @@
           "name": "DeMario Douglas",
           "position": "WR",
           "team": "NE"
-        },
-        {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
-          "position": "RB",
-          "team": "ATL"
         }
       ],
       "taxi": [
@@ -3762,67 +3762,73 @@
       "rank": 2,
       "starters": [
         {
-          "player_id": "4984",
-          "name": "Josh Allen",
-          "position": "QB",
-          "team": "BUF"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "4034",
-          "name": "Christian McCaffrey",
-          "position": "RB",
-          "team": "SF"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "7594",
-          "name": "Chuba Hubbard",
-          "position": "RB",
-          "team": "CAR"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "position": "WR",
-          "team": "SEA"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "7569",
-          "name": "Nico Collins",
-          "position": "WR",
-          "team": "HOU"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "4983",
-          "name": "DJ Moore",
-          "position": "WR",
-          "team": "BUF"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
+          "player_id": "1339",
+          "name": "Zach Ertz",
           "position": "TE",
-          "team": "MIN"
+          "team": "PHI"
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN"
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
         },
+        {
+          "player_id": "0",
+          "name": "0",
+          "position": "—",
+          "team": "FA"
+        }
+      ],
+      "bench": [
         {
           "player_id": "1166",
           "name": "Kirk Cousins",
           "position": "QB",
           "team": "MIN"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "12493",
           "name": "Oronde Gadsden",
@@ -3836,10 +3842,10 @@
           "team": "DET"
         },
         {
-          "player_id": "1339",
-          "name": "Zach Ertz",
-          "position": "TE",
-          "team": "PHI"
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "team": "SF"
         },
         {
           "player_id": "4144",
@@ -3860,10 +3866,28 @@
           "team": "SEA"
         },
         {
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF"
+        },
+        {
+          "player_id": "4984",
+          "name": "Josh Allen",
+          "position": "QB",
+          "team": "BUF"
+        },
+        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI"
+        },
+        {
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN"
         },
         {
           "player_id": "5846",
@@ -3878,10 +3902,34 @@
           "team": "NE"
         },
         {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN"
+        },
+        {
           "player_id": "7002",
           "name": "Juwan Johnson",
           "position": "TE",
           "team": "NO"
+        },
+        {
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "team": "NO"
+        },
+        {
+          "player_id": "7569",
+          "name": "Nico Collins",
+          "position": "WR",
+          "team": "HOU"
+        },
+        {
+          "player_id": "7594",
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "team": "CAR"
         },
         {
           "player_id": "8150",
@@ -3906,6 +3954,12 @@
           "name": "Tank Bigsby",
           "position": "RB",
           "team": "PHI"
+        },
+        {
+          "player_id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "team": "SEA"
         }
       ],
       "taxi": [

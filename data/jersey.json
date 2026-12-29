@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T03:46:02.163Z",
+  "generated_at": "2026-12-29T12:46:25.285Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
-  "nfl_week": 16,
+  "nfl_week": 17,
   "nfl_season": "2026",
   "league": {
     "id": "1312464433087250432",
@@ -28,7 +28,7 @@
       "playoff_type": 1,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 15,
+      "last_scored_leg": 16,
       "daily_waivers_days": 5461,
       "playoff_week_start": 15,
       "waiver_clear_days": 1,
@@ -416,12 +416,12 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 105.15
+      "points": 0
     },
     "opponent": {
-      "team": "James Jones #1 WR",
-      "points": 110.6,
-      "roster_id": 11
+      "team": "PRIMETIME",
+      "points": 0,
+      "roster_id": 1
     }
   },
   "my_picks": [
