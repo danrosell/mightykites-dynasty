@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:53:28.309Z",
+  "generated_at": "2026-12-29T03:46:01.898Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 16,
@@ -416,7 +416,7 @@
     },
     "opponent": {
       "team": "Chillin With Mahomes",
-      "points": 61.4,
+      "points": 98.56,
       "roster_id": 2
     }
   },
