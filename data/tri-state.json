@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:46:25.555Z",
+  "generated_at": "2026-12-29T20:51:16.273Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -61,7 +61,7 @@
       "leg": 16,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 28
+      "daily_waivers_last_ran": 29
     },
     "scoring_settings": {
       "sack": 2,
@@ -160,10 +160,10 @@
         "team": "CHI"
       },
       {
-        "player_id": "7543",
-        "name": "Travis Etienne Jr.",
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
         "position": "RB",
-        "team": "NO"
+        "team": "MIA"
       },
       {
         "player_id": "8146",
@@ -190,10 +190,10 @@
         "team": "LV"
       },
       {
-        "player_id": "5947",
-        "name": "Jakobi Meyers",
-        "position": "WR",
-        "team": "JAX"
+        "player_id": "7543",
+        "name": "Travis Etienne Jr.",
+        "position": "RB",
+        "team": "NO"
       },
       {
         "player_id": "11562",
@@ -240,12 +240,6 @@
         "team": "LAC"
       },
       {
-        "player_id": "12495",
-        "name": "Ollie Gordon II",
-        "position": "RB",
-        "team": "MIA"
-      },
-      {
         "player_id": "12535",
         "name": "Isaac TeSlaa",
         "position": "WR",
@@ -286,6 +280,12 @@
         "name": "Dallas Goedert",
         "position": "TE",
         "team": "PHI"
+      },
+      {
+        "player_id": "5947",
+        "name": "Jakobi Meyers",
+        "position": "WR",
+        "team": "JAX"
       },
       {
         "player_id": "8210",
@@ -925,7 +925,7 @@
           "player_id": "13400",
           "name": "Justin Joly",
           "position": "TE",
-          "team": "MIA"
+          "team": "FA"
         }
       ],
       "reserve": [
@@ -1046,10 +1046,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
           "position": "RB",
-          "team": "NO"
+          "team": "MIA"
         },
         {
           "player_id": "8146",
@@ -1076,10 +1076,10 @@
           "team": "LV"
         },
         {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
-          "position": "WR",
-          "team": "JAX"
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "team": "NO"
         },
         {
           "player_id": "11562",
@@ -1126,12 +1126,6 @@
           "team": "LAC"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "team": "MIA"
-        },
-        {
           "player_id": "12535",
           "name": "Isaac TeSlaa",
           "position": "WR",
@@ -1172,6 +1166,12 @@
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI"
+        },
+        {
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "8210",

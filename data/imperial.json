@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:46:24.460Z",
+  "generated_at": "2026-12-29T20:51:15.222Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -61,7 +61,7 @@
       "leg": 16,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 28
+      "daily_waivers_last_ran": 29
     },
     "scoring_settings": {
       "sack": 1,
@@ -1012,10 +1012,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "13286",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA"
         },
         {
           "player_id": "9488",
@@ -1068,22 +1068,10 @@
           "team": "LAC"
         },
         {
-          "player_id": "12511",
-          "name": "Will Howard",
-          "position": "QB",
-          "team": "PIT"
-        },
-        {
           "player_id": "13319",
           "name": "Oscar Delp",
           "position": "TE",
           "team": "NO"
-        },
-        {
-          "player_id": "13402",
-          "name": "Skyler Bell",
-          "position": "WR",
-          "team": "BUF"
         },
         {
           "player_id": "6797",
@@ -1108,10 +1096,10 @@
       ],
       "reserve": [
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA"
+          "player_id": "13402",
+          "name": "Skyler Bell",
+          "position": "WR",
+          "team": "BUF"
         },
         {
           "player_id": "2505",
@@ -2612,22 +2600,22 @@
           "team": "NYG"
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
+          "player_id": "9224",
+          "name": "Chase Brown",
           "position": "RB",
-          "team": "NYG"
-        },
-        {
-          "player_id": "7525",
-          "name": "DeVonta Smith",
-          "position": "WR",
-          "team": "PHI"
+          "team": "CIN"
         },
         {
           "player_id": "9754",
           "name": "Quentin Johnston",
           "position": "WR",
           "team": "LAC"
+        },
+        {
+          "player_id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI"
         },
         {
           "player_id": "11604",
@@ -2642,10 +2630,10 @@
           "team": "KC"
         },
         {
-          "player_id": "13288",
-          "name": "Nicholas Singleton",
-          "position": "RB",
-          "team": "TEN"
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF"
         },
         {
           "player_id": "3294",
@@ -2662,22 +2650,22 @@
           "team": "PHI"
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "team": "SF"
+          "player_id": "13288",
+          "name": "Nicholas Singleton",
+          "position": "RB",
+          "team": "TEN"
+        },
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "8126",
           "name": "Wan'Dale Robinson",
           "position": "WR",
           "team": "TEN"
-        },
-        {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "position": "RB",
-          "team": "CIN"
         },
         {
           "player_id": "9229",

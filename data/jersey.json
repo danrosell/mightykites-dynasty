@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:46:25.285Z",
+  "generated_at": "2026-12-29T20:51:15.985Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -58,7 +58,7 @@
       "leg": 16,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 28
+      "daily_waivers_last_ran": 29
     },
     "scoring_settings": {
       "sack": 1,
@@ -1267,7 +1267,7 @@
           "player_id": "13400",
           "name": "Justin Joly",
           "position": "TE",
-          "team": "MIA"
+          "team": "FA"
         },
         {
           "player_id": "13417",
@@ -2433,19 +2433,13 @@
           "team": "SF"
         },
         {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "10229",
           "name": "Rashee Rice",
           "position": "WR",
           "team": "KC"
-        },
+        }
+      ],
+      "bench": [
         {
           "player_id": "11562",
           "name": "Spencer Rattler",
@@ -2559,6 +2553,12 @@
           "name": "Rachaad White",
           "position": "RB",
           "team": "WAS"
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ"
         }
       ],
       "taxi": [],
