@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:51:15.629Z",
+  "generated_at": "2026-12-30T01:55:34.340Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -1084,16 +1084,16 @@
           "team": "CAR"
         },
         {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI"
-        },
-        {
           "player_id": "9753",
           "name": "Zach Charbonnet",
           "position": "RB",
           "team": "SEA"
+        },
+        {
+          "player_id": "12534",
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "team": "CHI"
         },
         {
           "player_id": "9997",
@@ -1210,12 +1210,6 @@
           "name": "Seth McGowan",
           "position": "RB",
           "team": "IND"
-        },
-        {
-          "player_id": "1737",
-          "name": "Case Keenum",
-          "position": "QB",
-          "team": "CHI"
         },
         {
           "player_id": "7828",
@@ -1803,7 +1797,7 @@
           "player_id": "13400",
           "name": "Justin Joly",
           "position": "TE",
-          "team": "FA"
+          "team": "TEN"
         }
       ],
       "reserve": [
