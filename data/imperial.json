@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:55:33.707Z",
+  "generated_at": "2026-12-30T09:31:23.379Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -58,7 +58,7 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 0,
-      "leg": 16,
+      "leg": 17,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 29
@@ -317,9 +317,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "Chosen Sentinels ",
+      "team": "Trade Federation",
       "points": 0,
-      "roster_id": 2
+      "roster_id": 4
     }
   },
   "my_picks": [
@@ -2073,10 +2073,10 @@
           "team": "JAX"
         },
         {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
           "position": "RB",
-          "team": "ATL"
+          "team": "CHI"
         },
         {
           "player_id": "7564",
@@ -2135,16 +2135,16 @@
           "team": "TB"
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
-          "position": "RB",
-          "team": "CHI"
-        },
-        {
           "player_id": "7021",
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT"
+        },
+        {
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "team": "ATL"
         }
       ],
       "taxi": [

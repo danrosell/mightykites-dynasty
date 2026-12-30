@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:55:34.696Z",
+  "generated_at": "2026-12-30T09:31:24.106Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -55,7 +55,7 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 16,
+      "leg": 17,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
       "daily_waivers_last_ran": 29
@@ -419,9 +419,9 @@
       "points": 0
     },
     "opponent": {
-      "team": "PRIMETIME",
+      "team": "The Rusty Trombones",
       "points": 0,
-      "roster_id": 1
+      "roster_id": 3
     }
   },
   "my_picks": [
