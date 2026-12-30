@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:31:23.379Z",
+  "generated_at": "2026-12-30T17:45:44.054Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -61,7 +61,7 @@
       "leg": 17,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 29
+      "daily_waivers_last_ran": 30
     },
     "scoring_settings": {
       "sack": 1,
@@ -1071,6 +1071,12 @@
           "player_id": "13319",
           "name": "Oscar Delp",
           "position": "TE",
+          "team": "NO"
+        },
+        {
+          "player_id": "4035",
+          "name": "Alvin Kamara",
+          "position": "RB",
           "team": "NO"
         },
         {
@@ -2460,6 +2466,12 @@
       ],
       "bench": [
         {
+          "player_id": "11593",
+          "name": "Brevyn Spann-Ford",
+          "position": "TE",
+          "team": "DAL"
+        },
+        {
           "player_id": "5849",
           "name": "Kyler Murray",
           "position": "QB",
@@ -2476,12 +2488,6 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "team": "DET"
-        },
-        {
-          "player_id": "7828",
-          "name": "Noah Gray",
-          "position": "TE",
-          "team": "KC"
         },
         {
           "player_id": "9753",
@@ -2764,10 +2770,10 @@
       "rank": 1,
       "starters": [
         {
-          "player_id": "4018",
-          "name": "Joe Mixon",
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
           "position": "RB",
-          "team": "SEA"
+          "team": "ARI"
         },
         {
           "player_id": "6813",
@@ -2776,10 +2782,10 @@
           "team": "IND"
         },
         {
-          "player_id": "4981",
-          "name": "Calvin Ridley",
+          "player_id": "8112",
+          "name": "Drake London",
           "position": "WR",
-          "team": "TEN"
+          "team": "ATL"
         },
         {
           "player_id": "12526",
@@ -2794,16 +2800,16 @@
           "team": "MIN"
         },
         {
-          "player_id": "12787",
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB"
+          "player_id": "12482",
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB"
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI"
+          "player_id": "7600",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT"
         },
         {
           "player_id": "13269",
@@ -2820,10 +2826,16 @@
           "team": "TB"
         },
         {
-          "player_id": "12482",
-          "name": "Savion Williams",
-          "position": "WR",
-          "team": "GB"
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
+        },
+        {
+          "player_id": "4018",
+          "name": "Joe Mixon",
+          "position": "RB",
+          "team": "SEA"
         },
         {
           "player_id": "4943",
@@ -2832,16 +2844,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT"
-        },
-        {
-          "player_id": "8112",
-          "name": "Drake London",
+          "player_id": "4981",
+          "name": "Calvin Ridley",
           "position": "WR",
-          "team": "ATL"
+          "team": "TEN"
         }
       ],
       "taxi": [
