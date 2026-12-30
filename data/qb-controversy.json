@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:45:44.437Z",
+  "generated_at": "2026-12-30T23:45:10.582Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -3786,10 +3786,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF"
         },
         {
           "player_id": "5844",
@@ -3810,10 +3810,10 @@
           "team": "FA"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA"
         }
       ],
       "bench": [
@@ -3852,18 +3852,6 @@
           "name": "Samaje Perine",
           "position": "RB",
           "team": "CIN"
-        },
-        {
-          "player_id": "4943",
-          "name": "Sam Darnold",
-          "position": "QB",
-          "team": "SEA"
-        },
-        {
-          "player_id": "4983",
-          "name": "DJ Moore",
-          "position": "WR",
-          "team": "BUF"
         },
         {
           "player_id": "5022",

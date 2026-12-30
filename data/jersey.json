@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:45:44.923Z",
+  "generated_at": "2026-12-30T23:45:11.043Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -2415,10 +2415,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
+          "player_id": "10229",
+          "name": "Rashee Rice",
           "position": "WR",
-          "team": "BUF"
+          "team": "KC"
         },
         {
           "player_id": "12517",
@@ -2427,16 +2427,16 @@
           "team": "CHI"
         },
         {
-          "player_id": "1479",
-          "name": "Keenan Allen",
+          "player_id": "8112",
+          "name": "Drake London",
           "position": "WR",
-          "team": "SF"
+          "team": "ATL"
         },
         {
-          "player_id": "10229",
-          "name": "Rashee Rice",
+          "player_id": "8134",
+          "name": "Khalil Shakir",
           "position": "WR",
-          "team": "KC"
+          "team": "BUF"
         }
       ],
       "bench": [
@@ -2501,6 +2501,12 @@
           "team": "NE"
         },
         {
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF"
+        },
+        {
           "player_id": "2505",
           "name": "Darren Waller",
           "position": "TE",
@@ -2535,12 +2541,6 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF"
-        },
-        {
-          "player_id": "8112",
-          "name": "Drake London",
-          "position": "WR",
-          "team": "ATL"
         },
         {
           "player_id": "8121",

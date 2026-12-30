@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:45:44.054Z",
+  "generated_at": "2026-12-30T23:45:10.179Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -2422,16 +2422,16 @@
           "team": "GB"
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
           "position": "RB",
-          "team": "CIN"
+          "team": "SEA"
         },
         {
-          "player_id": "8119",
-          "name": "Jahan Dotson",
+          "player_id": "7547",
+          "name": "Amon-Ra St. Brown",
           "position": "WR",
-          "team": "ATL"
+          "team": "DET"
         },
         {
           "player_id": "7569",
@@ -2440,10 +2440,10 @@
           "team": "HOU"
         },
         {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
+          "player_id": "11593",
+          "name": "Brevyn Spann-Ford",
           "position": "TE",
-          "team": "CIN"
+          "team": "DAL"
         },
         {
           "player_id": "8134",
@@ -2466,10 +2466,16 @@
       ],
       "bench": [
         {
-          "player_id": "11593",
-          "name": "Brevyn Spann-Ford",
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN"
+        },
+        {
+          "player_id": "4993",
+          "name": "Mike Gesicki",
           "position": "TE",
-          "team": "DAL"
+          "team": "CIN"
         },
         {
           "player_id": "5849",
@@ -2484,16 +2490,10 @@
           "team": "WAS"
         },
         {
-          "player_id": "7547",
-          "name": "Amon-Ra St. Brown",
+          "player_id": "8119",
+          "name": "Jahan Dotson",
           "position": "WR",
-          "team": "DET"
-        },
-        {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "team": "SEA"
+          "team": "ATL"
         }
       ],
       "taxi": [
