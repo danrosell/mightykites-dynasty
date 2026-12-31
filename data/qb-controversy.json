@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:45:10.582Z",
+  "generated_at": "2026-12-31T06:47:04.612Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -3248,22 +3248,22 @@
           "team": "BUF"
         },
         {
-          "player_id": "11575",
-          "name": "Ray Davis",
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
           "position": "RB",
-          "team": "BUF"
-        },
-        {
-          "player_id": "3634",
-          "name": "Kalif Raymond",
-          "position": "WR",
-          "team": "CHI"
+          "team": "DET"
         },
         {
           "player_id": "13274",
           "name": "Germie Bernard",
           "position": "WR",
           "team": "PIT"
+        },
+        {
+          "player_id": "13301",
+          "name": "Antonio Williams",
+          "position": "WR",
+          "team": "WAS"
         },
         {
           "player_id": "12519",
@@ -3284,10 +3284,10 @@
           "team": "DEN"
         },
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
-          "position": "WR",
-          "team": "DAL"
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR"
         },
         {
           "player_id": "8146",
@@ -3316,6 +3316,12 @@
           "team": "LAC"
         },
         {
+          "player_id": "11575",
+          "name": "Ray Davis",
+          "position": "RB",
+          "team": "BUF"
+        },
+        {
           "player_id": "11592",
           "name": "Erick All Jr.",
           "position": "TE",
@@ -3326,6 +3332,12 @@
           "name": "Jordan Whittington",
           "position": "WR",
           "team": "LAR"
+        },
+        {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL"
         },
         {
           "player_id": "12483",
@@ -3346,16 +3358,16 @@
           "team": "TEN"
         },
         {
-          "player_id": "13301",
-          "name": "Antonio Williams",
-          "position": "WR",
-          "team": "WAS"
-        },
-        {
           "player_id": "13349",
           "name": "Eli Stowers",
           "position": "TE",
           "team": "PHI"
+        },
+        {
+          "player_id": "3634",
+          "name": "Kalif Raymond",
+          "position": "WR",
+          "team": "CHI"
         },
         {
           "player_id": "4177",
@@ -3364,21 +3376,9 @@
           "team": "NE"
         },
         {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR"
-        },
-        {
           "player_id": "7891",
           "name": "Brock Wright",
           "position": "TE",
-          "team": "DET"
-        },
-        {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
           "team": "DET"
         }
       ],
