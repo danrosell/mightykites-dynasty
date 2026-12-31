@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:47:04.612Z",
+  "generated_at": "2026-12-31T15:26:33.232Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -2729,8 +2729,8 @@
           "team": "IND"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
+          "player_id": "1479",
+          "name": "Keenan Allen",
           "position": "WR",
           "team": "SF"
         },
@@ -2753,10 +2753,10 @@
           "team": "ARI"
         },
         {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF"
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC"
         },
         {
           "player_id": "9509",
@@ -2779,12 +2779,6 @@
           "team": "MIN"
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
-          "position": "RB",
-          "team": "KC"
-        },
-        {
           "player_id": "19",
           "name": "Joe Flacco",
           "position": "QB",
@@ -2795,6 +2789,12 @@
           "name": "Davante Adams",
           "position": "WR",
           "team": "LAR"
+        },
+        {
+          "player_id": "2216",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF"
         },
         {
           "player_id": "2307",

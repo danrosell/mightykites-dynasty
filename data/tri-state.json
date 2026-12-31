@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:47:05.342Z",
+  "generated_at": "2026-12-31T15:26:34.040Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -61,7 +61,7 @@
       "leg": 17,
       "reserve_slots": 3,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 30
+      "daily_waivers_last_ran": 31
     },
     "scoring_settings": {
       "sack": 2,
@@ -585,6 +585,12 @@
           "name": "Nate Boerkircher",
           "position": "TE",
           "team": "JAX"
+        },
+        {
+          "player_id": "13322",
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI"
         },
         {
           "player_id": "4037",
@@ -1354,6 +1360,12 @@
       ],
       "bench": [
         {
+          "player_id": "11593",
+          "name": "Brevyn Spann-Ford",
+          "position": "TE",
+          "team": "DAL"
+        },
+        {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
@@ -1382,12 +1394,6 @@
           "name": "Tre' Harris",
           "position": "WR",
           "team": "LAC"
-        },
-        {
-          "player_id": "12547",
-          "name": "Kyle Williams",
-          "position": "WR",
-          "team": "NE"
         },
         {
           "player_id": "13274",
