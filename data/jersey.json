@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:26:33.658Z",
+  "generated_at": "2026-12-31T21:56:26.033Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -58,7 +58,7 @@
       "leg": 17,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 30
+      "daily_waivers_last_ran": 31
     },
     "scoring_settings": {
       "sack": 1,
@@ -4060,6 +4060,12 @@
           "name": "CJ Donaldson",
           "position": "RB",
           "team": "NO"
+        },
+        {
+          "player_id": "13289",
+          "name": "Drew Allar",
+          "position": "QB",
+          "team": "PIT"
         },
         {
           "player_id": "13303",

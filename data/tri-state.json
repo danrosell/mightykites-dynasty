@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:26:34.040Z",
+  "generated_at": "2026-12-31T21:56:26.320Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -507,10 +507,10 @@
           "team": "PIT"
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
           "position": "WR",
-          "team": "DEN"
+          "team": "LAR"
         },
         {
           "player_id": "12519",
@@ -531,10 +531,10 @@
           "team": "ARI"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR"
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "3257",
@@ -567,12 +567,6 @@
           "name": "Woody Marks",
           "position": "RB",
           "team": "HOU"
-        },
-        {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
-          "position": "RB",
-          "team": "NYG"
         },
         {
           "player_id": "12634",
@@ -621,6 +615,12 @@
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT"
+        },
+        {
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "team": "DEN"
         },
         {
           "player_id": "8136",
