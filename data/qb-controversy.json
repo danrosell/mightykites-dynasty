@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:50:55.537Z",
+  "generated_at": "2027-01-01T11:24:09.182Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -416,7 +416,7 @@
     },
     "opponent": {
       "team": "Horny for Herbert ",
-      "points": 12.6,
+      "points": 23.1,
       "roster_id": 3
     }
   },
@@ -3762,16 +3762,16 @@
           "team": "BUF"
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO"
-        },
-        {
           "player_id": "7594",
           "name": "Chuba Hubbard",
           "position": "RB",
           "team": "CAR"
+        },
+        {
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "team": "NO"
         },
         {
           "player_id": "6801",

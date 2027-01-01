@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:50:56.122Z",
+  "generated_at": "2027-01-01T11:24:09.750Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -403,7 +403,7 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 17.7
+      "points": 48.5
     },
     "opponent": {
       "team": "White Trash with Cash",
