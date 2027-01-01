@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:56:25.347Z",
+  "generated_at": "2027-01-01T02:50:55.537Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -416,7 +416,7 @@
     },
     "opponent": {
       "team": "Horny for Herbert ",
-      "points": 0,
+      "points": 12.6,
       "roster_id": 3
     }
   },
@@ -3762,10 +3762,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "4034",
-          "name": "Christian McCaffrey",
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
           "position": "RB",
-          "team": "SF"
+          "team": "NO"
         },
         {
           "player_id": "7594",
@@ -3798,16 +3798,16 @@
           "team": "MIN"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "7569",
+          "name": "Nico Collins",
+          "position": "WR",
+          "team": "HOU"
         },
         {
-          "player_id": "0",
-          "name": "0",
-          "position": "—",
-          "team": "FA"
+          "player_id": "7002",
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "team": "NO"
         },
         {
           "player_id": "4943",
@@ -3842,6 +3842,12 @@
           "team": "PHI"
         },
         {
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "team": "SF"
+        },
+        {
           "player_id": "4144",
           "name": "Jonnu Smith",
           "position": "TE",
@@ -3870,24 +3876,6 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE"
-        },
-        {
-          "player_id": "7002",
-          "name": "Juwan Johnson",
-          "position": "TE",
-          "team": "NO"
-        },
-        {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO"
-        },
-        {
-          "player_id": "7569",
-          "name": "Nico Collins",
-          "position": "WR",
-          "team": "HOU"
         },
         {
           "player_id": "8150",

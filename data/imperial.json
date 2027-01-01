@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:56:25.006Z",
+  "generated_at": "2027-01-01T02:50:55.003Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -314,7 +314,7 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 19.3
     },
     "opponent": {
       "team": "Trade Federation",

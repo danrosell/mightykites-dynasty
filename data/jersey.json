@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:56:26.033Z",
+  "generated_at": "2027-01-01T02:50:55.852Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -416,11 +416,11 @@
   "my_matchup": {
     "me": {
       "team": "TheMightyKites",
-      "points": 0
+      "points": 19.3
     },
     "opponent": {
       "team": "The Rusty Trombones",
-      "points": 0,
+      "points": 16.35,
       "roster_id": 3
     }
   },
@@ -823,16 +823,16 @@
           "team": "SEA"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX"
-        },
-        {
           "player_id": "8137",
           "name": "George Pickens",
           "position": "WR",
           "team": "DAL"
+        },
+        {
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX"
         },
         {
           "player_id": "12518",
@@ -847,10 +847,10 @@
           "team": "LV"
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "position": "WR",
-          "team": "NYJ"
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE"
         }
       ],
       "bench": [
@@ -865,6 +865,12 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE"
+        },
+        {
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ"
         },
         {
           "player_id": "11630",
@@ -889,12 +895,6 @@
           "name": "Tez Johnson",
           "position": "WR",
           "team": "TB"
-        },
-        {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "team": "CLE"
         },
         {
           "player_id": "12535",
