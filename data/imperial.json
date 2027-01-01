@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:24:08.734Z",
+  "generated_at": "2027-01-01T20:00:25.279Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -61,7 +61,7 @@
       "leg": 17,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 31
+      "daily_waivers_last_ran": 1
     },
     "scoring_settings": {
       "sack": 1,
@@ -1737,19 +1737,25 @@
           "team": "DAL"
         },
         {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
-          "position": "WR",
-          "team": "TB"
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI"
         },
+        {
+          "player_id": "5022",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "team": "PHI"
+        }
+      ],
+      "bench": [
         {
           "player_id": "11565",
           "name": "J.J. McCarthy",
           "position": "QB",
           "team": "NYG"
-        }
-      ],
-      "bench": [
+        },
         {
           "player_id": "11631",
           "name": "Brian Thomas Jr.",
@@ -1763,16 +1769,10 @@
           "team": "PHI"
         },
         {
-          "player_id": "5022",
-          "name": "Dallas Goedert",
-          "position": "TE",
-          "team": "PHI"
-        },
-        {
-          "player_id": "9225",
-          "name": "Tank Bigsby",
-          "position": "RB",
-          "team": "PHI"
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB"
         },
         {
           "player_id": "9504",
@@ -2636,10 +2636,10 @@
           "team": "KC"
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG"
+          "player_id": "4144",
+          "name": "Jonnu Smith",
+          "position": "TE",
+          "team": "GB"
         },
         {
           "player_id": "3294",
@@ -2649,12 +2649,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "11577",
-          "name": "Will Shipley",
-          "position": "RB",
-          "team": "PHI"
-        },
         {
           "player_id": "13288",
           "name": "Nicholas Singleton",
@@ -2666,6 +2660,12 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF"
+        },
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG"
         },
         {
           "player_id": "8126",

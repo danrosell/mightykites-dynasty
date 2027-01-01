@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:24:09.182Z",
+  "generated_at": "2027-01-01T20:00:25.807Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -61,7 +61,7 @@
       "daily_waivers_base": 4,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 31
+      "daily_waivers_last_ran": 1
     },
     "scoring_settings": {
       "sack": 1,
@@ -3786,10 +3786,10 @@
           "team": "SEA"
         },
         {
-          "player_id": "4983",
-          "name": "DJ Moore",
+          "player_id": "7569",
+          "name": "Nico Collins",
           "position": "WR",
-          "team": "BUF"
+          "team": "HOU"
         },
         {
           "player_id": "5844",
@@ -3798,10 +3798,10 @@
           "team": "MIN"
         },
         {
-          "player_id": "7569",
-          "name": "Nico Collins",
+          "player_id": "4983",
+          "name": "DJ Moore",
           "position": "WR",
-          "team": "HOU"
+          "team": "BUF"
         },
         {
           "player_id": "7002",

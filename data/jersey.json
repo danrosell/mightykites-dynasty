@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:24:09.522Z",
+  "generated_at": "2027-01-01T20:00:26.060Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -58,7 +58,7 @@
       "leg": 17,
       "reserve_slots": 2,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 31
+      "daily_waivers_last_ran": 1
     },
     "scoring_settings": {
       "sack": 1,
@@ -2702,8 +2702,8 @@
           "team": "CHI"
         },
         {
-          "player_id": "4034",
-          "name": "Christian McCaffrey",
+          "player_id": "13414",
+          "name": "Kaelon Black",
           "position": "RB",
           "team": "SF"
         },
@@ -2788,12 +2788,6 @@
           "team": "LAC"
         },
         {
-          "player_id": "13414",
-          "name": "Kaelon Black",
-          "position": "RB",
-          "team": "SF"
-        },
-        {
           "player_id": "2216",
           "name": "Mike Evans",
           "position": "WR",
@@ -2804,6 +2798,12 @@
           "name": "Kalif Raymond",
           "position": "WR",
           "team": "CHI"
+        },
+        {
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "team": "SF"
         },
         {
           "player_id": "4046",
@@ -3392,6 +3392,12 @@
           "name": "Audric Estime",
           "position": "RB",
           "team": "NO"
+        },
+        {
+          "player_id": "11593",
+          "name": "Brevyn Spann-Ford",
+          "position": "TE",
+          "team": "DAL"
         },
         {
           "player_id": "11631",
