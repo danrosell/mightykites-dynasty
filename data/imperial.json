@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:28:33.173Z",
+  "generated_at": "2027-01-02T20:52:21.019Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -61,7 +61,7 @@
       "leg": 17,
       "reserve_slots": 3,
       "reserve_allow_cov": 0,
-      "daily_waivers_last_ran": 1
+      "daily_waivers_last_ran": 2
     },
     "scoring_settings": {
       "sack": 1,
@@ -2416,10 +2416,10 @@
       "rank": 2,
       "starters": [
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
+          "player_id": "12489",
+          "name": "RJ Harvey",
           "position": "RB",
-          "team": "GB"
+          "team": "DEN"
         },
         {
           "player_id": "9753",
@@ -2452,10 +2452,10 @@
           "team": "BUF"
         },
         {
-          "player_id": "12489",
-          "name": "RJ Harvey",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
           "position": "RB",
-          "team": "DEN"
+          "team": "GB"
         },
         {
           "player_id": "8183",
@@ -2956,10 +2956,10 @@
       "rank": 11,
       "starters": [
         {
-          "player_id": "4034",
-          "name": "Christian McCaffrey",
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
           "position": "RB",
-          "team": "SF"
+          "team": "JAX"
         },
         {
           "player_id": "11655",
@@ -3018,10 +3018,10 @@
           "team": "SF"
         },
         {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
           "position": "RB",
-          "team": "JAX"
+          "team": "SF"
         },
         {
           "player_id": "8172",
