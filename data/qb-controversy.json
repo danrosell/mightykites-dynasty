@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:00:25.807Z",
+  "generated_at": "2027-01-02T01:16:32.718Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -3553,10 +3553,10 @@
           "team": "DET"
         },
         {
-          "player_id": "7525",
-          "name": "DeVonta Smith",
+          "player_id": "9500",
+          "name": "Josh Downs",
           "position": "WR",
-          "team": "PHI"
+          "team": "KC"
         },
         {
           "player_id": "11604",
@@ -3651,16 +3651,16 @@
           "team": "CLE"
         },
         {
+          "player_id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI"
+        },
+        {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
           "team": "MIN"
-        },
-        {
-          "player_id": "9500",
-          "name": "Josh Downs",
-          "position": "WR",
-          "team": "KC"
         },
         {
           "player_id": "9502",

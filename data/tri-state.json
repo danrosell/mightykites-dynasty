@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:00:26.311Z",
+  "generated_at": "2027-01-02T01:16:33.727Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -178,10 +178,10 @@
         "team": "CIN"
       },
       {
-        "player_id": "4983",
-        "name": "DJ Moore",
+        "player_id": "5947",
+        "name": "Jakobi Meyers",
         "position": "WR",
-        "team": "BUF"
+        "team": "JAX"
       },
       {
         "player_id": "11604",
@@ -276,16 +276,16 @@
         "team": "CIN"
       },
       {
+        "player_id": "4983",
+        "name": "DJ Moore",
+        "position": "WR",
+        "team": "BUF"
+      },
+      {
         "player_id": "5022",
         "name": "Dallas Goedert",
         "position": "TE",
         "team": "PHI"
-      },
-      {
-        "player_id": "5947",
-        "name": "Jakobi Meyers",
-        "position": "WR",
-        "team": "JAX"
       },
       {
         "player_id": "8210",
@@ -519,10 +519,10 @@
           "team": "CHI"
         },
         {
-          "player_id": "7525",
-          "name": "DeVonta Smith",
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
           "position": "WR",
-          "team": "PHI"
+          "team": "DEN"
         },
         {
           "player_id": "8130",
@@ -617,10 +617,10 @@
           "team": "PIT"
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
+          "player_id": "7525",
+          "name": "DeVonta Smith",
           "position": "WR",
-          "team": "DEN"
+          "team": "PHI"
         },
         {
           "player_id": "8136",
@@ -1070,10 +1070,10 @@
           "team": "CIN"
         },
         {
-          "player_id": "4983",
-          "name": "DJ Moore",
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
           "position": "WR",
-          "team": "BUF"
+          "team": "JAX"
         },
         {
           "player_id": "11604",
@@ -1168,16 +1168,16 @@
           "team": "CIN"
         },
         {
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF"
+        },
+        {
           "player_id": "5022",
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI"
-        },
-        {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
-          "position": "WR",
-          "team": "JAX"
         },
         {
           "player_id": "8210",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:00:25.279Z",
+  "generated_at": "2027-01-02T01:16:32.287Z",
   "source": "Sleeper public API",
   "username": "TheMightyKites",
   "nfl_week": 17,
@@ -1012,10 +1012,10 @@
           "team": "CLE"
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
           "position": "RB",
-          "team": "SEA"
+          "team": "DET"
         },
         {
           "player_id": "9488",
@@ -1056,12 +1056,6 @@
       ],
       "bench": [
         {
-          "player_id": "11624",
-          "name": "Xavier Worthy",
-          "position": "WR",
-          "team": "KC"
-        },
-        {
           "player_id": "12493",
           "name": "Oronde Gadsden",
           "position": "TE",
@@ -1072,6 +1066,12 @@
           "name": "Oscar Delp",
           "position": "TE",
           "team": "NO"
+        },
+        {
+          "player_id": "13402",
+          "name": "Skyler Bell",
+          "position": "WR",
+          "team": "BUF"
         },
         {
           "player_id": "4035",
@@ -1102,22 +1102,22 @@
       ],
       "reserve": [
         {
-          "player_id": "13402",
-          "name": "Skyler Bell",
+          "player_id": "11624",
+          "name": "Xavier Worthy",
           "position": "WR",
-          "team": "BUF"
+          "team": "KC"
+        },
+        {
+          "player_id": "13286",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA"
         },
         {
           "player_id": "2505",
           "name": "Darren Waller",
           "position": "TE",
           "team": "CAR"
-        },
-        {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "team": "DET"
         }
       ],
       "picks": [
